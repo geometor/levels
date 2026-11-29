@@ -46,7 +46,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/levels/changelog.html",
-      "description": "Added geometor.levels.svg_export and demos/export_site_svgs.py for square, title-free vector SVG generation with full ancestor-circle framing.",
+      "description": "Updated docsrc/_static/js/svg_switcher.js to delegate MathJax initialization to window.GeometorMath.ensureMathJax() when available and align fallback configuration with MathJax v4 click-to-zoom and line-breaking settings.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "changelog"

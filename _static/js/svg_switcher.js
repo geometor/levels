@@ -393,6 +393,9 @@
 
       let mathJaxLoadPromise = null;
       function ensureMathJax() {
+        if (window.GeometorMath && typeof window.GeometorMath.ensureMathJax === "function") {
+          return window.GeometorMath.ensureMathJax();
+        }
         if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
           const p = window.MathJax.startup && window.MathJax.startup.promise;
           return p ? p : Promise.resolve();
@@ -415,9 +418,30 @@
         }
         if (!window.MathJax) {
           window.MathJax = {
+            tex: {
+              inlineMath: [["\\(", "\\)"], ["$", "$"]],
+              displayMath: [["\\[", "\\]"], ["$$", "$$"]],
+            },
             options: {
               ignoreHtmlClass: ".*",
-              processHtmlClass: "math|arithmatex",
+              processHtmlClass: "math|arithmatex|geom-math",
+              enableComplexity: true,
+              makeCollapsible: true,
+              menuOptions: {
+                settings: {
+                  zoom: "Click",
+                  zscale: "200%",
+                  collapsible: true,
+                  enrich: true,
+                  speech: false,
+                  braille: false,
+                  assistiveMml: false,
+                },
+              },
+            },
+            output: {
+              displayOverflow: "linebreak",
+              linebreaks: { inline: true },
             },
           };
         }
