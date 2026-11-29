@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.3.1 (2026-11-29)
+------------------
+
+- Updated ``docsrc/_static/js/svg_switcher.js`` to delegate MathJax initialization to ``window.GeometorMath.ensureMathJax()`` when available and align fallback configuration with MathJax v4 click-to-zoom and line-breaking settings.
+
 0.3.0 (2026-11-23)
 ------------------
 
