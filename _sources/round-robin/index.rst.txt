@@ -3,6 +3,8 @@
 :order: 2
 :nav_title: Round Robin
 :layout: book
+:description: Round Robin Pairs (06–70) Step-by-step progression through all 65 active Level 3 round-robin pairs from Pair 06 (F.
+:card_image: _static/svg/rr/pair_12/overlay.svg
 
 =================
 Round Robin Pairs
