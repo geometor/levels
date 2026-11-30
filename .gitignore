@@ -34,3 +34,4 @@ resources/**/scans/*.tif
 .ipynb_checkpoints/
 scratch/
 runs/
+docsrc/_static/social/*.png.sha
