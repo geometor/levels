@@ -1,5 +1,7 @@
 :type: pair
 :order: 19
+:excerpt: Round-robin step 19/20,503 constructing from points S and T: +281 points, +1 lines, +2 circles, and +86 new golden sections.
+:card_image: _static/svg/rr/pair_19/overlay.svg
 
 ==============
 Pair 19: S — T

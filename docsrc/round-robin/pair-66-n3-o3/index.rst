@@ -1,5 +1,7 @@
 :type: pair
 :order: 66
+:excerpt: Round-robin step 66/20,503 constructing from points N3 and O3: +544 points, +0 lines, +2 circles, and +4 new golden sections.
+:card_image: _static/svg/rr/pair_66/overlay.svg
 
 ================
 Pair 66: N3 — O3

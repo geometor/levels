@@ -1,5 +1,7 @@
 :type: pair
 :order: 54
+:excerpt: Round-robin step 54/20,503 constructing from points B3 and C3: +573 points, +1 lines, +2 circles, and +8 new golden sections.
+:card_image: _static/svg/rr/pair_54/overlay.svg
 
 ================
 Pair 54: B3 — C3

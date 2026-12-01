@@ -1,5 +1,7 @@
 :type: pair
 :order: 9
+:excerpt: Round-robin step 9/20,503 constructing from points I and J: +112 points, +1 lines, +2 circles, and +5 new golden sections.
+:card_image: _static/svg/rr/pair_09/overlay.svg
 
 ==============
 Pair 09: I — J

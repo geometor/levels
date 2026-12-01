@@ -1,5 +1,7 @@
 :type: pair
 :order: 56
+:excerpt: Round-robin step 56/20,503 constructing from points D3 and E3: +749 points, +1 lines, +2 circles, and +4 new golden sections.
+:card_image: _static/svg/rr/pair_56/overlay.svg
 
 ================
 Pair 56: D3 — E3

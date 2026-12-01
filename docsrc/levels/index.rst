@@ -6,7 +6,7 @@
 :author: phi ARCHITECT
 :year: 2026
 :excerpt: Iterative constructive closure of the Euclidean plane starting from two given points A and B.
-:description: Levels (L₀ → L₁ → L₂ → L₃) Formal definition of the iterative Euclidean closure from two seed points pan/zoom SVG explorers for Level 1, Level 2 (34 golden sections).
+:description: Levels (L₀ → L₁ → L₂ → L₃): formal definition of iterative Euclidean closure from two seed points with pan/zoom SVG explorers for Level 1, Level 2 (34 golden sections), and Level 3.
 :card_image: _static/svg/l2/l2_overview.svg
 
 ======

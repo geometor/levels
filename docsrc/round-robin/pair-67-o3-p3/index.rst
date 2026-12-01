@@ -1,5 +1,6 @@
 :type: pair
 :order: 67
+:excerpt: Round-robin step 67/20,503 constructing from points O3 and P3: +828 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 67: O3 — P3

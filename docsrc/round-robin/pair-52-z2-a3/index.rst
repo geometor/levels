@@ -1,5 +1,6 @@
 :type: pair
 :order: 52
+:excerpt: Round-robin step 52/20,503 constructing from points Z2 and A3: +464 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 52: Z2 — A3

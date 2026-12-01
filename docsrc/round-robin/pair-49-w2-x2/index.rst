@@ -1,5 +1,7 @@
 :type: pair
 :order: 49
+:excerpt: Round-robin step 49/20,503 constructing from points W2 and X2: +587 points, +1 lines, +2 circles, and +1 new golden sections.
+:card_image: _static/svg/rr/pair_49/overlay.svg
 
 ================
 Pair 49: W2 — X2

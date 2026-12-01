@@ -1,5 +1,7 @@
 :type: pair
 :order: 7
+:excerpt: Round-robin step 7/20,503 constructing from points G and H: +72 points, +1 lines, +2 circles, and +9 new golden sections.
+:card_image: _static/svg/rr/pair_07/overlay.svg
 
 ==============
 Pair 07: G — H

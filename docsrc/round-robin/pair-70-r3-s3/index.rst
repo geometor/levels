@@ -1,5 +1,7 @@
 :type: pair
 :order: 70
+:excerpt: Round-robin step 70/20,503 constructing from points R3 and S3: +856 points, +1 lines, +2 circles, and +9 new golden sections.
+:card_image: _static/svg/rr/pair_70/overlay.svg
 
 ================
 Pair 70: R3 — S3

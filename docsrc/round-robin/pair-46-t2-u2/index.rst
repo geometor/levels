@@ -1,5 +1,7 @@
 :type: pair
 :order: 46
+:excerpt: Round-robin step 46/20,503 constructing from points T2 and U2: +423 points, +0 lines, +2 circles, and +6 new golden sections.
+:card_image: _static/svg/rr/pair_46/overlay.svg
 
 ================
 Pair 46: T2 — U2

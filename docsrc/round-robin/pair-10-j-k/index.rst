@@ -1,5 +1,7 @@
 :type: pair
 :order: 10
+:excerpt: Round-robin step 10/20,503 constructing from points J and K: +149 points, +1 lines, +2 circles, and +34 new golden sections.
+:card_image: _static/svg/rr/pair_10/overlay.svg
 
 ==============
 Pair 10: J — K

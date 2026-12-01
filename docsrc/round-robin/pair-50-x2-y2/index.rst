@@ -1,5 +1,7 @@
 :type: pair
 :order: 50
+:excerpt: Round-robin step 50/20,503 constructing from points X2 and Y2: +452 points, +0 lines, +2 circles, and +7 new golden sections.
+:card_image: _static/svg/rr/pair_50/overlay.svg
 
 ================
 Pair 50: X2 — Y2

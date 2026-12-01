@@ -1,5 +1,7 @@
 :type: pair
 :order: 6
+:excerpt: Round-robin step 6/20,503 constructing from points F and G: +66 points, +1 lines, +2 circles, and +2 new golden sections.
+:card_image: _static/svg/rr/pair_06/overlay.svg
 
 ==============
 Pair 06: F — G

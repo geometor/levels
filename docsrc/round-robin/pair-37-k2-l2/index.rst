@@ -1,5 +1,7 @@
 :type: pair
 :order: 37
+:excerpt: Round-robin step 37/20,503 constructing from points K2 and L2: +360 points, +0 lines, +2 circles, and +4 new golden sections.
+:card_image: _static/svg/rr/pair_37/overlay.svg
 
 ================
 Pair 37: K2 — L2

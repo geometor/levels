@@ -1,5 +1,6 @@
 :type: pair
 :order: 41
+:excerpt: Round-robin step 41/20,503 constructing from points O2 and P2: +392 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 41: O2 — P2
