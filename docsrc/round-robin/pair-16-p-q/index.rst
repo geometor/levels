@@ -1,5 +1,7 @@
 :type: pair
 :order: 16
+:excerpt: Round-robin step 16/20,503 constructing from points P and Q: +159 points, +1 lines, +2 circles, and +7 new golden sections.
+:card_image: _static/svg/rr/pair_16/overlay.svg
 
 ==============
 Pair 16: P — Q

@@ -1,5 +1,6 @@
 :type: pair
 :order: 58
+:excerpt: Round-robin step 58/20,503 constructing from points F3 and G3: +426 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 58: F3 — G3

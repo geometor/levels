@@ -1,5 +1,7 @@
 :type: pair
 :order: 15
+:excerpt: Round-robin step 15/20,503 constructing from points O and P: +179 points, +1 lines, +2 circles, and +20 new golden sections.
+:card_image: _static/svg/rr/pair_15/overlay.svg
 
 ==============
 Pair 15: O — P

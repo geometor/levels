@@ -1,5 +1,7 @@
 :type: pair
 :order: 64
+:excerpt: Round-robin step 64/20,503 constructing from points L3 and M3: +773 points, +1 lines, +2 circles, and +2 new golden sections.
+:card_image: _static/svg/rr/pair_64/overlay.svg
 
 ================
 Pair 64: L3 — M3

@@ -1,5 +1,6 @@
 :type: pair
 :order: 47
+:excerpt: Round-robin step 47/20,503 constructing from points U2 and V2: +462 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 47: U2 — V2

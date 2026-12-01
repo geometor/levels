@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.3.2 (2026-12-01)
+------------------
+
+- **changed**: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text ``:excerpt:`` descriptions and representative ``:card_image:`` graphics, and wire Euclid references to canonical ``geometor/euclid`` InterSphinx records via ``publish v0.11.0``.
+
 0.3.1 (2026-11-29)
 ------------------
 

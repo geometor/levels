@@ -1,5 +1,6 @@
 :type: pair
 :order: 39
+:excerpt: Round-robin step 39/20,503 constructing from points M2 and N2: +400 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 39: M2 — N2

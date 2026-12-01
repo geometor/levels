@@ -1,5 +1,7 @@
 :type: pair
 :order: 36
+:excerpt: Round-robin step 36/20,503 constructing from points J2 and K2: +536 points, +1 lines, +2 circles, and +11 new golden sections.
+:card_image: _static/svg/rr/pair_36/overlay.svg
 
 ================
 Pair 36: J2 — K2

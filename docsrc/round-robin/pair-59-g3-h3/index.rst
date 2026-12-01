@@ -1,5 +1,6 @@
 :type: pair
 :order: 59
+:excerpt: Round-robin step 59/20,503 constructing from points G3 and H3: +669 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 59: G3 — H3

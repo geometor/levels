@@ -1,5 +1,7 @@
 :type: pair
 :order: 24
+:excerpt: Round-robin step 24/20,503 constructing from points X and Y: +318 points, +1 lines, +2 circles, and +55 new golden sections.
+:card_image: _static/svg/rr/pair_24/overlay.svg
 
 ==============
 Pair 24: X — Y

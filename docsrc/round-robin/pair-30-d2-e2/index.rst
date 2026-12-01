@@ -1,5 +1,7 @@
 :type: pair
 :order: 30
+:excerpt: Round-robin step 30/20,503 constructing from points D2 and E2: +293 points, +1 lines, +2 circles, and +1 new golden sections.
+:card_image: _static/svg/rr/pair_30/overlay.svg
 
 ================
 Pair 30: D2 — E2

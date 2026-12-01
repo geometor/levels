@@ -1,5 +1,7 @@
 :type: pair
 :order: 14
+:excerpt: Round-robin step 14/20,503 constructing from points N and O: +136 points, +1 lines, +2 circles, and +47 new golden sections.
+:card_image: _static/svg/rr/pair_14/overlay.svg
 
 ==============
 Pair 14: N — O

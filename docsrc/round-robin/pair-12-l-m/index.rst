@@ -1,5 +1,7 @@
 :type: pair
 :order: 12
+:excerpt: Round-robin step 12/20,503 constructing from points L and M: +181 points, +1 lines, +2 circles, and +61 new golden sections.
+:card_image: _static/svg/rr/pair_12/overlay.svg
 
 ==============
 Pair 12: L — M

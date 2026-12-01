@@ -1,5 +1,7 @@
 :type: pair
 :order: 45
+:excerpt: Round-robin step 45/20,503 constructing from points S2 and T2: +436 points, +0 lines, +2 circles, and +2 new golden sections.
+:card_image: _static/svg/rr/pair_45/overlay.svg
 
 ================
 Pair 45: S2 — T2

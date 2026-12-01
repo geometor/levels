@@ -1,5 +1,7 @@
 :type: pair
 :order: 63
+:excerpt: Round-robin step 63/20,503 constructing from points K3 and L3: +864 points, +1 lines, +2 circles, and +2 new golden sections.
+:card_image: _static/svg/rr/pair_63/overlay.svg
 
 ================
 Pair 63: K3 — L3

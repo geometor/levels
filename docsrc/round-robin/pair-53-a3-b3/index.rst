@@ -1,5 +1,6 @@
 :type: pair
 :order: 53
+:excerpt: Round-robin step 53/20,503 constructing from points A3 and B3: +50 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 53: A3 — B3

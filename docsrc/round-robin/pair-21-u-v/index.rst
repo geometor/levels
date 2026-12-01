@@ -1,5 +1,7 @@
 :type: pair
 :order: 21
+:excerpt: Round-robin step 21/20,503 constructing from points U and V: +297 points, +1 lines, +2 circles, and +31 new golden sections.
+:card_image: _static/svg/rr/pair_21/overlay.svg
 
 ==============
 Pair 21: U — V

@@ -1,5 +1,6 @@
 :type: pair
 :order: 27
+:excerpt: Round-robin step 27/20,503 constructing from points A2 and B2: +268 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 27: A2 — B2

@@ -1,5 +1,6 @@
 :type: pair
 :order: 61
+:excerpt: Round-robin step 61/20,503 constructing from points I3 and J3: +806 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 61: I3 — J3

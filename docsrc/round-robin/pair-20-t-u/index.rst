@@ -1,5 +1,7 @@
 :type: pair
 :order: 20
+:excerpt: Round-robin step 20/20,503 constructing from points T and U: +295 points, +1 lines, +2 circles, and +26 new golden sections.
+:card_image: _static/svg/rr/pair_20/overlay.svg
 
 ==============
 Pair 20: T — U

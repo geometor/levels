@@ -1,5 +1,7 @@
 :type: pair
 :order: 32
+:excerpt: Round-robin step 32/20,503 constructing from points F2 and G2: +444 points, +1 lines, +2 circles, and +123 new golden sections.
+:card_image: _static/svg/rr/pair_32/overlay.svg
 
 ================
 Pair 32: F2 — G2

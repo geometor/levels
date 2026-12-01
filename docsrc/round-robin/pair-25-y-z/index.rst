@@ -1,5 +1,7 @@
 :type: pair
 :order: 25
+:excerpt: Round-robin step 25/20,503 constructing from points Y and Z: +382 points, +1 lines, +2 circles, and +5 new golden sections.
+:card_image: _static/svg/rr/pair_25/overlay.svg
 
 ==============
 Pair 25: Y — Z

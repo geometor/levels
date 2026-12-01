@@ -1,5 +1,7 @@
 :type: pair
 :order: 13
+:excerpt: Round-robin step 13/20,503 constructing from points M and N: +133 points, +1 lines, +2 circles, and +52 new golden sections.
+:card_image: _static/svg/rr/pair_13/overlay.svg
 
 ==============
 Pair 13: M — N
