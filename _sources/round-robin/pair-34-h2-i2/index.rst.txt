@@ -1,5 +1,7 @@
 :type: pair
 :order: 34
+:excerpt: Round-robin step 34/20,503 constructing from points H2 and I2: +482 points, +1 lines, +2 circles, and +74 new golden sections.
+:card_image: _static/svg/rr/pair_34/overlay.svg
 
 ================
 Pair 34: H2 — I2

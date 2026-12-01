@@ -1,5 +1,6 @@
 :type: pair
 :order: 48
+:excerpt: Round-robin step 48/20,503 constructing from points V2 and W2: +61 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 48: V2 — W2

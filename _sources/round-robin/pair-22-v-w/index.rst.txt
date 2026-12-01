@@ -1,5 +1,7 @@
 :type: pair
 :order: 22
+:excerpt: Round-robin step 22/20,503 constructing from points V and W: +226 points, +0 lines, +2 circles, and +12 new golden sections.
+:card_image: _static/svg/rr/pair_22/overlay.svg
 
 ==============
 Pair 22: V — W

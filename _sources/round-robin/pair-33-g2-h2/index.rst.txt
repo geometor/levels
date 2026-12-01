@@ -1,5 +1,7 @@
 :type: pair
 :order: 33
+:excerpt: Round-robin step 33/20,503 constructing from points G2 and H2: +461 points, +1 lines, +2 circles, and +91 new golden sections.
+:card_image: _static/svg/rr/pair_33/overlay.svg
 
 ================
 Pair 33: G2 — H2

@@ -1,5 +1,7 @@
 :type: pair
 :order: 11
+:excerpt: Round-robin step 11/20,503 constructing from points K and L: +180 points, +1 lines, +2 circles, and +45 new golden sections.
+:card_image: _static/svg/rr/pair_11/overlay.svg
 
 ==============
 Pair 11: K — L

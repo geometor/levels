@@ -1,5 +1,7 @@
 :type: pair
 :order: 26
+:excerpt: Round-robin step 26/20,503 constructing from points Z and A2: +276 points, +0 lines, +2 circles, and +3 new golden sections.
+:card_image: _static/svg/rr/pair_26/overlay.svg
 
 ===============
 Pair 26: Z — A2

@@ -1,5 +1,7 @@
 :type: pair
 :order: 35
+:excerpt: Round-robin step 35/20,503 constructing from points I2 and J2: +338 points, +0 lines, +2 circles, and +23 new golden sections.
+:card_image: _static/svg/rr/pair_35/overlay.svg
 
 ================
 Pair 35: I2 — J2

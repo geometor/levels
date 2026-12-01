@@ -1,5 +1,7 @@
 :type: pair
 :order: 51
+:excerpt: Round-robin step 51/20,503 constructing from points Y2 and Z2: +446 points, +0 lines, +2 circles, and +2 new golden sections.
+:card_image: _static/svg/rr/pair_51/overlay.svg
 
 ================
 Pair 51: Y2 — Z2

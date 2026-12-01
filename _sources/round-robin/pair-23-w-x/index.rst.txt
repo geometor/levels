@@ -1,5 +1,7 @@
 :type: pair
 :order: 23
+:excerpt: Round-robin step 23/20,503 constructing from points W and X: +279 points, +1 lines, +2 circles, and +74 new golden sections.
+:card_image: _static/svg/rr/pair_23/overlay.svg
 
 ==============
 Pair 23: W — X

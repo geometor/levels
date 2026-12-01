@@ -31,7 +31,7 @@
       "url": "https://geometor.github.io/levels/approaches/",
       "kicker": "GEOMETOR • levels",
       "hero_kicker": "2026",
-      "description": "Approaches & Discoveries Comparative benchmarks and milestone counts across sequential, round-robin interleaved, A-first, full-line.",
+      "description": "Approaches & Discoveries: comparative benchmarks and milestone counts across sequential, round-robin interleaved, A-first, and full-line Euclidean closure runs.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image": "https://geometor.github.io/levels/_static/svg/l3/l3_01.svg",
@@ -50,7 +50,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/levels/changelog.html",
       "kicker": "GEOMETOR • levels",
-      "description": "Updated docsrc/_static/js/svg_switcher.js to delegate MathJax initialization to window.GeometorMath.ensureMathJax() when available and align fallback configuration with MathJax v4 click-to-zoom and line-breaking settings.",
+      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "changelog"
@@ -159,7 +159,7 @@
       "url": "https://geometor.github.io/levels/levels/",
       "kicker": "GEOMETOR • levels",
       "hero_kicker": "2026",
-      "description": "Levels (L₀ → L₁ → L₂ → L₃) Formal definition of the iterative Euclidean closure from two seed points pan/zoom SVG explorers for Level 1, Level 2 (34 golden sections).",
+      "description": "Levels (L₀ → L₁ → L₂ → L₃): formal definition of iterative Euclidean closure from two seed points with pan/zoom SVG explorers for Level 1, Level 2 (34 golden sections), and Level 3.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image": "https://geometor.github.io/levels/_static/svg/l2/l2_overview.svg",
@@ -321,7 +321,7 @@
       "title": "Round Robin Pairs",
       "url": "https://geometor.github.io/levels/round-robin/",
       "kicker": "GEOMETOR • levels",
-      "description": "Round Robin Pairs (06–70) Step-by-step progression through all 65 active Level 3 round-robin pairs from Pair 06 (F.",
+      "description": "Round Robin Pairs (06–70): step-by-step progression through all 65 active Level 3 round-robin pairs from Pair 06 (F — G) through Pair 70 (R3 — S3), tracking newly discovered golden sections and ancestor trees.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image": "https://geometor.github.io/levels/_static/svg/rr/pair_12/overlay.svg",
@@ -335,8 +335,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-06-f-g/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 6/20,503 constructing from points F and G: +66 points, +1 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_06/overlay.svg",
       "image_alt": "Pair 06: F — G"
     },
     "round-robin/pair-07-g-h/index": {
@@ -347,8 +348,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-07-g-h/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 7/20,503 constructing from points G and H: +72 points, +1 lines, +2 circles, and +9 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_07/overlay.svg",
       "image_alt": "Pair 07: G — H"
     },
     "round-robin/pair-08-h-i/index": {
@@ -359,8 +361,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-08-h-i/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 8/20,503 constructing from points H and I: +48 points, +1 lines, +1 circles, and +4 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_08/overlay.svg",
       "image_alt": "Pair 08: H — I"
     },
     "round-robin/pair-09-i-j/index": {
@@ -371,8 +374,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-09-i-j/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 9/20,503 constructing from points I and J: +112 points, +1 lines, +2 circles, and +5 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_09/overlay.svg",
       "image_alt": "Pair 09: I — J"
     },
     "round-robin/pair-10-j-k/index": {
@@ -383,8 +387,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-10-j-k/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 10/20,503 constructing from points J and K: +149 points, +1 lines, +2 circles, and +34 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_10/overlay.svg",
       "image_alt": "Pair 10: J — K"
     },
     "round-robin/pair-11-k-l/index": {
@@ -395,8 +400,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-11-k-l/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 11/20,503 constructing from points K and L: +180 points, +1 lines, +2 circles, and +45 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_11/overlay.svg",
       "image_alt": "Pair 11: K — L"
     },
     "round-robin/pair-12-l-m/index": {
@@ -407,8 +413,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-12-l-m/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 12/20,503 constructing from points L and M: +181 points, +1 lines, +2 circles, and +61 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_12/overlay.svg",
       "image_alt": "Pair 12: L — M"
     },
     "round-robin/pair-13-m-n/index": {
@@ -419,8 +426,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-13-m-n/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 13/20,503 constructing from points M and N: +133 points, +1 lines, +2 circles, and +52 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_13/overlay.svg",
       "image_alt": "Pair 13: M — N"
     },
     "round-robin/pair-14-n-o/index": {
@@ -431,8 +439,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-14-n-o/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 14/20,503 constructing from points N and O: +136 points, +1 lines, +2 circles, and +47 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_14/overlay.svg",
       "image_alt": "Pair 14: N — O"
     },
     "round-robin/pair-15-o-p/index": {
@@ -443,8 +452,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-15-o-p/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 15/20,503 constructing from points O and P: +179 points, +1 lines, +2 circles, and +20 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_15/overlay.svg",
       "image_alt": "Pair 15: O — P"
     },
     "round-robin/pair-16-p-q/index": {
@@ -455,8 +465,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-16-p-q/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 16/20,503 constructing from points P and Q: +159 points, +1 lines, +2 circles, and +7 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_16/overlay.svg",
       "image_alt": "Pair 16: P — Q"
     },
     "round-robin/pair-17-q-r/index": {
@@ -467,8 +478,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-17-q-r/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 17/20,503 constructing from points Q and R: +189 points, +1 lines, +2 circles, and +8 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_17/overlay.svg",
       "image_alt": "Pair 17: Q — R"
     },
     "round-robin/pair-18-r-s/index": {
@@ -479,8 +491,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-18-r-s/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 18/20,503 constructing from points R and S: +161 points, +1 lines, +2 circles, and +45 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_18/overlay.svg",
       "image_alt": "Pair 18: R — S"
     },
     "round-robin/pair-19-s-t/index": {
@@ -491,8 +504,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-19-s-t/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 19/20,503 constructing from points S and T: +281 points, +1 lines, +2 circles, and +86 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_19/overlay.svg",
       "image_alt": "Pair 19: S — T"
     },
     "round-robin/pair-20-t-u/index": {
@@ -503,8 +517,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-20-t-u/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 20/20,503 constructing from points T and U: +295 points, +1 lines, +2 circles, and +26 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_20/overlay.svg",
       "image_alt": "Pair 20: T — U"
     },
     "round-robin/pair-21-u-v/index": {
@@ -515,8 +530,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-21-u-v/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 21/20,503 constructing from points U and V: +297 points, +1 lines, +2 circles, and +31 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_21/overlay.svg",
       "image_alt": "Pair 21: U — V"
     },
     "round-robin/pair-22-v-w/index": {
@@ -527,8 +543,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-22-v-w/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 22/20,503 constructing from points V and W: +226 points, +0 lines, +2 circles, and +12 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_22/overlay.svg",
       "image_alt": "Pair 22: V — W"
     },
     "round-robin/pair-23-w-x/index": {
@@ -539,8 +556,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-23-w-x/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 23/20,503 constructing from points W and X: +279 points, +1 lines, +2 circles, and +74 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_23/overlay.svg",
       "image_alt": "Pair 23: W — X"
     },
     "round-robin/pair-24-x-y/index": {
@@ -551,8 +569,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-24-x-y/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 24/20,503 constructing from points X and Y: +318 points, +1 lines, +2 circles, and +55 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_24/overlay.svg",
       "image_alt": "Pair 24: X — Y"
     },
     "round-robin/pair-25-y-z/index": {
@@ -563,8 +582,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-25-y-z/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 25/20,503 constructing from points Y and Z: +382 points, +1 lines, +2 circles, and +5 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_25/overlay.svg",
       "image_alt": "Pair 25: Y — Z"
     },
     "round-robin/pair-26-z-a2/index": {
@@ -575,8 +595,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-26-z-a2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 26/20,503 constructing from points Z and A2: +276 points, +0 lines, +2 circles, and +3 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_26/overlay.svg",
       "image_alt": "Pair 26: Z — A2"
     },
     "round-robin/pair-27-a2-b2/index": {
@@ -587,7 +608,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-27-a2-b2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 27/20,503 constructing from points A2 and B2: +268 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 27: A2 — B2"
     },
@@ -599,8 +620,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-28-b2-c2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 28/20,503 constructing from points B2 and C2: +266 points, +1 lines, +2 circles, and +3 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_28/overlay.svg",
       "image_alt": "Pair 28: B2 — C2"
     },
     "round-robin/pair-29-c2-d2/index": {
@@ -611,8 +633,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-29-c2-d2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 29/20,503 constructing from points C2 and D2: +294 points, +0 lines, +2 circles, and +6 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_29/overlay.svg",
       "image_alt": "Pair 29: C2 — D2"
     },
     "round-robin/pair-30-d2-e2/index": {
@@ -623,8 +646,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-30-d2-e2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 30/20,503 constructing from points D2 and E2: +293 points, +1 lines, +2 circles, and +1 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_30/overlay.svg",
       "image_alt": "Pair 30: D2 — E2"
     },
     "round-robin/pair-31-e2-f2/index": {
@@ -635,8 +659,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-31-e2-f2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 31/20,503 constructing from points E2 and F2: +370 points, +1 lines, +2 circles, and +69 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_31/overlay.svg",
       "image_alt": "Pair 31: E2 — F2"
     },
     "round-robin/pair-32-f2-g2/index": {
@@ -647,8 +672,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-32-f2-g2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 32/20,503 constructing from points F2 and G2: +444 points, +1 lines, +2 circles, and +123 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_32/overlay.svg",
       "image_alt": "Pair 32: F2 — G2"
     },
     "round-robin/pair-33-g2-h2/index": {
@@ -659,8 +685,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-33-g2-h2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 33/20,503 constructing from points G2 and H2: +461 points, +1 lines, +2 circles, and +91 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_33/overlay.svg",
       "image_alt": "Pair 33: G2 — H2"
     },
     "round-robin/pair-34-h2-i2/index": {
@@ -671,8 +698,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-34-h2-i2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 34/20,503 constructing from points H2 and I2: +482 points, +1 lines, +2 circles, and +74 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_34/overlay.svg",
       "image_alt": "Pair 34: H2 — I2"
     },
     "round-robin/pair-35-i2-j2/index": {
@@ -683,8 +711,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-35-i2-j2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 35/20,503 constructing from points I2 and J2: +338 points, +0 lines, +2 circles, and +23 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_35/overlay.svg",
       "image_alt": "Pair 35: I2 — J2"
     },
     "round-robin/pair-36-j2-k2/index": {
@@ -695,8 +724,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-36-j2-k2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 36/20,503 constructing from points J2 and K2: +536 points, +1 lines, +2 circles, and +11 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_36/overlay.svg",
       "image_alt": "Pair 36: J2 — K2"
     },
     "round-robin/pair-37-k2-l2/index": {
@@ -707,8 +737,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-37-k2-l2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 37/20,503 constructing from points K2 and L2: +360 points, +0 lines, +2 circles, and +4 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_37/overlay.svg",
       "image_alt": "Pair 37: K2 — L2"
     },
     "round-robin/pair-38-l2-m2/index": {
@@ -719,7 +750,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-38-l2-m2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 38/20,503 constructing from points L2 and M2: +481 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 38: L2 — M2"
     },
@@ -731,7 +762,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-39-m2-n2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 39/20,503 constructing from points M2 and N2: +400 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 39: M2 — N2"
     },
@@ -743,8 +774,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-40-n2-o2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 40/20,503 constructing from points N2 and O2: +453 points, +1 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_40/overlay.svg",
       "image_alt": "Pair 40: N2 — O2"
     },
     "round-robin/pair-41-o2-p2/index": {
@@ -755,7 +787,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-41-o2-p2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 41/20,503 constructing from points O2 and P2: +392 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 41: O2 — P2"
     },
@@ -767,7 +799,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-42-p2-q2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 42/20,503 constructing from points P2 and Q2: +601 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 42: P2 — Q2"
     },
@@ -779,8 +811,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-43-q2-r2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 43/20,503 constructing from points Q2 and R2: +517 points, +1 lines, +2 circles, and +31 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_43/overlay.svg",
       "image_alt": "Pair 43: Q2 — R2"
     },
     "round-robin/pair-44-r2-s2/index": {
@@ -791,8 +824,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-44-r2-s2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 44/20,503 constructing from points R2 and S2: +643 points, +1 lines, +2 circles, and +1 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_44/overlay.svg",
       "image_alt": "Pair 44: R2 — S2"
     },
     "round-robin/pair-45-s2-t2/index": {
@@ -803,8 +837,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-45-s2-t2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 45/20,503 constructing from points S2 and T2: +436 points, +0 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_45/overlay.svg",
       "image_alt": "Pair 45: S2 — T2"
     },
     "round-robin/pair-46-t2-u2/index": {
@@ -815,8 +850,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-46-t2-u2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 46/20,503 constructing from points T2 and U2: +423 points, +0 lines, +2 circles, and +6 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_46/overlay.svg",
       "image_alt": "Pair 46: T2 — U2"
     },
     "round-robin/pair-47-u2-v2/index": {
@@ -827,7 +863,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-47-u2-v2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 47/20,503 constructing from points U2 and V2: +462 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 47: U2 — V2"
     },
@@ -839,7 +875,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-48-v2-w2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 48/20,503 constructing from points V2 and W2: +61 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 48: V2 — W2"
     },
@@ -851,8 +887,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-49-w2-x2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 49/20,503 constructing from points W2 and X2: +587 points, +1 lines, +2 circles, and +1 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_49/overlay.svg",
       "image_alt": "Pair 49: W2 — X2"
     },
     "round-robin/pair-50-x2-y2/index": {
@@ -863,8 +900,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-50-x2-y2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 50/20,503 constructing from points X2 and Y2: +452 points, +0 lines, +2 circles, and +7 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_50/overlay.svg",
       "image_alt": "Pair 50: X2 — Y2"
     },
     "round-robin/pair-51-y2-z2/index": {
@@ -875,8 +913,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-51-y2-z2/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 51/20,503 constructing from points Y2 and Z2: +446 points, +0 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_51/overlay.svg",
       "image_alt": "Pair 51: Y2 — Z2"
     },
     "round-robin/pair-52-z2-a3/index": {
@@ -887,7 +926,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-52-z2-a3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 52/20,503 constructing from points Z2 and A3: +464 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 52: Z2 — A3"
     },
@@ -899,7 +938,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-53-a3-b3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 53/20,503 constructing from points A3 and B3: +50 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 53: A3 — B3"
     },
@@ -911,8 +950,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-54-b3-c3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 54/20,503 constructing from points B3 and C3: +573 points, +1 lines, +2 circles, and +8 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_54/overlay.svg",
       "image_alt": "Pair 54: B3 — C3"
     },
     "round-robin/pair-55-c3-d3/index": {
@@ -923,8 +963,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-55-c3-d3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 55/20,503 constructing from points C3 and D3: +632 points, +1 lines, +2 circles, and +15 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_55/overlay.svg",
       "image_alt": "Pair 55: C3 — D3"
     },
     "round-robin/pair-56-d3-e3/index": {
@@ -935,8 +976,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-56-d3-e3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 56/20,503 constructing from points D3 and E3: +749 points, +1 lines, +2 circles, and +4 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_56/overlay.svg",
       "image_alt": "Pair 56: D3 — E3"
     },
     "round-robin/pair-57-e3-f3/index": {
@@ -947,7 +989,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-57-e3-f3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 57/20,503 constructing from points E3 and F3: +738 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 57: E3 — F3"
     },
@@ -959,7 +1001,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-58-f3-g3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 58/20,503 constructing from points F3 and G3: +426 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 58: F3 — G3"
     },
@@ -971,7 +1013,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-59-g3-h3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 59/20,503 constructing from points G3 and H3: +669 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 59: G3 — H3"
     },
@@ -983,7 +1025,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-60-h3-i3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 60/20,503 constructing from points H3 and I3: +437 points, +0 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 60: H3 — I3"
     },
@@ -995,7 +1037,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-61-i3-j3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 61/20,503 constructing from points I3 and J3: +806 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 61: I3 — J3"
     },
@@ -1007,8 +1049,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-62-j3-k3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 62/20,503 constructing from points J3 and K3: +782 points, +1 lines, +2 circles, and +29 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_62/overlay.svg",
       "image_alt": "Pair 62: J3 — K3"
     },
     "round-robin/pair-63-k3-l3/index": {
@@ -1019,8 +1062,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-63-k3-l3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 63/20,503 constructing from points K3 and L3: +864 points, +1 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_63/overlay.svg",
       "image_alt": "Pair 63: K3 — L3"
     },
     "round-robin/pair-64-l3-m3/index": {
@@ -1031,8 +1075,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-64-l3-m3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 64/20,503 constructing from points L3 and M3: +773 points, +1 lines, +2 circles, and +2 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_64/overlay.svg",
       "image_alt": "Pair 64: L3 — M3"
     },
     "round-robin/pair-65-m3-n3/index": {
@@ -1043,7 +1088,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-65-m3-n3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 65/20,503 constructing from points M3 and N3: +844 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 65: M3 — N3"
     },
@@ -1055,8 +1100,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-66-n3-o3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 66/20,503 constructing from points N3 and O3: +544 points, +0 lines, +2 circles, and +4 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_66/overlay.svg",
       "image_alt": "Pair 66: N3 — O3"
     },
     "round-robin/pair-67-o3-p3/index": {
@@ -1067,7 +1113,7 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-67-o3-p3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 67/20,503 constructing from points O3 and P3: +828 points, +1 lines, +2 circles, and +0 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Pair 67: O3 — P3"
     },
@@ -1079,8 +1125,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-68-p3-q3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 68/20,503 constructing from points P3 and Q3: +561 points, +0 lines, +2 circles, and +9 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_68/overlay.svg",
       "image_alt": "Pair 68: P3 — Q3"
     },
     "round-robin/pair-69-q3-r3/index": {
@@ -1091,8 +1138,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-69-q3-r3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 69/20,503 constructing from points Q3 and R3: +867 points, +1 lines, +2 circles, and +8 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_69/overlay.svg",
       "image_alt": "Pair 69: Q3 — R3"
     },
     "round-robin/pair-70-r3-s3/index": {
@@ -1103,8 +1151,9 @@
       "url": "https://geometor.github.io/levels/round-robin/pair-70-r3-s3/",
       "kicker": "GEOMETOR • levels",
       "description": "Round-robin step 70/20,503 constructing from points R3 and S3: +856 points, +1 lines, +2 circles, and +9 new golden sections.",
-      "description_source": "fallback",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/rr/pair_70/overlay.svg",
       "image_alt": "Pair 70: R3 — S3"
     },
     "todos/index": {

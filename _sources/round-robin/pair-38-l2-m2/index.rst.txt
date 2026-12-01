@@ -1,5 +1,6 @@
 :type: pair
 :order: 38
+:excerpt: Round-robin step 38/20,503 constructing from points L2 and M2: +481 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 38: L2 — M2

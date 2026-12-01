@@ -1,5 +1,7 @@
 :type: pair
 :order: 28
+:excerpt: Round-robin step 28/20,503 constructing from points B2 and C2: +266 points, +1 lines, +2 circles, and +3 new golden sections.
+:card_image: _static/svg/rr/pair_28/overlay.svg
 
 ================
 Pair 28: B2 — C2

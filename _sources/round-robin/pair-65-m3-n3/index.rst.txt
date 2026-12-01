@@ -1,5 +1,6 @@
 :type: pair
 :order: 65
+:excerpt: Round-robin step 65/20,503 constructing from points M3 and N3: +844 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 65: M3 — N3

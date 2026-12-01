@@ -1,5 +1,7 @@
 :type: pair
 :order: 8
+:excerpt: Round-robin step 8/20,503 constructing from points H and I: +48 points, +1 lines, +1 circles, and +4 new golden sections.
+:card_image: _static/svg/rr/pair_08/overlay.svg
 
 ==============
 Pair 08: H — I

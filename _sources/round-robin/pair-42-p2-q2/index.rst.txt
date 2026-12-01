@@ -1,5 +1,6 @@
 :type: pair
 :order: 42
+:excerpt: Round-robin step 42/20,503 constructing from points P2 and Q2: +601 points, +1 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 42: P2 — Q2

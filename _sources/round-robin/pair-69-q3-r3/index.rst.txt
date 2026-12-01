@@ -1,5 +1,7 @@
 :type: pair
 :order: 69
+:excerpt: Round-robin step 69/20,503 constructing from points Q3 and R3: +867 points, +1 lines, +2 circles, and +8 new golden sections.
+:card_image: _static/svg/rr/pair_69/overlay.svg
 
 ================
 Pair 69: Q3 — R3

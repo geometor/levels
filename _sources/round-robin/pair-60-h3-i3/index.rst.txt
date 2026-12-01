@@ -1,5 +1,6 @@
 :type: pair
 :order: 60
+:excerpt: Round-robin step 60/20,503 constructing from points H3 and I3: +437 points, +0 lines, +2 circles, and +0 new golden sections.
 
 ================
 Pair 60: H3 — I3

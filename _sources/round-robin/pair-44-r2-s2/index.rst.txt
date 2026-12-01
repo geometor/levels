@@ -1,5 +1,7 @@
 :type: pair
 :order: 44
+:excerpt: Round-robin step 44/20,503 constructing from points R2 and S2: +643 points, +1 lines, +2 circles, and +1 new golden sections.
+:card_image: _static/svg/rr/pair_44/overlay.svg
 
 ================
 Pair 44: R2 — S2
