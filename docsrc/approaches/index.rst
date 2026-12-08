@@ -8,6 +8,8 @@
 :excerpt: Constructive depth stratification, pair-closure algorithms, and golden-section discoveries across Euclidean Levels 0–3.
 :description: Approaches & Discoveries: comparative benchmarks and milestone counts across sequential, round-robin interleaved, A-first, and full-line Euclidean closure runs.
 :card_image: _static/svg/l3/l3_01.svg
+:kicker: Euclidean Closure · 2026 · Benchmarks Across Levels 0–3
+:media_style: vector
 
 =========================
 Approaches & Discoveries
