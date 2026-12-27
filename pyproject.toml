@@ -17,6 +17,8 @@ classifiers = [
 dependencies = [
     "geometor-model",
     "geometor-divine",
+    "numpy",
+    "pillow",
     "sympy",
 ]
 

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -18,9 +19,11 @@ for _extra_path in (
 
 from photon_platform.publish.global_conf import *  # noqa: E402, F403
 
-import geometor.levels as module  # noqa: E402
-
-version = module.__version__
+_init_text = (_REPO_ROOT / "src" / "geometor" / "levels" / "__init__.py").read_text(
+    encoding="utf-8"
+)
+_ver_match = re.search(r'^__version__\s*=\s*"([^"]+)"', _init_text, re.MULTILINE)
+version = _ver_match.group(1) if _ver_match else "0.0.0"
 
 org = "geometor"
 org_name = "GEOMETOR"

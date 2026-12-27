@@ -35,9 +35,71 @@ import mpmath as mp
 import numpy as np
 import sympy as sp
 import sympy.geometry as spg
-from geometor.model import exact_sign, intersect_2d, zero_test
-from geometor.model.algebra import clean_expr, fast_line_coeffs
-from geometor.model.element import _compute_approx_coords
+
+try:
+    from geometor.model import exact_sign, intersect_2d, zero_test
+except ImportError:
+
+    def zero_test(expr: object) -> bool:
+        """Determine whether ``expr == 0`` using SymPy simplification fallback."""
+        s = sp.simplify(sp.sympify(expr))
+        return bool(s == 0)
+
+    def exact_sign(expr: object) -> int:
+        """Return exact sign (``+1``, ``-1``, or ``0``) using SymPy fallback."""
+        if zero_test(expr):
+            return 0
+        val = complex(sp.N(sp.sympify(expr), 50))
+        return 1 if val.real > 0 else -1
+
+    def intersect_2d(s1: spg.GeometryEntity, s2: spg.GeometryEntity) -> list[spg.Point]:
+        """Compute exact 2D intersections via SymPy fallback."""
+        raw = spg.intersection(s1, s2)
+        return [obj for obj in raw if isinstance(obj, spg.Point)]
+
+
+try:
+    from geometor.model.algebra import clean_expr, fast_line_coeffs
+except ImportError:
+
+    def clean_expr(expr: object) -> sp.Expr:
+        """Canonicalize a SymPy expression using ``sp.simplify`` fallback."""
+        return sp.simplify(sp.sympify(expr))
+
+    def fast_line_coeffs(ln: object) -> tuple[sp.Expr, sp.Expr, sp.Expr]:
+        """Extract exact ``(a, b, c)`` coefficients for a SymPy ``Line`` fallback."""
+        a, b, c = ln.coefficients  # type: ignore[attr-defined]
+        return (sp.sympify(a), sp.sympify(b), sp.sympify(c))
+
+
+try:
+    from geometor.model.element import _compute_approx_coords
+except ImportError:
+
+    def _compute_approx_coords(obj: object) -> tuple[float, ...] | None:
+        """Compute canonical float signature for a SymPy geometric entity fallback."""
+        if isinstance(obj, spg.Point):
+            return (float(obj.x.evalf()), float(obj.y.evalf()))
+        if isinstance(obj, spg.Circle):
+            return (
+                float(obj.center.x.evalf()),
+                float(obj.center.y.evalf()),
+                float(obj.radius.evalf()),
+            )
+        if isinstance(obj, spg.Line):
+            p1x, p1y = float(obj.p1.x.evalf()), float(obj.p1.y.evalf())
+            p2x, p2y = float(obj.p2.x.evalf()), float(obj.p2.y.evalf())
+            a = p1y - p2y
+            b = p2x - p1x
+            c = p1x * p2y - p2x * p1y
+            norm = math.hypot(a, b)
+            if norm == 0.0:
+                return None
+            a, b, c = a / norm, b / norm, c / norm
+            if a < -1e-12 or (abs(a) <= 1e-12 and b < 0.0):
+                a, b, c = -a, -b, -c
+            return (a, b, c)
+        return None
 
 __all__ = [
     "CertificationResult",
