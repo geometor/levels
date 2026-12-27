@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/levels/levels/03-level-3/" />
-  <meta name="description" content="Frontier exploration across \binom{203}{2} = 20,503 pairs — 17,562 unique lines, 32,719 unique circles, and ~2.37 billion intersection slots." />
+  <meta name="description" content="Complete exact symbolic scan across all \binom{203}{2} = 20,503 pairs — 4,449 / 4,449 D_2 symmetry orbits (17,562 unique lines, 32,719 unique circles), yielding 46,534,968 exact SymPy-certified…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Level 3 — Levels • GEOMETOR" />
-  <meta property="og:description" content="Frontier exploration across \binom{203}{2} = 20,503 pairs — 17,562 unique lines, 32,719 unique circles, and ~2.37 billion intersection slots." />
+  <meta property="og:description" content="Complete exact symbolic scan across all \binom{203}{2} = 20,503 pairs — 4,449 / 4,449 D_2 symmetry orbits (17,562 unique lines, 32,719 unique circles), yielding 46,534,968 exact SymPy-certified…" />
   <meta property="og:url" content="https://geometor.github.io/levels/levels/03-level-3/" />
   <meta property="og:image" content="https://geometor.github.io/levels/_static/social/levels.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Levels — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Level 3 — Levels • GEOMETOR" />
-  <meta name="twitter:description" content="Frontier exploration across \binom{203}{2} = 20,503 pairs — 17,562 unique lines, 32,719 unique circles, and ~2.37 billion intersection slots." />
+  <meta name="twitter:description" content="Complete exact symbolic scan across all \binom{203}{2} = 20,503 pairs — 4,449 / 4,449 D_2 symmetry orbits (17,562 unique lines, 32,719 unique circles), yielding 46,534,968 exact SymPy-certified…" />
   <meta name="twitter:image" content="https://geometor.github.io/levels/_static/social/levels.png" />
   <meta name="twitter:image:alt" content="Levels — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=13d04dd5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/svg_switcher.css?v=2cceab35" />
@@ -104,17 +104,543 @@
         <section class="level-1" id="level-3">
         <h1>Level 3<a class="headerlink" href="#level-3" title="Link to this heading">¶</a></h1>
         <div class="lead docutils container">
-        <p>Frontier exploration across <span class="math notranslate nohighlight">\(\binom{203}{2} = 20,503\)</span> pairs — 17,562 unique lines, 32,719 unique circles, and ~2.37 billion intersection slots.</p>
+        <p>Complete exact symbolic scan across all <span class="math notranslate nohighlight">\(\binom{203}{2} = 20,503\)</span> pairs — <strong>4,449 / 4,449</strong> <span class="math notranslate nohighlight">\(D_2\)</span> symmetry orbits (<strong>17,562</strong> unique lines, <strong>32,719</strong> unique circles), yielding <strong>46,534,968</strong> exact SymPy-certified golden sections with <strong>0</strong> false positives.</p>
         </div>
         </section>
-        <section class="level-1" id="combinatorial-frontier">
-        <h1>Combinatorial Frontier<a class="headerlink" href="#combinatorial-frontier" title="Link to this heading">¶</a></h1>
-        <p>At Level 3, the 203 points of <span class="math notranslate nohighlight">\(L_2\)</span> generate <strong>20,503</strong> unordered pairs, <strong>17,562 unique lines</strong>, and <strong>32,719 unique circles</strong> (<strong>50,281</strong> structures total). Because full sequential closure requires evaluating ~2.37 billion intersection slots, we explore Level 3 through targeted traversal orders, parallel intersection, and checkpointed runs (see <a class="reference internal" href="../../approaches/index.html"><span class="doc">Approaches &amp; Discoveries</span></a>).</p>
-        <p>In <strong>Round-Robin Pair 70</strong> (interleaved across lines 0–9), the model reaches <strong>27,251 points</strong>, <strong>56 lines</strong>, <strong>145 circles</strong>, and <strong>1,216 golden sections</strong>.</p>
+        <section class="level-1" id="complete-exact-level-3-results">
+        <h1>Complete Exact Level 3 Results<a class="headerlink" href="#complete-exact-level-3-results" title="Link to this heading">¶</a></h1>
+        <p>At Level 3, the 203 points of <span class="math notranslate nohighlight">\(L_2\)</span> generate <strong>20,503</strong> unordered pairs, <strong>17,562 unique lines</strong>, and <strong>32,719 unique circles</strong> (<strong>50,281</strong> structures total). Exploiting exact Klein 4-group (<span class="math notranslate nohighlight">\(D_2\)</span>) symmetry collapses the 17,562 lines into <strong>4,449 bijective orbits</strong> (<span class="math notranslate nohighlight">\(3.95\times\)</span> reduction), scanned completely via vectorized intersections, a compiled C99 two-pointer screener, 60-digit <code class="docutils literal notranslate"><span class="pre">mpmath</span></code> pre-filtering, and <strong>100% exact SymPy certification</strong> (see <a class="reference internal" href="../../approaches/index.html"><span class="doc">Approaches &amp; Discoveries</span></a>).</p>
+        <div class="table-wrap docutils container">
+        <table class="docutils align-default" id="id1">
+        <caption><span class="caption-text">Level 3 Exact Grand Totals (100% Complete)</span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 56.0%" />
+        <col style="width: 44.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Metric</p></th>
+        <th class="head"><p>Exact Level 3 Total</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p>Unique <span class="math notranslate nohighlight">\(D_2\)</span> orbits completed</p></td>
+        <td><p><strong>4,449 / 4,449</strong> (0 missing)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Total Level 3 lines covered</p></td>
+        <td><p><strong>17,562 / 17,562</strong> (100%)</p></td>
+        </tr>
+        <tr class="row-even"><td><p>Exact SymPy golden sections (<span class="math notranslate nohighlight">\(D_2\)</span>-expanded)</p></td>
+        <td><p><strong>46,534,968</strong></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Exact SymPy false positives</p></td>
+        <td><p><strong>0</strong></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Maximal golden chains (<span class="math notranslate nohighlight">\(D_2\)</span>-expanded)</p></td>
+        <td><p><strong>18,642,613,567,863,732</strong> (18.64 quadrillion)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Global maximum chain length</p></td>
+        <td><p><strong>140</strong> (142 points; <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">1143</span></code>, <span class="math notranslate nohighlight">\(y = \pm\frac{\sqrt{15}}{2}\)</span>)</p></td>
+        </tr>
+        <tr class="row-even"><td><p>Most golden sections on one line</p></td>
+        <td><p><strong>156,723</strong> (<code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">1170</span> <span class="pre">/</span> <span class="pre">line</span> <span class="pre">3185</span></code>, <span class="math notranslate nohighlight">\(\times 4\)</span>, max chain 99)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Monotonic progressive ranges (<span class="math notranslate nohighlight">\(k \ge 3\)</span>, <span class="math notranslate nohighlight">\(D_2\)</span>-expanded)</p></td>
+        <td><p><strong>5,647,366</strong> (1,548,045 orbit-level; <strong>0</strong> branch vertices)</p></td>
+        </tr>
+        <tr class="row-even"><td><p>Longest progressive golden range</p></td>
+        <td><p><strong>k = 14 segments</strong> (15 points, scale <span class="math notranslate nohighlight">\(\varphi^{13} \approx 521.00\times\)</span>)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Total compute time (<code class="docutils literal notranslate"><span class="pre">cpu5c-8</span></code> cores)</p></td>
+        <td><p><strong>866,616.52 s</strong> (240.73 CPU-hours)</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        </section>
+        <section class="level-1" id="films-interactive-3d-cathedral">
+        <h1>Films &amp; Interactive 3D Cathedral<a class="headerlink" href="#films-interactive-3d-cathedral" title="Link to this heading">¶</a></h1>
+        <p>Watch the complete <strong>GEOMETOR Level 3 Trilogy</strong> on the public <a class="reference external" href="https://www.youtube.com/playlist?list=PLfJeqyhODE3s">GEOMETOR Levels playlist</a> (<cite>&#64;geometor</cite>):</p>
+        <ul class="simple">
+        <li><p><strong>Part I — The Golden Galaxy:</strong> <a class="reference external" href="https://youtu.be/ZgtCKQkibeA">https://youtu.be/ZgtCKQkibeA</a> (2D galaxy zoom, 12-Fold Twisted Star, progressive ranges <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">3–14</span></code>, twin Lucas-29 wings)</p></li>
+        <li><p><strong>Part II — Hidden Gems:</strong> <a class="reference external" href="https://youtu.be/eXcjiFD0tf0">https://youtu.be/eXcjiFD0tf0</a> (dead-on <code class="docutils literal notranslate"><span class="pre">1:1</span></code> orthographic elevations, <code class="docutils literal notranslate"><span class="pre">5.65M</span></code> golden tangent rooflines, spread stars, polygons, Descartes 4-circle kisses, proportional spectrum)</p></li>
+        <li><p><strong>Part III — Making Of Level 3:</strong> <a class="reference external" href="https://youtu.be/jJ5yW7wWYQY">https://youtu.be/jJ5yW7wWYQY</a> (Klein <span class="math notranslate nohighlight">\(D_2\)</span> folding, C99 two-pointer sweep, 60-digit <code class="docutils literal notranslate"><span class="pre">mpmath</span></code> + SymPy certification, <code class="docutils literal notranslate"><span class="pre">148</span> <span class="pre">MB</span></code> Tier B provenance, six discovery lenses, zero-Matplotlib HDR)</p></li>
+        <li><p><strong>Interactive 3D Cathedral (WebGL, 1.5 MB):</strong> <a class="reference external" href="../../_static/l3_wonders/cathedral_3d.html">Open cathedral_3d.html</a> — explore the twin <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">14</span></code> vaults, <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">9–13</span></code> tangent rooflines, vanishing-apex cones, and Perspective / South / East orthographic elevations in any browser.</p></li>
+        </ul>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:1.2em 0 1.6em;">
+          <iframe src="https://www.youtube.com/embed/ZgtCKQkibeA" title="GEOMETOR Level 3: The Golden Galaxy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;" allowfullscreen loading="lazy"></iframe>
+          <iframe src="https://www.youtube.com/embed/eXcjiFD0tf0" title="GEOMETOR Level 3: Hidden Gems" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;" allowfullscreen loading="lazy"></iframe>
+          <iframe src="https://www.youtube.com/embed/jJ5yW7wWYQY" title="Making Of GEOMETOR Level 3" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;" allowfullscreen loading="lazy"></iframe>
+        </div></section>
+        <section class="level-1" id="progressive-golden-ranges-k-ge-3-twin-lucas-29-ladders">
+        <h1>Progressive Golden Ranges (<span class="math notranslate nohighlight">\(k \ge 3\)</span>) &amp; Twin Lucas-29 Ladders<a class="headerlink" href="#progressive-golden-ranges-k-ge-3-twin-lucas-29-ladders" title="Link to this heading">¶</a></h1>
+        <p>Restricting golden triples to <strong>one monotonic direction only</strong> yields strict progressive geometric progressions <span class="math notranslate nohighlight">\(1 : \varphi : \varphi^2 : \dots : \varphi^{k-1}\)</span> (<span class="math notranslate nohighlight">\(k \ge 3\)</span> consecutive segments). Across all 46.5 million exact golden sections, <strong>zero branching vertices</strong> occur — every progressive range is a pure, unbranched geometric ladder. Comparing levels: <span class="math notranslate nohighlight">\(k_{\max}(0) = 0\)</span>, <span class="math notranslate nohighlight">\(k_{\max}(1) = 0\)</span>, <span class="math notranslate nohighlight">\(k_{\max}(2) = 3\)</span> (<code class="docutils literal notranslate"><span class="pre">k=2</span></code>: 14, <code class="docutils literal notranslate"><span class="pre">k=3</span></code>: 10), and <span class="math notranslate nohighlight">\(k_{\max}(3) = 14\)</span>.</p>
+        <p>On <strong>orbit 3265 / line 12288</strong> (<span class="math notranslate nohighlight">\(\times 2\)</span>), along the horizontal carrier lines</p>
+        <div class="math notranslate nohighlight">
+        \[y = \pm\frac{\sqrt{15} - \sqrt{3}}{4} = \pm\frac{\sqrt{3}}{2\varphi} \approx \pm 0.535233,\]</div>
+        <p>two exact mirror-image <strong>14-segment (15-point)</strong> progressive golden ladders radiate symmetrically outward from the <span class="math notranslate nohighlight">\(y\)</span>-axis:</p>
+        <ul class="simple">
+        <li><p><strong>Expanding wing (right):</strong> <span class="math notranslate nohighlight">\(x \in [0.225425,\; 29.225425]\)</span> — exact span <strong>29</strong></p></li>
+        <li><p><strong>Contracting wing (left):</strong> <span class="math notranslate nohighlight">\(x \in [-29.225425,\; -0.225425]\)</span> — exact span <strong>29</strong></p></li>
+        </ul>
+        <p>Their segment lengths follow <span class="math notranslate nohighlight">\(\varphi^{-8}, \varphi^{-7}, \dots, \varphi^{-1}, 1, \varphi, \varphi^2, \varphi^3, \varphi^4, \varphi^5\)</span>, summing identically to the 7th Lucas number:</p>
+        <div class="math notranslate nohighlight">
+        \[\sum_{m=-8}^{5} \varphi^m = \varphi^7 - \varphi^{-7} = L_7 = 29.\]</div>
+        <p>All 13 consecutive golden triples along the record <span class="math notranslate nohighlight">\(k = 14\)</span> ladder were reconstructed from Tier B <code class="docutils literal notranslate"><span class="pre">.npz</span></code> provenance archives and passed exact SymPy certification (<code class="docutils literal notranslate"><span class="pre">zero_test</span></code>).</p>
+        <section class="level-2" id="binetlucas-cancellation-law">
+        <h2>Binet–Lucas Cancellation Law<a class="headerlink" href="#binetlucas-cancellation-law" title="Link to this heading">¶</a></h2>
+        <p>For any unit-anchored progressive golden ladder <span class="math notranslate nohighlight">\(\sum_{m=a}^{b} \varphi^m = \varphi^{b+2} - \varphi^{a+1}\)</span> across all <strong>5,647,366</strong> Level 3 ranges:</p>
+        <ul class="simple">
+        <li><p><strong>Odd half-length symmetric ladders (:math:`k = 2n`, :math:`n = 1, 3, 5, 7`):</strong> the <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> terms cancel identically, leaving <strong>exact integer Lucas numbers</strong> <span class="math notranslate nohighlight">\(\varphi^n + \varphi^{-n} = L_n\)</span> (for <span class="math notranslate nohighlight">\(k = 6, 10, 14\)</span>, spans are <span class="math notranslate nohighlight">\(L_3 = 4\)</span>, <span class="math notranslate nohighlight">\(L_5 = 11\)</span>, and <span class="math notranslate nohighlight">\(L_7 = 29\)</span>).</p></li>
+        <li><p><strong>Even half-length symmetric ladders (:math:`k = 2n`, :math:`n = 2, 4, 6`):</strong> the integer parts cancel, leaving pure <strong>Fibonacci</strong> <span class="math notranslate nohighlight">\(\times \sqrt{5}\)</span> (<span class="math notranslate nohighlight">\(\varphi^n - \varphi^{-n} = F_n\sqrt{5}\)</span>). Thus the top <span class="math notranslate nohighlight">\(k = 12\)</span> ladders (<code class="docutils literal notranslate"><span class="pre">orbits</span> <span class="pre">1,</span> <span class="pre">68,</span> <span class="pre">129</span></code>) span exactly <span class="math notranslate nohighlight">\(F_6\sqrt{5} = 8\sqrt{5} \approx 17.888544\)</span> (and <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">5</span></code> spans <span class="math notranslate nohighlight">\(8\sqrt{15} = F_6\sqrt{3}\sqrt{5}\)</span>).</p></li>
+        <li><p><strong>Record :math:`k = 13` ladders</strong> (<code class="docutils literal notranslate"><span class="pre">orbits</span> <span class="pre">4331,</span> <span class="pre">3735,</span> <span class="pre">1170</span></code>) span <span class="math notranslate nohighlight">\(L_6 - \varphi^{-5} = 18 - \varphi^{-5} \approx 17.909830\)</span> (and <span class="math notranslate nohighlight">\(\frac{1}{2}\)</span> and <span class="math notranslate nohighlight">\(\sqrt{3}\)</span> multiples thereof).</p></li>
+        <li><p><strong>Scale ratios :math:`varphi^{k-1}`</strong> for <span class="math notranslate nohighlight">\(k = 8\text{–}14\)</span> hug <span class="math notranslate nohighlight">\(L_{k-1}\)</span>: <code class="docutils literal notranslate"><span class="pre">29.03,</span> <span class="pre">46.98,</span> <span class="pre">76.01,</span> <span class="pre">122.99,</span> <span class="pre">199.01,</span> <span class="pre">322.00,</span> <span class="pre">521.00</span></code>.</p></li>
+        </ul>
+        <div class="table-wrap docutils container">
+        <table class="docutils align-default" id="id2">
+        <caption><span class="caption-text">Every Lucas Number <span class="math notranslate nohighlight">\(L_0\text{–}L_7\)</span> Appears as an Exact Integer Span in Level 3</span><a class="headerlink" href="#id2" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 16.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 48.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Lucas Index</p></th>
+        <th class="head"><p>Value</p></th>
+        <th class="head"><p>Exact Ranges</p></th>
+        <th class="head"><p>Breakdown by Ladder Length <span class="math notranslate nohighlight">\(k\)</span></p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(L_0\)</span></p></td>
+        <td><p><strong>2</strong></p></td>
+        <td><p>12,318</p></td>
+        <td><p>Top-2 most common integer span in Level 3</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(L_1\)</span></p></td>
+        <td><p><strong>1</strong></p></td>
+        <td><p>1,986</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">k=3</span></code> (1,786), <code class="docutils literal notranslate"><span class="pre">k=4</span></code> (160), <code class="docutils literal notranslate"><span class="pre">k=5</span></code> (32), <code class="docutils literal notranslate"><span class="pre">k=6</span></code> (8)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(L_2\)</span></p></td>
+        <td><p><strong>3</strong></p></td>
+        <td><p>4,076</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">k=3</span></code> (3,638), <code class="docutils literal notranslate"><span class="pre">k=4</span></code> (314), <code class="docutils literal notranslate"><span class="pre">k=5</span></code> (24), <code class="docutils literal notranslate"><span class="pre">k=6</span></code> (56), <code class="docutils literal notranslate"><span class="pre">k=8</span></code> (44)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(L_3\)</span></p></td>
+        <td><p><strong>4</strong></p></td>
+        <td><p><strong>28,306</strong></p></td>
+        <td><p><strong>#1 most common integer span</strong> — includes 1,156 exact <code class="docutils literal notranslate"><span class="pre">k=6</span></code> ladders</p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(L_4\)</span></p></td>
+        <td><p><strong>7</strong></p></td>
+        <td><p>552</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">k=3</span></code> (544), <code class="docutils literal notranslate"><span class="pre">k=4</span></code> (8)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(L_5\)</span></p></td>
+        <td><p><strong>11</strong></p></td>
+        <td><p>548</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">k=3</span></code> (92), <code class="docutils literal notranslate"><span class="pre">k=5</span></code> (240), <strong>216 exact ``k=10`` ladders</strong></p></td>
+        </tr>
+        <tr class="row-even"><td><p><span class="math notranslate nohighlight">\(L_6\)</span></p></td>
+        <td><p><strong>18</strong></p></td>
+        <td><p>384</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">k=3</span></code> (376), <code class="docutils literal notranslate"><span class="pre">k=6</span></code> (4), <code class="docutils literal notranslate"><span class="pre">k=8</span></code> (4)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(L_7\)</span></p></td>
+        <td><p><strong>29</strong></p></td>
+        <td><p><strong>4</strong></p></td>
+        <td><p><strong>All 4 are the twin record ``k=14`` ladders on orbit 3265</strong></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <figure class="align-center" id="id3">
+        <img alt="Binet-Lucas Cancellation Law staircase and exact L0-L7 census" src="../../_images/l3_lucas_fibonacci_atlas.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Binet–Lucas Cancellation Law:</strong> <strong>(I)</strong> Alternating odd/even half-length symmetric ladders collapsing to pure integer Lucas numbers (gold) and Fibonacci × <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> (cyan); <strong>(II)</strong> exact log-scale census of all <span class="math notranslate nohighlight">\(L_0\text{–}L_7\)</span> spans across 5,647,366 Level 3 ranges.</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id4">
+        <img alt="Orbit 3265 twin 14-segment progressive golden ladders" src="../../_images/l3_range_k14_twin.svg" />
+        <figcaption>
+        <p><span class="caption-text">Full symmetric panorama of <strong>orbit 3265</strong> showing both mirror 14-segment (15-point) ladders of exact Lucas span <span class="math notranslate nohighlight">\(L_7 = 29\)</span> radiating from the Level-1 Vesica.</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id5">
+        <img alt="Three-tier telescopic zoom across the expanding k=14 golden ladder" src="../../_images/l3_range_k14_scales.svg" />
+        <figcaption>
+        <p><span class="caption-text">Three-tier telescopic zoom across the expanding wing (<span class="math notranslate nohighlight">\(P_0 \to P_{14}\)</span>). Each tier magnifies the overlapping 2-segment window by <span class="math notranslate nohighlight">\(\varphi^4 \approx 6.854\times\)</span>.</span><a class="headerlink" href="#id5" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id6">
+        <img alt="Vesica core showing the 15 exact Level-3 parent lines birthing P0 through P14" src="../../_images/l3_range_k14_core.svg" />
+        <figcaption>
+        <p><span class="caption-text">Square Vesica core zoomed on <span class="math notranslate nohighlight">\(x \in [-1.8, 4.8]\)</span>, illustrating the 15 exact Level-3 parent lines (cyan) that intersect <span class="math notranslate nohighlight">\(y = \frac{\sqrt{3}}{2\varphi}\)</span> to birth <span class="math notranslate nohighlight">\(P_0\text{–}P_{14}\)</span>.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="progressive-range-histogram">
+        <h2>Progressive Range Histogram<a class="headerlink" href="#progressive-range-histogram" title="Link to this heading">¶</a></h2>
+        <div class="table-wrap docutils container">
+        <table class="docutils align-default" id="id7">
+        <caption><span class="caption-text">Monotonic Progressive Golden Ranges Across All 17,562 Level 3 Lines</span><a class="headerlink" href="#id7" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 16.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 20.0%" />
+        <col style="width: 26.0%" />
+        <col style="width: 24.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Segments <span class="math notranslate nohighlight">\(k\)</span></p></th>
+        <th class="head"><p>Points</p></th>
+        <th class="head"><p>Scale <span class="math notranslate nohighlight">\(\varphi^{k-1}\)</span></p></th>
+        <th class="head"><p>Total (<span class="math notranslate nohighlight">\(D_2\)</span>-Expanded)</p></th>
+        <th class="head"><p>Orbit-Level</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p>3</p></td>
+        <td><p>4</p></td>
+        <td><p><span class="math notranslate nohighlight">\(2.62\times\)</span></p></td>
+        <td><p>4,341,890</p></td>
+        <td><p>1,186,908</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>4</p></td>
+        <td><p>5</p></td>
+        <td><p><span class="math notranslate nohighlight">\(4.24\times\)</span></p></td>
+        <td><p>953,614</p></td>
+        <td><p>262,526</p></td>
+        </tr>
+        <tr class="row-even"><td><p>5</p></td>
+        <td><p>6</p></td>
+        <td><p><span class="math notranslate nohighlight">\(6.85\times\)</span></p></td>
+        <td><p>209,072</p></td>
+        <td><p>58,198</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>6</p></td>
+        <td><p>7</p></td>
+        <td><p><span class="math notranslate nohighlight">\(11.09\times\)</span></p></td>
+        <td><p>85,966</p></td>
+        <td><p>24,301</p></td>
+        </tr>
+        <tr class="row-even"><td><p>7</p></td>
+        <td><p>8</p></td>
+        <td><p><span class="math notranslate nohighlight">\(17.94\times\)</span></p></td>
+        <td><p>29,758</p></td>
+        <td><p>8,357</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>8</p></td>
+        <td><p>9</p></td>
+        <td><p><span class="math notranslate nohighlight">\(29.03\times\)</span></p></td>
+        <td><p>15,182</p></td>
+        <td><p>4,320</p></td>
+        </tr>
+        <tr class="row-even"><td><p>9</p></td>
+        <td><p>10</p></td>
+        <td><p><span class="math notranslate nohighlight">\(46.98\times\)</span></p></td>
+        <td><p>8,014</p></td>
+        <td><p>2,269</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>10</p></td>
+        <td><p>11</p></td>
+        <td><p><span class="math notranslate nohighlight">\(76.01\times\)</span></p></td>
+        <td><p>3,066</p></td>
+        <td><p>915</p></td>
+        </tr>
+        <tr class="row-even"><td><p>11</p></td>
+        <td><p>12</p></td>
+        <td><p><span class="math notranslate nohighlight">\(122.99\times\)</span></p></td>
+        <td><p>500</p></td>
+        <td><p>155</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>12</p></td>
+        <td><p>13</p></td>
+        <td><p><span class="math notranslate nohighlight">\(199.01\times\)</span></p></td>
+        <td><p>268</p></td>
+        <td><p>85</p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>14</p></td>
+        <td><p><span class="math notranslate nohighlight">\(322.00\times\)</span></p></td>
+        <td><p>32</p></td>
+        <td><p>9</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>14</strong></p></td>
+        <td><p><strong>15</strong></p></td>
+        <td><p><span class="math notranslate nohighlight">\(521.00\times\)</span></p></td>
+        <td><p><strong>4</strong></p></td>
+        <td><p><strong>2</strong></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        </section>
+        <section class="level-2" id="record-ranges-k-ge-13">
+        <h2>Record Ranges (<span class="math notranslate nohighlight">\(k \ge 13\)</span>)<a class="headerlink" href="#record-ranges-k-ge-13" title="Link to this heading">¶</a></h2>
+        <div class="table-wrap table-wrap--wide docutils container">
+        <table class="docutils align-default" id="id8">
+        <caption><span class="caption-text">All Exact Progressive Golden Ranges with <span class="math notranslate nohighlight">\(k \ge 13\)</span> Segments</span><a class="headerlink" href="#id8" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 8.0%" />
+        <col style="width: 15.0%" />
+        <col style="width: 11.0%" />
+        <col style="width: 19.0%" />
+        <col style="width: 15.0%" />
+        <col style="width: 32.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p><span class="math notranslate nohighlight">\(k\)</span></p></th>
+        <th class="head"><p>Direction</p></th>
+        <th class="head"><p>Orbit</p></th>
+        <th class="head"><p>Rep. Line (<span class="math notranslate nohighlight">\(\times\)</span> mult)</p></th>
+        <th class="head"><p>Span</p></th>
+        <th class="head"><p>Endpoint Window <span class="math notranslate nohighlight">\((x, y)\)</span></p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><strong>14</strong></p></td>
+        <td><p>expanding</p></td>
+        <td><p>3265</p></td>
+        <td><p>12288 (<span class="math notranslate nohighlight">\(\times 2\)</span>)</p></td>
+        <td><p><strong>29.000000</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(0.2254,</span> <span class="pre">0.5352)</span> <span class="pre">→</span> <span class="pre">(29.2254,</span> <span class="pre">0.5352)</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>14</strong></p></td>
+        <td><p>contracting</p></td>
+        <td><p>3265</p></td>
+        <td><p>12288 (<span class="math notranslate nohighlight">\(\times 2\)</span>)</p></td>
+        <td><p><strong>29.000000</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-29.2254,</span> <span class="pre">0.5352)</span> <span class="pre">→</span> <span class="pre">(-0.2254,</span> <span class="pre">0.5352)</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>contracting</p></td>
+        <td><p>217</p></td>
+        <td><p>782 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>20.491045</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-5.2951,</span> <span class="pre">-20.5078)</span> <span class="pre">→</span> <span class="pre">(-2.5279,</span> <span class="pre">-0.2044)</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>13</p></td>
+        <td><p>expanding</p></td>
+        <td><p>273</p></td>
+        <td><p>891 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>40.982090</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-0.9271,</span> <span class="pre">-0.8362)</span> <span class="pre">→</span> <span class="pre">(37.0066,</span> <span class="pre">14.6742)</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>contracting</p></td>
+        <td><p>275</p></td>
+        <td><p>893 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>111.137066</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-74.3951,</span> <span class="pre">77.7010)</span> <span class="pre">→</span> <span class="pre">(1.4721,</span> <span class="pre">-3.5124)</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>13</p></td>
+        <td><p>expanding</p></td>
+        <td><p>741</p></td>
+        <td><p>1791 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>40.982090</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-0.5557,</span> <span class="pre">-0.9143)</span> <span class="pre">→</span> <span class="pre">(31.8435,</span> <span class="pre">-26.0106)</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>expanding</p></td>
+        <td><p>804</p></td>
+        <td><p>1854 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>111.137066</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-3.0279,</span> <span class="pre">-0.9143)</span> <span class="pre">→</span> <span class="pre">(105.2386,</span> <span class="pre">-26.0106)</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>13</p></td>
+        <td><p>contracting</p></td>
+        <td><p>1170</p></td>
+        <td><p>3185 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>31.020736</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-22.9894,</span> <span class="pre">-15.2094)</span> <span class="pre">→</span> <span class="pre">(3.8754,</span> <span class="pre">0.3010)</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>expanding</p></td>
+        <td><p>3735</p></td>
+        <td><p>12841 (<span class="math notranslate nohighlight">\(\times 2\)</span>)</p></td>
+        <td><p>8.954915</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-2.3508,</span> <span class="pre">-0.4330)</span> <span class="pre">→</span> <span class="pre">(6.6041,</span> <span class="pre">-0.4330)</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>13</p></td>
+        <td><p>contracting</p></td>
+        <td><p>3735</p></td>
+        <td><p>12841 (<span class="math notranslate nohighlight">\(\times 2\)</span>)</p></td>
+        <td><p>8.954915</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-6.6041,</span> <span class="pre">-0.4330)</span> <span class="pre">→</span> <span class="pre">(2.3508,</span> <span class="pre">-0.4330)</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p>13</p></td>
+        <td><p>contracting</p></td>
+        <td><p>4331</p></td>
+        <td><p>14420 (<span class="math notranslate nohighlight">\(\times 4\)</span>)</p></td>
+        <td><p>17.909830</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">(-8.9721,</span> <span class="pre">-13.5195)</span> <span class="pre">→</span> <span class="pre">(-0.0172,</span> <span class="pre">1.9909)</span></code></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        </section>
+        </section>
+        <section class="level-1" id="wonders-of-level-3-visual-atlas">
+        <h1>Wonders of Level 3 — Visual Atlas<a class="headerlink" href="#wonders-of-level-3-visual-atlas" title="Link to this heading">¶</a></h1>
+        <p>The eight plates below visualize the full geometry of Level 3 across all <strong>50,281</strong> structures, <strong>46,534,968</strong> exact golden sections, and <strong>5,647,366</strong> progressive ranges.</p>
+        <section class="level-2" id="totality-multi-scale-field">
+        <h2>Totality &amp; Multi-Scale Field<a class="headerlink" href="#totality-multi-scale-field" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id9">
+        <img alt="HDR light field of all 50,281 Level 3 structures" src="../../_images/l3_totality_structures.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Totality of Structures:</strong> All 17,562 lines (cyan) and 32,719 circles (magenta) accumulated as a log-HDR light field over <span class="math notranslate nohighlight">\([-5.5, 5.5]^2\)</span>.</span><a class="headerlink" href="#id9" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id10">
+        <img alt="HDR light field of all 46.5M exact golden sections" src="../../_images/l3_totality_golden_field.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Totality of Golden Sections:</strong> All 10,694,683 unique golden-participating points weighted by exact section incidence across <span class="math notranslate nohighlight">\([-6.5, 6.5]^2\)</span>.</span><a class="headerlink" href="#id10" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id11">
+        <img alt="Three-scale golden field triptych" src="../../_images/l3_totality_multiscale.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Multi-Scale Triptych:</strong> Nested zoom views from the Vesica core (<span class="math notranslate nohighlight">\(\pm 2.5\)</span>) through the peak golden halo (<span class="math notranslate nohighlight">\(\pm 10\)</span>, containing 91.8% of golden points) out to the twin Lucas-29 horizon (<span class="math notranslate nohighlight">\(\pm 32\)</span>).</span><a class="headerlink" href="#id11" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="grouped-by-range-size-segment-size">
+        <h2>Grouped by Range Size &amp; Segment Size<a class="headerlink" href="#grouped-by-range-size-segment-size" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id12">
+        <img alt="Level 3 progressive golden ranges grouped by length k" src="../../_images/l3_grouped_by_range_size.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Grouped by Progressive Range Size (:math:`k = 3text{–}14`):</strong> All 5,647,366 monotonic geometric progressions separated into six length bands, culminating in the 32 <code class="docutils literal notranslate"><span class="pre">k=13</span></code> beams (cyan) and 4 twin <code class="docutils literal notranslate"><span class="pre">k=14</span></code> Lucas-29 ladders (white-gold).</span><a class="headerlink" href="#id12" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id13">
+        <img alt="Level 3 golden sections grouped by algebraic major segment size" src="../../_images/l3_grouped_by_segment_size.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Grouped by Golden Major Segment Size (:math:`a`):</strong> Five discrete harmonic families dominated by <span class="math notranslate nohighlight">\(\sqrt{3}\,\varphi^n\)</span> alongside the full 46.5M-section size-spectrum map (cyan: <span class="math notranslate nohighlight">\(a &lt; 0.7\)</span>, gold: <span class="math notranslate nohighlight">\(0.7\text{–}2.5\)</span>, crimson: <span class="math notranslate nohighlight">\(a &gt; 2.5\)</span>).</span><a class="headerlink" href="#id13" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id14">
+        <img alt="Level 3 progressive golden ranges colored by exact algebraic radical scale family" src="../../_images/l3_ranges_by_scale_family.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Grouped by Algebraic Scale Family (Color-Coded Cosets mod :math:`mathbb{Q}cdotvarphi^mathbb{Z}`):</strong> Each radical coset forms a distinct crystalline geometry — <strong>Rational :math:`mathbb{Q}cdotvarphi^n`</strong> (gold, 282,802 ranges), <strong>Hexagonal :math:`sqrt{3}cdotmathbb{Q}cdotvarphi^n`</strong> (emerald, 363,530 ranges — #1 family), <strong>Diagonal :math:`sqrt{2}cdotmathbb{Q}cdotvarphi^n`</strong> (cyan, 229,498), <strong>Hex-Diagonal :math:`sqrt{6}cdotmathbb{Q}cdotvarphi^n`</strong> (violet, 212,996), and <strong>Pentagonal :math:`sqrt{5},sqrt{15}cdotmathbb{Q}cdotvarphi^n`</strong> (solar orange, 239,932) — unified in Panel 6 with the <strong>Golden-Hex :math:`sqrt{7-3varphi}cdotvarphi^n`</strong> family (magenta, 41,160 ranges) via dominant-hue compositing.</span><a class="headerlink" href="#id14" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="distribution-hidden-symmetries">
+        <h2>Distribution &amp; Hidden Symmetries<a class="headerlink" href="#distribution-hidden-symmetries" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id15">
+        <img alt="Polar angular rose, radial density profile, and segment size spectrum" src="../../_images/l3_field_distribution_atlas.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Field Distribution Atlas:</strong> <strong>(A)</strong> Polar angular rose revealing both the hexagonal axes (20.5%) and a <strong>hidden 12-fold twisted golden star</strong> at exact angle <span class="math notranslate nohighlight">\(\theta_* = \pm\arctan\!\left(\frac{1}{\sqrt{3}\,\varphi^3}\right) \approx \pm 7.761^\circ\)</span> (15.91%, 7,405,244 sections on just 150 lines); <strong>(B)</strong> radial density profile peaking in the halo <span class="math notranslate nohighlight">\(r \in [2, 3]\)</span> (20.5%) and reaching <span class="math notranslate nohighlight">\(r_{\max} = 2{,}246{,}351\)</span>; <strong>(C)</strong> major segment size spectrum dominated by the <span class="math notranslate nohighlight">\(\sqrt{3}\,\varphi^n\)</span> ladder.</span><a class="headerlink" href="#id15" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id16">
+        <img alt="Isolated 150-line chiral 12-fold twisted golden star SVG" src="../../_images/l3_twisted_12fold_star.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>12-Fold Twisted Golden Star (Vector Isolation):</strong> Just <strong>150 of 17,562 lines (0.85%)</strong> — split symmetrically into 75 gold lines (<span class="math notranslate nohighlight">\(+\theta_* \bmod 30^\circ\)</span>) and 75 cyan lines (<span class="math notranslate nohighlight">\(-\theta_* \bmod 30^\circ\)</span>) — carrying <strong>7,405,244 exact golden sections (15.91%)</strong>, an <strong>18.7×</strong> concentration.</span><a class="headerlink" href="#id16" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id17">
+        <img alt="HDR golden field of the 38 orbits in the 12-fold twisted golden star" src="../../_images/l3_twisted_12fold_star_hdr.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>12-Fold Twisted Golden Star (HDR Golden Field):</strong> Only the golden-participating points of the 38 <span class="math notranslate nohighlight">\(D_2\)</span> orbits belonging to the twisted star, layered over a faint chiral trace of their 150 carrier lines across <span class="math notranslate nohighlight">\([-6.5, 6.5]^2\)</span>.</span><a class="headerlink" href="#id17" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <section class="level-3" id="hexagonalgolden-diffraction-theorem-why-pm-7-761-circ-exists">
+        <h3>Hexagonal–Golden Diffraction Theorem (Why <span class="math notranslate nohighlight">\(\pm 7.761^\circ\)</span> Exists)<a class="headerlink" href="#hexagonalgolden-diffraction-theorem-why-pm-7-761-circ-exists" title="Link to this heading">¶</a></h3>
+        <p>The hidden 12-fold twisted polar star is not a numerical coincidence — it emerges directly when Level 2’s <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> radical meets Level 1’s hexagonal <span class="math notranslate nohighlight">\(\sqrt{3}\)</span> lattice:</p>
+        <ol class="arabic simple">
+        <li><p><strong>Exact Level-2 Origin:</strong> Connecting Vesica vertex <span class="math notranslate nohighlight">\(D = (0, -\frac{\sqrt{3}}{2})\)</span> to the Level-2 <span class="math notranslate nohighlight">\(\sqrt{15}\)</span> intersections <span class="math notranslate nohighlight">\(Q_\pm = (-\frac{1}{4}, \pm\frac{\sqrt{15}}{4})\)</span> (<code class="docutils literal notranslate"><span class="pre">orbits</span> <span class="pre">131,</span> <span class="pre">132</span></code>) gives <span class="math notranslate nohighlight">\(\Delta x = -\frac{1}{4}\)</span> and <span class="math notranslate nohighlight">\(\Delta y = \frac{\sqrt{15} \pm 2\sqrt{3}}{4} = \frac{\sqrt{3}\,\varphi^{\pm 3}}{4}\)</span>, locking the carrier lines to slopes <span class="math notranslate nohighlight">\(\pm\sqrt{3}\,\varphi^{\pm 3}\)</span> and tilt <span class="math notranslate nohighlight">\(\theta_* = \arctan\!\left(\frac{1}{\sqrt{3}\,\varphi^3}\right) = \arctan\!\left(\frac{\sqrt{15}-2\sqrt{3}}{3}\right) \approx 7.761244^\circ\)</span>.</p></li>
+        <li><p><strong>Exact :math:`30^circ` Chiral Mirror:</strong> Because <span class="math notranslate nohighlight">\(\tan(30^\circ - \theta_*) = \frac{\sqrt{3}}{\varphi^3}\)</span> identically, the two branches are exact <span class="math notranslate nohighlight">\(30^\circ\)</span> reflections. Under <span class="math notranslate nohighlight">\(D_6\)</span> hexagonal symmetry they form 12 spokes: 75 gold lines (<span class="math notranslate nohighlight">\(+\theta_* \bmod 30^\circ\)</span>) and 75 cyan lines (<span class="math notranslate nohighlight">\(-\theta_* \bmod 30^\circ\)</span>).</p></li>
+        <li><p><strong>Golden Projection Identity:</strong> Since <span class="math notranslate nohighlight">\((\sqrt{3}\varphi^3)^2 + 1^2 = 8\varphi^4\)</span>, the exact projection of every equilateral triangle in the hexagonal lattice onto a <span class="math notranslate nohighlight">\(\theta_*\)</span>-line cuts a golden section:</p></li>
+        </ol>
+        <div class="math notranslate nohighlight">
+        \[\sin(30^\circ - \theta_*) \;:\; \sin(30^\circ + \theta_*) \;:\; \cos(\theta_*) \;=\; \varphi^{-1} \;:\; 1 \;:\; \varphi.\]</div>
+        <p>That is why just <strong>150 lines (0.85%)</strong> carry <strong>7,405,244 golden sections (15.91%)</strong> — <strong>49,368 per line</strong>, outpacing even <span class="math notranslate nohighlight">\(0^\circ\)</span> (30,138/line) and <span class="math notranslate nohighlight">\(60^\circ\)</span> (38,692/line).</p>
+        <figure class="align-center" id="id18">
+        <img alt="Two-panel geometric proof of the 12-fold twisted polar star" src="../../_images/l3_polar_star_proof.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Hexagonal–Golden Diffraction Theorem:</strong> <strong>(I)</strong> Exact origin connecting Vesica vertex <span class="math notranslate nohighlight">\(D\)</span> to <span class="math notranslate nohighlight">\(Q_\pm = (-\frac{1}{4}, \pm\frac{\sqrt{15}}{4})\)</span>; <strong>(II)</strong> Every equilateral lattice cell projects orthogonally onto a <span class="math notranslate nohighlight">\(\theta_*\)</span>-line as an exact golden section <span class="math notranslate nohighlight">\(\varphi^{-1} : 1 : \varphi\)</span>.</span><a class="headerlink" href="#id18" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        </section>
+        <section class="level-2" id="d-perpendicular-golden-cathedral">
+        <h2>3D Perpendicular Golden Cathedral<a class="headerlink" href="#d-perpendicular-golden-cathedral" title="Link to this heading">¶</a></h2>
+        <p>Elevating each progressive golden segment into a vertical semicircular arch perpendicular to the <span class="math notranslate nohighlight">\(z = 0\)</span> plane transforms the flat Euclidean ladders into a three-dimensional architectural landscape above the glowing HDR golden galaxy and 12-fold twisted polar star.</p>
+        <figure class="align-center" id="id19">
+        <img alt="3D Perpendicular Golden Cathedral with HDR floor and mirror reflections" src="../../_images/l3_3d_cathedral_hero.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>The 3D Golden Cathedral (2560×1440):</strong> Twin white-gold <code class="docutils literal notranslate"><span class="pre">k=14</span></code> Lucas-29 vaults and all 32 cyan <code class="docutils literal notranslate"><span class="pre">k=13</span></code> arcades rising perpendicularly above the reflective HDR golden field and 12-fold twisted polar star, with inverted obsidian mirror reflections below <span class="math notranslate nohighlight">\(z = 0\)</span>.</span><a class="headerlink" href="#id19" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id20">
+        <img alt="Golden tangent rooflines at universal elevation 13.655 deg and vanishing-apex cones" src="../../_images/l3_3d_tangent_rooflines.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Golden Tangent Rooflines (:math:`alpha = 13.655^circ`) &amp; Vanishing-Apex Cones:</strong> Every progressive golden arch ladder shares a single exact tangent ray through its baseline vanishing apex <span class="math notranslate nohighlight">\(P_\infty\)</span> at universal elevation <span class="math notranslate nohighlight">\(\sin\alpha = \varphi^{-3}\)</span> (spread <span class="math notranslate nohighlight">\(s = \varphi^{-6} = 9 - 4\sqrt{5}\)</span>). Interactive layer toggles for <strong>Tangent Rooflines</strong> and <strong>Vanishing-Apex Cones</strong> are built into <code class="docutils literal notranslate"><span class="pre">videos/level3_galaxy/cathedral_3d.html</span></code>.</span><a class="headerlink" href="#id20" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="full-supporting-ancestors-record-constellation">
+        <h2>Full Supporting Ancestors &amp; Record Constellation<a class="headerlink" href="#full-supporting-ancestors-record-constellation" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id21">
+        <img alt="Complete 4-layer ancestor proof for orbit 3265 k=14 ladder" src="../../_images/l3_ancestors_k14.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Complete 4-Layer Ancestor Proof (Orbit 3265, :math:`k = 14`):</strong> Tracing the 15 pure line–line intersections back through only <strong>24 / 203</strong> Level-2 defining points (violet) to the Level-1 Vesica (magenta). Note the <strong>4-ray pencil from ``D``</strong> (bright teal) that births four consecutive ladder vertices <span class="math notranslate nohighlight">\(P_5\text{–}P_8\)</span>.</span><a class="headerlink" href="#id21" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id22">
+        <img alt="D2-symmetric constellation of all 36 record ranges k &gt;= 13" src="../../_images/l3_k13_constellation.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Record Constellation (:math:`k ge 13`):</strong> All 36 longest progressive golden ladders (<span class="math notranslate nohighlight">\(D_2\)</span>-expanded): 4 twin <code class="docutils literal notranslate"><span class="pre">k=14</span></code> Lucas-29 ladders (white-gold) and 32 <code class="docutils literal notranslate"><span class="pre">k=13</span></code> ladders (cyan).</span><a class="headerlink" href="#id22" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id23">
+        <img alt="All 36 record k &gt;= 13 ladders color-coded by exact radical scale family" src="../../_images/l3_k13_by_scale_family.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Record Constellation by Radical Scale Family (:math:`k ge 13`):</strong> Every single one of the 36 longest ladders falls into just <strong>4 radical cosets</strong> — <strong>Gold</strong> <code class="docutils literal notranslate"><span class="pre">ℚ·φⁿ</span></code> (12 ranges: <code class="docutils literal notranslate"><span class="pre">3265</span></code>, <code class="docutils literal notranslate"><span class="pre">4331</span></code>, <code class="docutils literal notranslate"><span class="pre">3735</span></code>), <strong>Emerald</strong> <code class="docutils literal notranslate"><span class="pre">√3·ℚ·φⁿ</span></code> (4 ranges: <code class="docutils literal notranslate"><span class="pre">1170</span></code>), <strong>Cyan</strong> <code class="docutils literal notranslate"><span class="pre">√2·ℚ·φⁿ</span></code> (12 ranges: <code class="docutils literal notranslate"><span class="pre">273</span></code>, <code class="docutils literal notranslate"><span class="pre">741</span></code>, <code class="docutils literal notranslate"><span class="pre">217</span></code>), and <strong>Magenta</strong> <code class="docutils literal notranslate"><span class="pre">√(7−3φ)·φⁿ</span></code> (8 ranges: <code class="docutils literal notranslate"><span class="pre">275</span></code>, <code class="docutils literal notranslate"><span class="pre">804</span></code>, extending out to <code class="docutils literal notranslate"><span class="pre">r</span> <span class="pre">≈</span> <span class="pre">108</span></code>). Every <code class="docutils literal notranslate"><span class="pre">k=13</span></code> total span is an exact algebraic multiple of <span class="math notranslate nohighlight">\(L_6 - \varphi^{-5} = 18 - \varphi^{-5}\)</span>.</span><a class="headerlink" href="#id23" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id24">
+        <img alt="Projective ray pencils behind orbits 3265, 741, and 4331" src="../../_images/l3_projective_pencils.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Projective Ray Pencils:</strong> Exact hub geometry fanning pure line–line constructions onto the longest ladders — <strong>D</strong> (4 rays on <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">3265</span></code>), <strong>B</strong> (7 rays on <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">741</span></code>), and twin <strong>V/W</strong> (5 rays each on <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">4331</span></code>).</span><a class="headerlink" href="#id24" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id25">
+        <img alt="All-3-circle miracles and 30.15 billion to 1 dynamic range" src="../../_images/l3_mystery_circles.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>All-3-Circle Miracles &amp; Dynamic Range:</strong> <strong>(I)</strong> Concentric <span class="math notranslate nohighlight">\(\sqrt{15}\)</span> golden bullseye; <strong>(II)</strong> integer-radius <code class="docutils literal notranslate"><span class="pre">{2,</span> <span class="pre">2,</span> <span class="pre">8}</span></code> miracle on <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">4294</span></code>; <strong>(III)</strong> logarithmic scale spanning <strong>30,149,276,701×</strong> (<span class="math notranslate nohighlight">\(10^{10.48}\)</span>) from smallest to largest exact golden section.</span><a class="headerlink" href="#id25" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="line-groupings-spreads-reflected-slopes-pencils">
+        <h2>Line Groupings: Spreads, Reflected Slopes &amp; Pencils<a class="headerlink" href="#line-groupings-spreads-reflected-slopes-pencils" title="Link to this heading">¶</a></h2>
+        <p>Beyond individual lines and radical range scales, organizing all <strong>17,562</strong> Level 3 lines by <strong>rational spread</strong> <span class="math notranslate nohighlight">\(s = \frac{a^2}{a^2 + b^2}\)</span> (which automatically pairs <span class="math notranslate nohighlight">\(+\theta\)</span> and <span class="math notranslate nohighlight">\(-\theta\)</span> reflected slopes) and by <strong>concurrent point pencils</strong> exposes how nearly half of all 46,534,968 exact golden sections ride on a remarkably compact skeleton.</p>
+        <figure class="align-center" id="id26">
+        <img alt="3x2 HDR atlas of the five major D6 spread stars plus dominant-hue composite" src="../../_images/l3_lines_by_spread_family.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Five Major Spread Stars:</strong> Just <strong>850 lines (4.84%)</strong> across five exact <span class="math notranslate nohighlight">\(D_6\)</span> spread families carry <strong>21,997,480 exact golden sections (47.27%)</strong> — led by the <strong>Hexagonal Lattice</strong> (278 lines, 20.48%), <strong>Twisted Golden Star</strong> (150 lines, 15.91%), <strong>Split-Dodecagon Star</strong> (94 lines, 4.82%), <strong>Dodecagonal Star</strong> (156 lines, 4.14%), and <strong>Rational 28-Spread Star</strong> (172 lines, 1.92%).</span><a class="headerlink" href="#id26" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id27">
+        <img alt="Reflected same-slope rational spread bundles and top 12 pure rational spreads bar chart" src="../../_images/l3_spread_bundles.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Reflected Same-Slope Spread Bundles:</strong> Exact <span class="math notranslate nohighlight">\(+\theta\)</span> (gold) and <span class="math notranslate nohighlight">\(-\theta\)</span> (cyan) mirror bundles for five iconic rational spreads (<code class="docutils literal notranslate"><span class="pre">3/4</span></code>, <code class="docutils literal notranslate"><span class="pre">3/8</span></code>, <code class="docutils literal notranslate"><span class="pre">1/16</span></code>, <code class="docutils literal notranslate"><span class="pre">1/2</span></code>, <code class="docutils literal notranslate"><span class="pre">1/28</span></code>), alongside the top 12 pure rational spreads (<span class="math notranslate nohighlight">\(q \le 100\)</span>). In total, <strong>76 pure rational spreads (1,132 lines, 6.45%)</strong> carry <strong>15,296,504 golden sections (32.87%)</strong>.</span><a class="headerlink" href="#id27" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id28">
+        <img alt="3x2 HDR atlas of top Level-2 and emergent Level-3 concurrent golden line pencils" src="../../_images/l3_golden_pencils_atlas.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Concurrent Golden Line Pencils:</strong> Lines weighted by <span class="math notranslate nohighlight">\(\log(1 + \text{goldens/line})\)</span> fanning through the apex hubs <code class="docutils literal notranslate"><span class="pre">V,</span> <span class="pre">W</span></code> (182 lines, 2.17M sections each), Golden-Hex crown <code class="docutils literal notranslate"><span class="pre">A6,</span> <span class="pre">E7,</span> <span class="pre">F8,</span> <span class="pre">L4</span></code> (180 lines each), Lucas-29 hubs <code class="docutils literal notranslate"><span class="pre">F7,</span> <span class="pre">G8,</span> <span class="pre">K4,</span> <span class="pre">Z5</span></code> (180 lines each), Vesica vertices <code class="docutils literal notranslate"><span class="pre">E,</span> <span class="pre">F</span></code> (110 hyper-collinear lines each), and origin <code class="docutils literal notranslate"><span class="pre">Q8</span></code> / seeds <code class="docutils literal notranslate"><span class="pre">A,</span> <span class="pre">B</span></code>. Panel 6 unifies the 10-point super-pencil ring with the emergent Level-3 concurrency hubs <span class="math notranslate nohighlight">\((\pm\frac{3}{2}, \pm\sqrt{3}\varphi^{\pm 1})\)</span> (magenta diamonds).</span><a class="headerlink" href="#id28" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
         </section>
         <section class="level-1" id="recursive-ancestor-explorer">
         <h1>Recursive Ancestor Explorer<a class="headerlink" href="#recursive-ancestor-explorer" title="Link to this heading">¶</a></h1>
-        <p>The switcher below cycles through <strong>24</strong> golden sections from <strong>Round-Robin Pair 70</strong>, spanning shallow, mid, and deep ancestor trees. Each frame traces the exact parent-structure DAG from the 3 golden section points back to <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, with full zoom-to-fit framing that includes every ancestor circle.</p>
+        <p>In <strong>Round-Robin Pair 70</strong> (interleaved across lines 0–9), the model reaches <strong>27,251 points</strong>, <strong>56 lines</strong>, <strong>145 circles</strong>, and <strong>1,216 golden sections</strong>. The switcher below cycles through <strong>24</strong> golden sections from <strong>Round-Robin Pair 70</strong>, spanning shallow, mid, and deep ancestor trees. Each frame traces the exact parent-structure DAG from the 3 golden section points back to <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>, with full zoom-to-fit framing that includes every ancestor circle.</p>
         <div class="geometor-svg-switcher"
              data-manifest="../../_static/svg/l3/manifest.json"
              data-base="../../_static/svg/l3/"
@@ -184,20 +710,102 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
-        <li><a href="../../log/26.323-000000/index.html">Initialize levels (code)</a></li>
+        <li><a href="../../log/26.361-080000/index.html">Making Of Level 3 Technical Companion Film & Completion of the Level 3 Trilogy</a></li>
+        <li><a href="../../log/26.361-070000/index.html">Dead-On 1:1 Orthographic Elevations & Single-Range → Single-Line → 5.65M Tangent Progression</a></li>
+        <li><a href="../../log/26.361-060000/index.html">All 5,647,366 Golden Tangent Rooflines (Colored by Depth k) & Level 3: Hidden Gems Film</a></li>
+        <li><a href="../../log/26.361-050000/index.html">Golden Tangent Rooflines (α = 13.655°), Vanishing-Apex Cones & Four Discovery Vignettes</a></li>
+        <li><a href="../../log/26.361-040000/index.html">Beyond Phi: Musical, Metallic, Radical Proportions & Classical Near-Misses (L2 to L3)</a></li>
       </ul>
     </aside>
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="../../tags/24-gon.html">24-gon</a></li>
+        <li><a href="../../tags/ancestors.html">ancestors</a></li>
+        <li><a href="../../tags/apollonian.html">apollonian</a></li>
+        <li><a href="../../tags/bronze-ratio.html">bronze-ratio</a></li>
+        <li><a href="../../tags/c99.html">c99</a></li>
+        <li><a href="../../tags/cathedral-3d.html">cathedral-3d</a></li>
         <li><a href="../../tags/code.html">code</a></li>
+        <li><a href="../../tags/color-atlas.html">color-atlas</a></li>
+        <li><a href="../../tags/concurrency.html">concurrency</a></li>
+        <li><a href="../../tags/constructible-polygons.html">constructible-polygons</a></li>
+        <li><a href="../../tags/decagon.html">decagon</a></li>
+        <li><a href="../../tags/decagons.html">decagons</a></li>
+        <li><a href="../../tags/depth-k.html">depth-k</a></li>
+        <li><a href="../../tags/descartes.html">descartes</a></li>
+        <li><a href="../../tags/exact.html">exact</a></li>
+        <li><a href="../../tags/extremes.html">extremes</a></li>
+        <li><a href="../../tags/fibonacci.html">fibonacci</a></li>
+        <li><a href="../../tags/field-distribution.html">field-distribution</a></li>
+        <li><a href="../../tags/gauss-17-gon.html">gauss-17-gon</a></li>
+        <li><a href="../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../tags/hdr.html">hdr</a></li>
+        <li><a href="../../tags/heptagon.html">heptagon</a></li>
+        <li><a href="../../tags/hexagonal-lattice.html">hexagonal-lattice</a></li>
+        <li><a href="../../tags/hidden-gems.html">hidden-gems</a></li>
+        <li><a href="../../tags/iconic-circles.html">iconic-circles</a></li>
         <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/k-14.html">k-14</a></li>
+        <li><a href="../../tags/k13-constellation.html">k13-constellation</a></li>
+        <li><a href="../../tags/kissing-circles.html">kissing-circles</a></li>
+        <li><a href="../../tags/level-3.html">level-3</a></li>
+        <li><a href="../../tags/lucas.html">lucas</a></li>
+        <li><a href="../../tags/lucas-atlas.html">lucas-atlas</a></li>
+        <li><a href="../../tags/making-of.html">making-of</a></li>
+        <li><a href="../../tags/musical-ratios.html">musical-ratios</a></li>
+        <li><a href="../../tags/mystery-circles.html">mystery-circles</a></li>
+        <li><a href="../../tags/orbit-3265.html">orbit-3265</a></li>
+        <li><a href="../../tags/orthographic-elevation.html">orthographic-elevation</a></li>
+        <li><a href="../../tags/pencils.html">pencils</a></li>
+        <li><a href="../../tags/pentadecagon.html">pentadecagon</a></li>
+        <li><a href="../../tags/pentagons.html">pentagons</a></li>
+        <li><a href="../../tags/polar-star.html">polar-star</a></li>
+        <li><a href="../../tags/progressive-ranges.html">progressive-ranges</a></li>
+        <li><a href="../../tags/proportional-spectrum.html">proportional-spectrum</a></li>
+        <li><a href="../../tags/qhd.html">qhd</a></li>
+        <li><a href="../../tags/qhd-film.html">qhd-film</a></li>
+        <li><a href="../../tags/qhd-vignette.html">qhd-vignette</a></li>
+        <li><a href="../../tags/radicals.html">radicals</a></li>
+        <li><a href="../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../tags/reflected-slopes.html">reflected-slopes</a></li>
+        <li><a href="../../tags/runpod.html">runpod</a></li>
+        <li><a href="../../tags/scale-families.html">scale-families</a></li>
+        <li><a href="../../tags/silver-ratio.html">silver-ratio</a></li>
+        <li><a href="../../tags/six-lenses.html">six-lenses</a></li>
+        <li><a href="../../tags/soddy.html">soddy</a></li>
+        <li><a href="../../tags/spreads.html">spreads</a></li>
+        <li><a href="../../tags/stained-glass.html">stained-glass</a></li>
+        <li><a href="../../tags/sympy.html">sympy</a></li>
+        <li><a href="../../tags/tangent-rooflines.html">tangent-rooflines</a></li>
+        <li><a href="../../tags/theta-star.html">theta-star</a></li>
+        <li><a href="../../tags/threejs.html">threejs</a></li>
+        <li><a href="../../tags/tier-b-provenance.html">tier-b-provenance</a></li>
+        <li><a href="../../tags/totality.html">totality</a></li>
+        <li><a href="../../tags/trilogy.html">trilogy</a></li>
+        <li><a href="../../tags/vanishing-apex.html">vanishing-apex</a></li>
+        <li><a href="../../tags/video.html">video</a></li>
+        <li><a href="../../tags/webgl.html">webgl</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
       <h3>Categories</h3>
       <ul>
+        <li><a href="../../categories/3d.html">3d</a></li>
+        <li><a href="../../categories/algebra.html">algebra</a></li>
+        <li><a href="../../categories/circles.html">circles</a></li>
+        <li><a href="../../categories/discovery.html">discovery</a></li>
+        <li><a href="../../categories/geometry.html">geometry</a></li>
         <li><a href="../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../categories/level-2.html">level-2</a></li>
+        <li><a href="../../categories/level-3.html">level-3</a></li>
+        <li><a href="../../categories/lucas.html">lucas</a></li>
+        <li><a href="../../categories/milestone.html">milestone</a></li>
+        <li><a href="../../categories/polygons.html">polygons</a></li>
+        <li><a href="../../categories/production.html">production</a></li>
+        <li><a href="../../categories/proportions.html">proportions</a></li>
+        <li><a href="../../categories/symmetry.html">symmetry</a></li>
+        <li><a href="../../categories/visualization.html">visualization</a></li>
       </ul>
     </aside>
     <aside class="aside-types">
@@ -233,7 +841,7 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=71d9d8e6"></script>
+  <script src="../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../_static/js/collection_controls.js?v=aec22690"></script>

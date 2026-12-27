@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=13d04dd5" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/svg_switcher.css?v=2cceab35" />
@@ -110,6 +110,36 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_round_robin_pairs" title="src.geometor.levels.svg_export.export_round_robin_pairs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_round_robin_pairs</span></code></a>(ckpt_path, out_dir) → list[dict[str, Any]]</p></td>
         <td><p>Export per-pair overlays (no labels + size stats) and individual golden SVGs.</p></td>
         </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_progressive_range_svgs" title="src.geometor.levels.svg_export.export_l3_progressive_range_svgs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_progressive_range_svgs</span></code></a>(sections_dir, ...[, ...]) → list[pathlib.Path]</p></td>
+        <td><p>Export three SVG plates illustrating the record twin k=14 progressive golden ladders.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_k14_full_ancestors_svg" title="src.geometor.levels.svg_export.export_l3_k14_full_ancestors_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_k14_full_ancestors_svg</span></code></a>(sections_dir, ...[, ...]) → pathlib.Path</p></td>
+        <td><p>Export the 4-layer vector proof plate tracing orbit 3265 k=14 back to A and B.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_k13_constellation_svg" title="src.geometor.levels.svg_export.export_l3_k13_constellation_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_k13_constellation_svg</span></code></a>(ranges_json_path, ...) → pathlib.Path</p></td>
+        <td><p>Export D2-symmetric constellation plate of all 36 record ranges (k=13 and k=14).</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_twisted_star_svg" title="src.geometor.levels.svg_export.export_l3_twisted_star_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_twisted_star_svg</span></code></a>(sigs_path, out_path, *[, ...]) → pathlib.Path</p></td>
+        <td><p>Export the 150-line Level 3 twisted 12-fold golden star as a chiral vector SVG.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_polar_star_proof_svg" title="src.geometor.levels.svg_export.export_l3_polar_star_proof_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_polar_star_proof_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export a two-panel geometric proof SVG for the 12-fold twisted polar star.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_mystery_circles_svg" title="src.geometor.levels.svg_export.export_l3_mystery_circles_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_mystery_circles_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export 3-panel SVG of all-3-circle miracles and the 30.15B:1 dynamic range.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_lucas_fibonacci_atlas_svg" title="src.geometor.levels.svg_export.export_l3_lucas_fibonacci_atlas_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_lucas_fibonacci_atlas_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export two-panel Binet–Lucas Cancellation Law &amp; exact L₀–L₇ census SVG.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_projective_pencils_svg" title="src.geometor.levels.svg_export.export_l3_projective_pencils_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_projective_pencils_svg</span></code></a>(sections_dir, ...) → pathlib.Path</p></td>
+        <td><p>Export 3-panel SVG of the projective ray pencils in orbits 3265, 741, and 4331.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_k13_by_scale_family_svg" title="src.geometor.levels.svg_export.export_l3_k13_by_scale_family_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_k13_by_scale_family_svg</span></code></a>(ranges_json_path, ...) → pathlib.Path</p></td>
+        <td><p>Export 1400x820 SVG coloring all 36 record k&gt;=13 ranges by radical scale family.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.svg_export.export_l3_spread_bundles_svg" title="src.geometor.levels.svg_export.export_l3_spread_bundles_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_spread_bundles_svg</span></code></a>(jsonl_path, sigs_path, ...) → pathlib.Path</p></td>
+        <td><p>Export 1500x1040 SVG of 5 reflected-slope rational spread bundles + top-12 bar chart.</p></td>
+        </tr>
         </tbody>
         </table>
         </section>
@@ -137,6 +167,112 @@
         <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_round_robin_pairs">
         <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_round_robin_pairs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ckpt_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_round_robin_pairs" title="Link to this definition">¶</a></dt>
         <dd><p>Export per-pair overlays (no labels + size stats) and individual golden SVGs.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_progressive_range_svgs">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_progressive_range_svgs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structures_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">orbit_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3265</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_progressive_range_svgs" title="Link to this definition">¶</a></dt>
+        <dd><p>Export three SVG plates illustrating the record twin k=14 progressive golden ladders.</p>
+        <dl class="simple">
+        <dt>Generates:</dt><dd><ul class="simple">
+        <li><p><code class="docutils literal notranslate"><span class="pre">l3_range_k14_twin.svg</span></code> (1200×460 symmetric panorama, Lucas span 29)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">l3_range_k14_scales.svg</span></code> (1200×680 3-tier telescopic zoom plate)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">l3_range_k14_core.svg</span></code> (1000×1000 square Vesica core with 15 parent lines)</p></li>
+        </ul>
+        </dd>
+        </dl>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>sections_dir</strong> – Directory containing Tier B <code class="docutils literal notranslate"><span class="pre">orbit_*.npz</span></code> archives.</p></li>
+        <li><p><strong>structures_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">l3_structures.json</span></code>.</p></li>
+        <li><p><strong>out_dir</strong> – Output directory for the three SVG plates.</p></li>
+        <li><p><strong>orbit_id</strong> – Target D2 orbit ID (default <code class="docutils literal notranslate"><span class="pre">3265</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>List of the three written SVG file paths.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_k14_full_ancestors_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_k14_full_ancestors_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structures_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">orbit_id</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3265</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_k14_full_ancestors_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export the 4-layer vector proof plate tracing orbit 3265 k=14 back to A and B.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_k13_constellation_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_k13_constellation_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ranges_json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">42.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_k13_constellation_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export D2-symmetric constellation plate of all 36 record ranges (k=13 and k=14).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_twisted_star_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_twisted_star_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">5.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_twisted_star_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export the 150-line Level 3 twisted 12-fold golden star as a chiral vector SVG.</p>
+        <p>Selects all Level 3 lines matching theta_fold in
+        {theta*, 30-theta*, 30+theta*, 60-theta*, 60+theta*, 90-theta*} within 0.01
+        degrees, where theta* = arctan(1 / (sqrt(3) * phi^3)) ~= 7.761244 deg, and splits
+        them into the two exact 75-line chiral 6-fold families:</p>
+        <ul class="simple">
+        <li><p>Chiral A (+theta* mod 30 deg, gold #ffd166)</p></li>
+        <li><p>Chiral B (-theta* mod 30 deg, cyan #4cc9f0)</p></li>
+        </ul>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>sigs_path</strong> – Path to runs/l3_structures_sigs.npz.</p></li>
+        <li><p><strong>out_path</strong> – Destination SVG file path.</p></li>
+        <li><p><strong>extent</strong> – Half-width of the square world viewport (default 5.5).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Path to the written SVG file.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_polar_star_proof_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_polar_star_proof_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_polar_star_proof_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a two-panel geometric proof SVG for the 12-fold twisted polar star.</p>
+        <p>Left panel shows the exact Level-2 origin connecting Vesica vertex
+        <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">(0,</span> <span class="pre">-sqrt(3)/2)</span></code> to <code class="docutils literal notranslate"><span class="pre">Q±</span> <span class="pre">=</span> <span class="pre">(-1/4,</span> <span class="pre">±sqrt(15)/4)</span></code> with slopes
+        <code class="docutils literal notranslate"><span class="pre">-sqrt(3)*phi^3</span></code> and <code class="docutils literal notranslate"><span class="pre">+sqrt(3)/phi^3</span></code>. Right panel illustrates the
+        exact golden projection identity
+        <code class="docutils literal notranslate"><span class="pre">sin(30°</span> <span class="pre">-</span> <span class="pre">θ*)</span> <span class="pre">:</span> <span class="pre">sin(30°</span> <span class="pre">+</span> <span class="pre">θ*)</span> <span class="pre">:</span> <span class="pre">cos(θ*)</span> <span class="pre">=</span> <span class="pre">φ⁻¹</span> <span class="pre">:</span> <span class="pre">1</span> <span class="pre">:</span> <span class="pre">φ</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_mystery_circles_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_mystery_circles_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_mystery_circles_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 3-panel SVG of all-3-circle miracles and the 30.15B:1 dynamic range.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_lucas_fibonacci_atlas_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_lucas_fibonacci_atlas_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_lucas_fibonacci_atlas_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export two-panel Binet–Lucas Cancellation Law &amp; exact L₀–L₇ census SVG.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_projective_pencils_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_projective_pencils_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structures_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_projective_pencils_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 3-panel SVG of the projective ray pencils in orbits 3265, 741, and 4331.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_k13_by_scale_family_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_k13_by_scale_family_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ranges_json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">116.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_k13_by_scale_family_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 1400x820 SVG coloring all 36 record k&gt;=13 ranges by radical scale family.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.svg_export.export_l3_spread_bundles_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.svg_export.</span></span><span class="sig-name descname"><span class="pre">export_l3_spread_bundles_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">5.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.svg_export.export_l3_spread_bundles_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 1500x1040 SVG of 5 reflected-slope rational spread bundles + top-12 bar chart.</p>
         </dd></dl>
 
         </section>
@@ -179,20 +315,102 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
-        <li><a href="../../../../../../log/26.323-000000/index.html">Initialize levels (code)</a></li>
+        <li><a href="../../../../../../log/26.361-080000/index.html">Making Of Level 3 Technical Companion Film & Completion of the Level 3 Trilogy</a></li>
+        <li><a href="../../../../../../log/26.361-070000/index.html">Dead-On 1:1 Orthographic Elevations & Single-Range → Single-Line → 5.65M Tangent Progression</a></li>
+        <li><a href="../../../../../../log/26.361-060000/index.html">All 5,647,366 Golden Tangent Rooflines (Colored by Depth k) & Level 3: Hidden Gems Film</a></li>
+        <li><a href="../../../../../../log/26.361-050000/index.html">Golden Tangent Rooflines (α = 13.655°), Vanishing-Apex Cones & Four Discovery Vignettes</a></li>
+        <li><a href="../../../../../../log/26.361-040000/index.html">Beyond Phi: Musical, Metallic, Radical Proportions & Classical Near-Misses (L2 to L3)</a></li>
       </ul>
     </aside>
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="../../../../../../tags/24-gon.html">24-gon</a></li>
+        <li><a href="../../../../../../tags/ancestors.html">ancestors</a></li>
+        <li><a href="../../../../../../tags/apollonian.html">apollonian</a></li>
+        <li><a href="../../../../../../tags/bronze-ratio.html">bronze-ratio</a></li>
+        <li><a href="../../../../../../tags/c99.html">c99</a></li>
+        <li><a href="../../../../../../tags/cathedral-3d.html">cathedral-3d</a></li>
         <li><a href="../../../../../../tags/code.html">code</a></li>
+        <li><a href="../../../../../../tags/color-atlas.html">color-atlas</a></li>
+        <li><a href="../../../../../../tags/concurrency.html">concurrency</a></li>
+        <li><a href="../../../../../../tags/constructible-polygons.html">constructible-polygons</a></li>
+        <li><a href="../../../../../../tags/decagon.html">decagon</a></li>
+        <li><a href="../../../../../../tags/decagons.html">decagons</a></li>
+        <li><a href="../../../../../../tags/depth-k.html">depth-k</a></li>
+        <li><a href="../../../../../../tags/descartes.html">descartes</a></li>
+        <li><a href="../../../../../../tags/exact.html">exact</a></li>
+        <li><a href="../../../../../../tags/extremes.html">extremes</a></li>
+        <li><a href="../../../../../../tags/fibonacci.html">fibonacci</a></li>
+        <li><a href="../../../../../../tags/field-distribution.html">field-distribution</a></li>
+        <li><a href="../../../../../../tags/gauss-17-gon.html">gauss-17-gon</a></li>
+        <li><a href="../../../../../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../../../../../tags/hdr.html">hdr</a></li>
+        <li><a href="../../../../../../tags/heptagon.html">heptagon</a></li>
+        <li><a href="../../../../../../tags/hexagonal-lattice.html">hexagonal-lattice</a></li>
+        <li><a href="../../../../../../tags/hidden-gems.html">hidden-gems</a></li>
+        <li><a href="../../../../../../tags/iconic-circles.html">iconic-circles</a></li>
         <li><a href="../../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../../tags/k-14.html">k-14</a></li>
+        <li><a href="../../../../../../tags/k13-constellation.html">k13-constellation</a></li>
+        <li><a href="../../../../../../tags/kissing-circles.html">kissing-circles</a></li>
+        <li><a href="../../../../../../tags/level-3.html">level-3</a></li>
+        <li><a href="../../../../../../tags/lucas.html">lucas</a></li>
+        <li><a href="../../../../../../tags/lucas-atlas.html">lucas-atlas</a></li>
+        <li><a href="../../../../../../tags/making-of.html">making-of</a></li>
+        <li><a href="../../../../../../tags/musical-ratios.html">musical-ratios</a></li>
+        <li><a href="../../../../../../tags/mystery-circles.html">mystery-circles</a></li>
+        <li><a href="../../../../../../tags/orbit-3265.html">orbit-3265</a></li>
+        <li><a href="../../../../../../tags/orthographic-elevation.html">orthographic-elevation</a></li>
+        <li><a href="../../../../../../tags/pencils.html">pencils</a></li>
+        <li><a href="../../../../../../tags/pentadecagon.html">pentadecagon</a></li>
+        <li><a href="../../../../../../tags/pentagons.html">pentagons</a></li>
+        <li><a href="../../../../../../tags/polar-star.html">polar-star</a></li>
+        <li><a href="../../../../../../tags/progressive-ranges.html">progressive-ranges</a></li>
+        <li><a href="../../../../../../tags/proportional-spectrum.html">proportional-spectrum</a></li>
+        <li><a href="../../../../../../tags/qhd.html">qhd</a></li>
+        <li><a href="../../../../../../tags/qhd-film.html">qhd-film</a></li>
+        <li><a href="../../../../../../tags/qhd-vignette.html">qhd-vignette</a></li>
+        <li><a href="../../../../../../tags/radicals.html">radicals</a></li>
+        <li><a href="../../../../../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../../../../../tags/reflected-slopes.html">reflected-slopes</a></li>
+        <li><a href="../../../../../../tags/runpod.html">runpod</a></li>
+        <li><a href="../../../../../../tags/scale-families.html">scale-families</a></li>
+        <li><a href="../../../../../../tags/silver-ratio.html">silver-ratio</a></li>
+        <li><a href="../../../../../../tags/six-lenses.html">six-lenses</a></li>
+        <li><a href="../../../../../../tags/soddy.html">soddy</a></li>
+        <li><a href="../../../../../../tags/spreads.html">spreads</a></li>
+        <li><a href="../../../../../../tags/stained-glass.html">stained-glass</a></li>
+        <li><a href="../../../../../../tags/sympy.html">sympy</a></li>
+        <li><a href="../../../../../../tags/tangent-rooflines.html">tangent-rooflines</a></li>
+        <li><a href="../../../../../../tags/theta-star.html">theta-star</a></li>
+        <li><a href="../../../../../../tags/threejs.html">threejs</a></li>
+        <li><a href="../../../../../../tags/tier-b-provenance.html">tier-b-provenance</a></li>
+        <li><a href="../../../../../../tags/totality.html">totality</a></li>
+        <li><a href="../../../../../../tags/trilogy.html">trilogy</a></li>
+        <li><a href="../../../../../../tags/vanishing-apex.html">vanishing-apex</a></li>
+        <li><a href="../../../../../../tags/video.html">video</a></li>
+        <li><a href="../../../../../../tags/webgl.html">webgl</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
       <h3>Categories</h3>
       <ul>
+        <li><a href="../../../../../../categories/3d.html">3d</a></li>
+        <li><a href="../../../../../../categories/algebra.html">algebra</a></li>
+        <li><a href="../../../../../../categories/circles.html">circles</a></li>
+        <li><a href="../../../../../../categories/discovery.html">discovery</a></li>
+        <li><a href="../../../../../../categories/geometry.html">geometry</a></li>
         <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../../../../../categories/level-2.html">level-2</a></li>
+        <li><a href="../../../../../../categories/level-3.html">level-3</a></li>
+        <li><a href="../../../../../../categories/lucas.html">lucas</a></li>
+        <li><a href="../../../../../../categories/milestone.html">milestone</a></li>
+        <li><a href="../../../../../../categories/polygons.html">polygons</a></li>
+        <li><a href="../../../../../../categories/production.html">production</a></li>
+        <li><a href="../../../../../../categories/proportions.html">proportions</a></li>
+        <li><a href="../../../../../../categories/symmetry.html">symmetry</a></li>
+        <li><a href="../../../../../../categories/visualization.html">visualization</a></li>
       </ul>
     </aside>
     <aside class="aside-types">
@@ -228,7 +446,7 @@
 
   <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../../_static/documentation_options.js?v=71d9d8e6"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>

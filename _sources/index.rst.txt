@@ -29,3 +29,4 @@ Levels
    levels/index
    round-robin/index
    approaches/index
+   log/index

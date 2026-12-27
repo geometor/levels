@@ -52,13 +52,13 @@ Totals Summary
      - 16
      - **50** (34 explicit)
      - **7** (max 4)
-   * - **Level 3** (All Structures)
+   * - **Level 3** (Complete Exact)
      - 20,503
-     - *~100M+ proj.*
+     - *~1.7B est.* (1.18B inc.)
      - **17,562**
      - **32,719**
-     - —
-     - —
+     - **46,534,968**
+     - **18.64Q** (max 140)
    * - **L3 A-First** (Pair 120)
      - 120
      - 28,641
@@ -154,3 +154,14 @@ Algorithmic & Parallel Architecture
 * **Exact** :math:`O(1)` **Point Deduplication** (``geometor.model`` ``v0.6.1``): :math:`3 \times 3` spatial grid hash (``h = 1e-6``) screens candidates with ``zero_test`` *before* running ``clean_expr``, preventing :math:`O(N^2)` blowups.
 * **Fast Golden Search & Point-Birth Impact** (``geometor.divine`` ``v0.4.5``–``v0.4.6``): ``bisect_left`` 1D projection search (:math:`O(n^2 \log n)`) and incremental ``GoldenFieldTracker`` (:math:`O(m \log m)` per new point).
 * **Out-of-Core Parallel Level 3** (``geometor.levels.parallel_l3``): 3D spatial grid dedup builds all 50,281 unique Level-3 structures in **111.5s** (14.6× faster than linear dedup). Intersecting single full Level-3 lines against all 50,280 structures reveals **31,627 points** on ``line 0`` and **58,650 points** each on ``lines 1–3``.
+
+Complete Exact :math:`D_2` Level 3 Pipeline
+-------------------------------------------
+
+To achieve **100% exact Level 3 completion** across all 17,562 unique lines, ``geometor.levels.l3_fast_scan`` decouples discovery into five reproducible stages:
+
+1. **Klein** :math:`D_2` **Orbit Partitioning** (``partition_d2_orbits``): Groups all 17,562 lines under :math:`(x, \pm y), (-x, \pm y)` into **4,449** bijective orbits (:math:`3.95\times` exact speedup).
+2. **Vectorized Intersections & C99 Two-Pointer Screen**: Computes all line–line and line–circle intersections in NumPy with 60-digit ``mpmath`` / exact SymPy near-tangency resolution, then runs a compiled C99 monotonic two-pointer :math:`O(n^2)` golden-ratio screen.
+3. **1D Exact SymPy Certification**: Re-verifies every candidate triple with 60-digit ``mpmath`` followed by exact symbolic SymPy 1D linear-coordinate ``zero_test`` (**46,534,968** certified sections, **0** false positives).
+4. **Tier B Provenance Archives**: Stores compact compressed ``orbit_*.npz`` provenance arrays enabling exact symbolic reconstruction via ``reconstruct_section_points()``.
+5. **Progressive Range Extraction** (``levels ranges-l3``): Traces maximal one-direction progressive ladders (:math:`1 : \varphi : \dots : \varphi^{k-1}`, :math:`k \ge 3`) across all 4,449 orbits, discovering **5,647,366** exact ranges (**0** branch vertices) peaking at the twin **14-segment** Lucas-29 ladders on ``orbit 3265`` (see :doc:`../levels/03-level-3/index`).

@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=89b465f5" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=13d04dd5" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/svg_switcher.css?v=2cceab35" />
@@ -98,6 +98,8 @@
         <ul>
         <li class="toctree-l1"><a class="reference internal" href="__main__/index.html">src.geometor.levels.__main__</a></li>
         <li class="toctree-l1"><a class="reference internal" href="app/index.html">src.geometor.levels.app</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="field_render/index.html">src.geometor.levels.field_render</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="l3_fast_scan/index.html">src.geometor.levels.l3_fast_scan</a></li>
         <li class="toctree-l1"><a class="reference internal" href="levels/index.html">src.geometor.levels.levels</a></li>
         <li class="toctree-l1"><a class="reference internal" href="parallel_l3/index.html">src.geometor.levels.parallel_l3</a></li>
         <li class="toctree-l1"><a class="reference internal" href="runner/index.html">src.geometor.levels.runner</a></li>
@@ -110,8 +112,39 @@
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.SCALE_FAMILY_SPECS" title="src.geometor.levels.SCALE_FAMILY_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SCALE_FAMILY_SPECS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.SPREAD_FAMILY_SPECS" title="src.geometor.levels.SPREAD_FAMILY_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SPREAD_FAMILY_SPECS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.__version__" title="src.geometor.levels.__version__"><code class="xref py py-obj docutils literal notranslate"><span class="pre">__version__</span></code></a></p></td>
         <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.CertificationResult" title="src.geometor.levels.CertificationResult"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CertificationResult</span></code></a></p></td>
+        <td><p>Result of certifying candidate golden triples along one line.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.ChainSummary" title="src.geometor.levels.ChainSummary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ChainSummary</span></code></a></p></td>
+        <td><p>DAG summary of maximal connected golden-section chains on one line.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.D2Orbit" title="src.geometor.levels.D2Orbit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">D2Orbit</span></code></a></p></td>
+        <td><p>Symmetry orbit of Level 3 lines under the Klein 4-group <code class="docutils literal notranslate"><span class="pre">D2</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.LinePoints" title="src.geometor.levels.LinePoints"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LinePoints</span></code></a></p></td>
+        <td><p>Deduplicated intersection points along a single line with parent provenance.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.ProgressiveRange" title="src.geometor.levels.ProgressiveRange"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ProgressiveRange</span></code></a></p></td>
+        <td><p>Single maximal monotonic progressive golden range along one line.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.ProgressiveRangeSummary" title="src.geometor.levels.ProgressiveRangeSummary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ProgressiveRangeSummary</span></code></a></p></td>
+        <td><p>Aggregated D2-weighted summary of monotonic progressive golden ranges.</p></td>
         </tr>
         </tbody>
         </table>
@@ -126,6 +159,90 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.run" title="src.geometor.levels.run"><code class="xref py py-obj docutils literal notranslate"><span class="pre">run</span></code></a>([argv]) → int</p></td>
         <td><p>Execute the command-line workflow.</p></td>
         </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.accum_circles" title="src.geometor.levels.accum_circles"><code class="xref py py-obj docutils literal notranslate"><span class="pre">accum_circles</span></code></a>(buf, cx, cy, r, *, xmin, xmax, ymin, ymax) → None</p></td>
+        <td><p>Accumulate circles <code class="docutils literal notranslate"><span class="pre">(cx,</span> <span class="pre">cy,</span> <span class="pre">r)</span></code> into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.accum_lines" title="src.geometor.levels.accum_lines"><code class="xref py py-obj docutils literal notranslate"><span class="pre">accum_lines</span></code></a>(buf, a, b, c, *, xmin, xmax, ymin, ymax[, ...]) → None</p></td>
+        <td><p>Accumulate infinite lines <code class="docutils literal notranslate"><span class="pre">a*x</span> <span class="pre">+</span> <span class="pre">b*y</span> <span class="pre">+</span> <span class="pre">c</span> <span class="pre">=</span> <span class="pre">0</span></code> into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.accum_points" title="src.geometor.levels.accum_points"><code class="xref py py-obj docutils literal notranslate"><span class="pre">accum_points</span></code></a>(buf, x, y[, weights, reflect_d2]) → None</p></td>
+        <td><p>Accumulate weighted 2D points into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.accum_segments" title="src.geometor.levels.accum_segments"><code class="xref py py-obj docutils literal notranslate"><span class="pre">accum_segments</span></code></a>(buf, x0, y0, x1, y1[, weights, reflect_d2]) → None</p></td>
+        <td><p>Accumulate anti-aliased line segments into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.accum_star_points" title="src.geometor.levels.accum_star_points"><code class="xref py py-obj docutils literal notranslate"><span class="pre">accum_star_points</span></code></a>(buf, x, y[, weights, radius_px, ...]) → None</p></td>
+        <td><p>Splat sub-pixel Gaussian star-discs into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.classify_scale_family" title="src.geometor.levels.classify_scale_family"><code class="xref py py-obj docutils literal notranslate"><span class="pre">classify_scale_family</span></code></a>(g0, *[, tol]) → int</p></td>
+        <td><p>Classify a positive segment length <code class="docutils literal notranslate"><span class="pre">g0</span></code> into one of 6 radical scale families.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.render_field_distribution_atlas" title="src.geometor.levels.render_field_distribution_atlas"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_field_distribution_atlas</span></code></a>(jsonl_path, sigs_path, ...) → pathlib.Path</p></td>
+        <td><p>Render the 3-panel analytical atlas: polar angular rose, radial density, size spectrum.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.render_golden_pencils_atlas" title="src.geometor.levels.render_golden_pencils_atlas"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_golden_pencils_atlas</span></code></a>(jsonl_path, sigs_path, ...) → pathlib.Path</p></td>
+        <td><p>Render 3x2 HDR atlas of the top concurrent Level-2 and emergent Level-3 golden pencils.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.render_grouped_by_range_size" title="src.geometor.levels.render_grouped_by_range_size"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_grouped_by_range_size</span></code></a>(sections_dir, out_path) → pathlib.Path</p></td>
+        <td><p>Render a 2x3 HDR gallery grouping all 5.65M progressive ranges by segment count k.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.render_grouped_by_segment_size" title="src.geometor.levels.render_grouped_by_segment_size"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_grouped_by_segment_size</span></code></a>(sections_dir, out_path) → pathlib.Path</p></td>
+        <td><p>Render a 2x3 HDR gallery grouping golden sections by major algebraic segment length.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.render_lines_by_spread_family" title="src.geometor.levels.render_lines_by_spread_family"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_lines_by_spread_family</span></code></a>(jsonl_path, sigs_path, ...) → pathlib.Path</p></td>
+        <td><p>Render 3x2 HDR atlas of the 5 major D6 spread stars plus a dominant-hue composite.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.render_ranges_by_scale_family" title="src.geometor.levels.render_ranges_by_scale_family"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_ranges_by_scale_family</span></code></a>(sections_dir, out_path, *) → pathlib.Path</p></td>
+        <td><p>Render a 3x2 HDR atlas coloring all Level 3 progressive ranges by radical scale family.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.render_totality_golden_field" title="src.geometor.levels.render_totality_golden_field"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_totality_golden_field</span></code></a>(sections_dir, out_path, *) → pathlib.Path</p></td>
+        <td><p>Render all 10.69M golden-participating points weighted by section incidence.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.render_totality_multiscale" title="src.geometor.levels.render_totality_multiscale"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_totality_multiscale</span></code></a>(sections_dir, out_path) → pathlib.Path</p></td>
+        <td><p>Render a 3-panel nested-scale triptych of the Level 3 golden field.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.render_totality_structures" title="src.geometor.levels.render_totality_structures"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_totality_structures</span></code></a>(sigs_path, out_path, *[, ...]) → pathlib.Path</p></td>
+        <td><p>Render all 17,562 lines (cyan) and 32,719 circles (magenta) as an HDR light field.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.render_twisted_star_hdr" title="src.geometor.levels.render_twisted_star_hdr"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_twisted_star_hdr</span></code></a>(jsonl_path, sigs_path, ...[, ...]) → pathlib.Path</p></td>
+        <td><p>Render the 38-orbit (150-line) 12-fold twisted golden star as an HDR light-plate.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.certify_golden_triples" title="src.geometor.levels.certify_golden_triples"><code class="xref py py-obj docutils literal notranslate"><span class="pre">certify_golden_triples</span></code></a>(line_idx, line_obj, line_pts, ...) → CertificationResult</p></td>
+        <td><p>Certify candidate golden triples with 60-digit <code class="docutils literal notranslate"><span class="pre">mpmath</span></code> and exact 1D SymPy.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.detect_cgroup_cpus" title="src.geometor.levels.detect_cgroup_cpus"><code class="xref py py-obj docutils literal notranslate"><span class="pre">detect_cgroup_cpus</span></code></a>() → int</p></td>
+        <td><p>Return usable CPU count respecting Linux cgroup quotas and CPU affinity.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.expand_d2_results" title="src.geometor.levels.expand_d2_results"><code class="xref py py-obj docutils literal notranslate"><span class="pre">expand_d2_results</span></code></a>(jsonl_path[, output_path]) → dict[str, object]</p></td>
+        <td><p>Expand orbit JSONL metrics back to full <code class="docutils literal notranslate"><span class="pre">D2</span></code>-weighted 17,562-line totals.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.extract_chains_from_triples" title="src.geometor.levels.extract_chains_from_triples"><code class="xref py py-obj docutils literal notranslate"><span class="pre">extract_chains_from_triples</span></code></a>(triples, *[, top_k]) → ChainSummary</p></td>
+        <td><p>Compute exact maximal golden-chain counts and histograms via DAG DP.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.extract_progressive_ranges" title="src.geometor.levels.extract_progressive_ranges"><code class="xref py py-obj docutils literal notranslate"><span class="pre">extract_progressive_ranges</span></code></a>(sections_dir, *[, ...]) → dict[str, object]</p></td>
+        <td><p>Aggregate D2-weighted monotonic progressive golden ranges across <code class="docutils literal notranslate"><span class="pre">orbit_*.npz</span></code> files.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.extract_progressive_ranges_from_triples" title="src.geometor.levels.extract_progressive_ranges_from_triples"><code class="xref py py-obj docutils literal notranslate"><span class="pre">extract_progressive_ranges_from_triples</span></code></a>(triples, pt_s, *) → tuple[dict[int, int], dict[int, int], list[dict[str, object]], int]</p></td>
+        <td><p>Extract monotonic progressive golden ranges from certified triples on one line.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.intersect_line_structures" title="src.geometor.levels.intersect_line_structures"><code class="xref py py-obj docutils literal notranslate"><span class="pre">intersect_line_structures</span></code></a>(line_idx, line_srepr, ...[, ...]) → LinePoints</p></td>
+        <td><p>Intersect one line with all structures, resolving near-tangencies and collisions.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.load_or_build_sigs" title="src.geometor.levels.load_or_build_sigs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_or_build_sigs</span></code></a>(structures_json[, sigs_npz, workers]) → tuple[list[str], list[str], numpy.ndarray, numpy.ndarray]</p></td>
+        <td><p>Load cached Level 3 <code class="docutils literal notranslate"><span class="pre">srepr</span></code> lists and <code class="docutils literal notranslate"><span class="pre">float64</span></code> signatures.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.partition_d2_orbits" title="src.geometor.levels.partition_d2_orbits"><code class="xref py py-obj docutils literal notranslate"><span class="pre">partition_d2_orbits</span></code></a>(lsigs[, tol]) → list[D2Orbit]</p></td>
+        <td><p>Partition lines into exact <code class="docutils literal notranslate"><span class="pre">D2</span></code> symmetry orbits using canonical <code class="docutils literal notranslate"><span class="pre">(|a|,</span> <span class="pre">|b|,</span> <span class="pre">|c|)</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.reconstruct_section_points" title="src.geometor.levels.reconstruct_section_points"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reconstruct_section_points</span></code></a>(npz_path, section_idx, ...) → tuple[sympy.geometry.Point2D, sympy.geometry.Point2D, sympy.geometry.Point2D]</p></td>
+        <td><p>Reconstruct exact SymPy <code class="docutils literal notranslate"><span class="pre">Point2D</span></code> triple from a saved Tier B <code class="docutils literal notranslate"><span class="pre">.npz</span></code> archive.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.run_fast_l3_scan" title="src.geometor.levels.run_fast_l3_scan"><code class="xref py py-obj docutils literal notranslate"><span class="pre">run_fast_l3_scan</span></code></a>(*[, workers, mode, orbit_indices, ...]) → pathlib.Path</p></td>
+        <td><p>Run the fast 2-stage Level 3 orbit scanner with resumable JSONL streaming.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.screen_golden_triples_1d" title="src.geometor.levels.screen_golden_triples_1d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">screen_golden_triples_1d</span></code></a>(s, *[, rel_tol, abs_tol, use_c]) → tuple[numpy.ndarray, numpy.ndarray, numpy.ndarray]</p></td>
+        <td><p>Screen sorted 1D coordinates for candidate golden-section triples <code class="docutils literal notranslate"><span class="pre">(i,</span> <span class="pre">j,</span> <span class="pre">k)</span></code>.</p></td>
+        </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.build_level" title="src.geometor.levels.build_level"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_level</span></code></a>(level, *[, enable_logging, ...]) → geometor.model.Model</p></td>
         <td><p>Build an exact symbolic level model (<code class="docutils literal notranslate"><span class="pre">level</span> <span class="pre">&gt;=</span> <span class="pre">0</span></code>).</p></td>
         </tr>
@@ -137,6 +254,24 @@
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.order_pairs_symmetric" title="src.geometor.levels.order_pairs_symmetric"><code class="xref py py-obj docutils literal notranslate"><span class="pre">order_pairs_symmetric</span></code></a>(pts) → list[tuple[sympy.geometry.Point, sympy.geometry.Point]]</p></td>
         <td><p>Return all <code class="docutils literal notranslate"><span class="pre">C(N,</span> <span class="pre">2)</span></code> pairs ordered radially outward from the origin.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_k13_by_scale_family_svg" title="src.geometor.levels.export_l3_k13_by_scale_family_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_k13_by_scale_family_svg</span></code></a>(ranges_json_path, ...) → pathlib.Path</p></td>
+        <td><p>Export 1400x820 SVG coloring all 36 record k&gt;=13 ranges by radical scale family.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_lucas_fibonacci_atlas_svg" title="src.geometor.levels.export_l3_lucas_fibonacci_atlas_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_lucas_fibonacci_atlas_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export two-panel Binet–Lucas Cancellation Law &amp; exact L₀–L₇ census SVG.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_mystery_circles_svg" title="src.geometor.levels.export_l3_mystery_circles_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_mystery_circles_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export 3-panel SVG of all-3-circle miracles and the 30.15B:1 dynamic range.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_polar_star_proof_svg" title="src.geometor.levels.export_l3_polar_star_proof_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_polar_star_proof_svg</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Export a two-panel geometric proof SVG for the 12-fold twisted polar star.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_projective_pencils_svg" title="src.geometor.levels.export_l3_projective_pencils_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_projective_pencils_svg</span></code></a>(sections_dir, ...) → pathlib.Path</p></td>
+        <td><p>Export 3-panel SVG of the projective ray pencils in orbits 3265, 741, and 4331.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.levels.export_l3_spread_bundles_svg" title="src.geometor.levels.export_l3_spread_bundles_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_l3_spread_bundles_svg</span></code></a>(jsonl_path, sigs_path, ...) → pathlib.Path</p></td>
+        <td><p>Export 1500x1040 SVG of 5 reflected-slope rational spread bundles + top-12 bar chart.</p></td>
         </tr>
         </tbody>
         </table>
@@ -159,6 +294,705 @@
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
         <dd class="field-even"><p>Exit code (<code class="docutils literal notranslate"><span class="pre">0</span></code> on success).</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.levels.SCALE_FAMILY_SPECS">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">SCALE_FAMILY_SPECS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.SCALE_FAMILY_SPECS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.levels.SPREAD_FAMILY_SPECS">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">SPREAD_FAMILY_SPECS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.SPREAD_FAMILY_SPECS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.accum_circles">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">accum_circles</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">buf</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cx</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cy</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">r</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weight</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#src.geometor.levels.accum_circles" title="Link to this definition">¶</a></dt>
+        <dd><p>Accumulate circles <code class="docutils literal notranslate"><span class="pre">(cx,</span> <span class="pre">cy,</span> <span class="pre">r)</span></code> into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.accum_lines">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">accum_lines</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">buf</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weight</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#src.geometor.levels.accum_lines" title="Link to this definition">¶</a></dt>
+        <dd><p>Accumulate infinite lines <code class="docutils literal notranslate"><span class="pre">a*x</span> <span class="pre">+</span> <span class="pre">b*y</span> <span class="pre">+</span> <span class="pre">c</span> <span class="pre">=</span> <span class="pre">0</span></code> into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.accum_points">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">accum_points</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">buf</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reflect_d2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#src.geometor.levels.accum_points" title="Link to this definition">¶</a></dt>
+        <dd><p>Accumulate weighted 2D points into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.accum_segments">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">accum_segments</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">buf</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y1</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reflect_d2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#src.geometor.levels.accum_segments" title="Link to this definition">¶</a></dt>
+        <dd><p>Accumulate anti-aliased line segments into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.accum_star_points">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">accum_star_points</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">buf</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">weights</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">xmax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymin</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ymax</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">radius_px</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">2.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reflect_d2</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#src.geometor.levels.accum_star_points" title="Link to this definition">¶</a></dt>
+        <dd><p>Splat sub-pixel Gaussian star-discs into a <code class="docutils literal notranslate"><span class="pre">float32[H,</span> <span class="pre">W]</span></code> buffer.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.classify_scale_family">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">classify_scale_family</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">g0</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">0.0002</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#src.geometor.levels.classify_scale_family" title="Link to this definition">¶</a></dt>
+        <dd><p>Classify a positive segment length <code class="docutils literal notranslate"><span class="pre">g0</span></code> into one of 6 radical scale families.</p>
+        <p>Returns an index <code class="docutils literal notranslate"><span class="pre">0..5</span></code> matching <a class="reference internal" href="#src.geometor.levels.SCALE_FAMILY_SPECS" title="src.geometor.levels.SCALE_FAMILY_SPECS"><code class="xref py py-data docutils literal notranslate"><span class="pre">SCALE_FAMILY_SPECS</span></code></a>, or <code class="docutils literal notranslate"><span class="pre">-1</span></code> if the scale
+        lies outside the six named radical cosets modulo powers of <code class="docutils literal notranslate"><span class="pre">phi</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_field_distribution_atlas">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_field_distribution_atlas</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ranges_json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_field_distribution_atlas" title="Link to this definition">¶</a></dt>
+        <dd><p>Render the 3-panel analytical atlas: polar angular rose, radial density, size spectrum.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_golden_pencils_atlas">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_golden_pencils_atlas</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_golden_pencils_atlas" title="Link to this definition">¶</a></dt>
+        <dd><p>Render 3x2 HDR atlas of the top concurrent Level-2 and emergent Level-3 golden pencils.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_grouped_by_range_size">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_grouped_by_range_size</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_grouped_by_range_size" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 2x3 HDR gallery grouping all 5.65M progressive ranges by segment count k.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_grouped_by_segment_size">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_grouped_by_segment_size</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_grouped_by_segment_size" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 2x3 HDR gallery grouping golden sections by major algebraic segment length.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_lines_by_spread_family">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_lines_by_spread_family</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">7.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_lines_by_spread_family" title="Link to this definition">¶</a></dt>
+        <dd><p>Render 3x2 HDR atlas of the 5 major D6 spread stars plus a dominant-hue composite.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_ranges_by_scale_family">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_ranges_by_scale_family</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">12.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_ranges_by_scale_family" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 3x2 HDR atlas coloring all Level 3 progressive ranges by radical scale family.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_totality_golden_field">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_totality_golden_field</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">size</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">2400</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_totality_golden_field" title="Link to this definition">¶</a></dt>
+        <dd><p>Render all 10.69M golden-participating points weighted by section incidence.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_totality_multiscale">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_totality_multiscale</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_totality_multiscale" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 3-panel nested-scale triptych of the Level 3 golden field.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_totality_structures">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_totality_structures</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">size</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">2400</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">5.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_totality_structures" title="Link to this definition">¶</a></dt>
+        <dd><p>Render all 17,562 lines (cyan) and 32,719 circles (magenta) as an HDR light field.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.render_twisted_star_hdr">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">render_twisted_star_hdr</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">size</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">2400</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6.5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.render_twisted_star_hdr" title="Link to this definition">¶</a></dt>
+        <dd><p>Render the 38-orbit (150-line) 12-fold twisted golden star as an HDR light-plate.</p>
+        <p>Accumulates only the golden-participating points from the exact 38 D2 orbits whose
+        representative lines lie on the <code class="docutils literal notranslate"><span class="pre">theta*</span> <span class="pre">=</span> <span class="pre">arctan(1/(sqrt(3)*phi^3))</span> <span class="pre">~=</span> <span class="pre">7.761</span> <span class="pre">deg</span></code>
+        12-fold chiral star (7,405,244 exact golden sections, 15.91% of Level 3), layered over
+        a subtle cyan/gold trace of the 150 carrier lines and the Level-1 Vesica outline.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>jsonl_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">orbit_results.jsonl</span></code>.</p></li>
+        <li><p><strong>sigs_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">l3_structures_sigs.npz</span></code>.</p></li>
+        <li><p><strong>sections_dir</strong> – Directory containing Tier B <code class="docutils literal notranslate"><span class="pre">orbit_*.npz</span></code> files.</p></li>
+        <li><p><strong>out_path</strong> – Destination PNG file path.</p></li>
+        <li><p><strong>size</strong> – Square image width/height in pixels (default <code class="docutils literal notranslate"><span class="pre">2400</span></code>).</p></li>
+        <li><p><strong>extent</strong> – Half-width of the square world viewport (default <code class="docutils literal notranslate"><span class="pre">6.5</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Path to the written PNG file.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">CertificationResult</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult" title="Link to this definition">¶</a></dt>
+        <dd><p>Result of certifying candidate golden triples along one line.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.triples">
+        <span class="sig-name descname"><span class="pre">triples</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.triples" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.n_candidates_f64">
+        <span class="sig-name descname"><span class="pre">n_candidates_f64</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.n_candidates_f64" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.n_mp50">
+        <span class="sig-name descname"><span class="pre">n_mp50</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.n_mp50" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.n_exact">
+        <span class="sig-name descname"><span class="pre">n_exact</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.n_exact" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.n_sympy_false_pos">
+        <span class="sig-name descname"><span class="pre">n_sympy_false_pos</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.n_sympy_false_pos" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.t_mp50_s">
+        <span class="sig-name descname"><span class="pre">t_mp50_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.t_mp50_s" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.CertificationResult.t_sympy_s">
+        <span class="sig-name descname"><span class="pre">t_sympy_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.CertificationResult.t_sympy_s" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.ChainSummary">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">ChainSummary</span></span><a class="headerlink" href="#src.geometor.levels.ChainSummary" title="Link to this definition">¶</a></dt>
+        <dd><p>DAG summary of maximal connected golden-section chains on one line.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ChainSummary.n_chains">
+        <span class="sig-name descname"><span class="pre">n_chains</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ChainSummary.n_chains" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ChainSummary.max_chain">
+        <span class="sig-name descname"><span class="pre">max_chain</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ChainSummary.max_chain" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ChainSummary.chain_hist">
+        <span class="sig-name descname"><span class="pre">chain_hist</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ChainSummary.chain_hist" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ChainSummary.top_chains">
+        <span class="sig-name descname"><span class="pre">top_chains</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ChainSummary.top_chains" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.D2Orbit">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">D2Orbit</span></span><a class="headerlink" href="#src.geometor.levels.D2Orbit" title="Link to this definition">¶</a></dt>
+        <dd><p>Symmetry orbit of Level 3 lines under the Klein 4-group <code class="docutils literal notranslate"><span class="pre">D2</span></code>.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.D2Orbit.orbit_id">
+        <span class="sig-name descname"><span class="pre">orbit_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.D2Orbit.orbit_id" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.D2Orbit.rep_line_idx">
+        <span class="sig-name descname"><span class="pre">rep_line_idx</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.D2Orbit.rep_line_idx" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.D2Orbit.members">
+        <span class="sig-name descname"><span class="pre">members</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.D2Orbit.members" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.D2Orbit.multiplicity">
+        <span class="sig-name descname"><span class="pre">multiplicity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.D2Orbit.multiplicity" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">LinePoints</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints" title="Link to this definition">¶</a></dt>
+        <dd><p>Deduplicated intersection points along a single line with parent provenance.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.line_idx">
+        <span class="sig-name descname"><span class="pre">line_idx</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.line_idx" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.ua">
+        <span class="sig-name descname"><span class="pre">ua</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.ua" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.ub">
+        <span class="sig-name descname"><span class="pre">ub</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.ub" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.uc">
+        <span class="sig-name descname"><span class="pre">uc</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.uc" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.x0">
+        <span class="sig-name descname"><span class="pre">x0</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.x0" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.y0">
+        <span class="sig-name descname"><span class="pre">y0</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.y0" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.ux">
+        <span class="sig-name descname"><span class="pre">ux</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.ux" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.uy">
+        <span class="sig-name descname"><span class="pre">uy</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.uy" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.s">
+        <span class="sig-name descname"><span class="pre">s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.s" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.x">
+        <span class="sig-name descname"><span class="pre">x</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.x" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.y">
+        <span class="sig-name descname"><span class="pre">y</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.y" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.kinds">
+        <span class="sig-name descname"><span class="pre">kinds</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.kinds" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.struct_ids">
+        <span class="sig-name descname"><span class="pre">struct_ids</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.struct_ids" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.branches">
+        <span class="sig-name descname"><span class="pre">branches</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.branches" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.n_raw">
+        <span class="sig-name descname"><span class="pre">n_raw</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.n_raw" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.n_near_tangencies">
+        <span class="sig-name descname"><span class="pre">n_near_tangencies</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.n_near_tangencies" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.n_clusters">
+        <span class="sig-name descname"><span class="pre">n_clusters</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.n_clusters" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.geometor.levels.LinePoints.n_pts">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">n_pts</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.LinePoints.n_pts" title="Link to this definition">¶</a></dt>
+        <dd><p>Number of unique real intersection points on the line.</p>
+        </dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">ProgressiveRange</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange" title="Link to this definition">¶</a></dt>
+        <dd><p>Single maximal monotonic progressive golden range along one line.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.orbit_id">
+        <span class="sig-name descname"><span class="pre">orbit_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.orbit_id" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.rep_line_idx">
+        <span class="sig-name descname"><span class="pre">rep_line_idx</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.rep_line_idx" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.multiplicity">
+        <span class="sig-name descname"><span class="pre">multiplicity</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.multiplicity" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.members">
+        <span class="sig-name descname"><span class="pre">members</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.members" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.direction">
+        <span class="sig-name descname"><span class="pre">direction</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.direction" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.k_segments">
+        <span class="sig-name descname"><span class="pre">k_segments</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.k_segments" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.n_points">
+        <span class="sig-name descname"><span class="pre">n_points</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.n_points" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.point_indices">
+        <span class="sig-name descname"><span class="pre">point_indices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.point_indices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.s_start">
+        <span class="sig-name descname"><span class="pre">s_start</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.s_start" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.s_end">
+        <span class="sig-name descname"><span class="pre">s_end</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.s_end" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.span">
+        <span class="sig-name descname"><span class="pre">span</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.span" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.s_coords">
+        <span class="sig-name descname"><span class="pre">s_coords</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.s_coords" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.xy_start">
+        <span class="sig-name descname"><span class="pre">xy_start</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.xy_start" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.xy_end">
+        <span class="sig-name descname"><span class="pre">xy_end</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.xy_end" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRange.npz_path">
+        <span class="sig-name descname"><span class="pre">npz_path</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRange.npz_path" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">ProgressiveRangeSummary</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary" title="Link to this definition">¶</a></dt>
+        <dd><p>Aggregated D2-weighted summary of monotonic progressive golden ranges.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.n_orbits_scanned">
+        <span class="sig-name descname"><span class="pre">n_orbits_scanned</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.n_orbits_scanned" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.elapsed_s">
+        <span class="sig-name descname"><span class="pre">elapsed_s</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.elapsed_s" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.total_branch_vertices">
+        <span class="sig-name descname"><span class="pre">total_branch_vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.total_branch_vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.max_k_segments">
+        <span class="sig-name descname"><span class="pre">max_k_segments</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.max_k_segments" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.max_n_points">
+        <span class="sig-name descname"><span class="pre">max_n_points</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.max_n_points" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.total_ranges_expanded">
+        <span class="sig-name descname"><span class="pre">total_ranges_expanded</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.total_ranges_expanded" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.total_ranges_orbits">
+        <span class="sig-name descname"><span class="pre">total_ranges_orbits</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.total_ranges_orbits" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.hist_total_expanded">
+        <span class="sig-name descname"><span class="pre">hist_total_expanded</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.hist_total_expanded" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.hist_expanding_expanded">
+        <span class="sig-name descname"><span class="pre">hist_expanding_expanded</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.hist_expanding_expanded" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.hist_contracting_expanded">
+        <span class="sig-name descname"><span class="pre">hist_contracting_expanded</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.hist_contracting_expanded" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.hist_total_orbits">
+        <span class="sig-name descname"><span class="pre">hist_total_orbits</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.hist_total_orbits" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.levels.ProgressiveRangeSummary.top_ranges">
+        <span class="sig-name descname"><span class="pre">top_ranges</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.geometor.levels.ProgressiveRange" title="src.geometor.levels.ProgressiveRange"><span class="pre">ProgressiveRange</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.levels.ProgressiveRangeSummary.top_ranges" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.certify_golden_triples">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">certify_golden_triples</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">line_idx</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_obj</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.geometry.Line</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_pts</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.geometor.levels.LinePoints" title="src.geometor.levels.LinePoints"><span class="pre">LinePoints</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">triples</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lines_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">circles_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'exact'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.levels.CertificationResult" title="src.geometor.levels.CertificationResult"><span class="pre">CertificationResult</span></a></span></span><a class="headerlink" href="#src.geometor.levels.certify_golden_triples" title="Link to this definition">¶</a></dt>
+        <dd><p>Certify candidate golden triples with 60-digit <code class="docutils literal notranslate"><span class="pre">mpmath</span></code> and exact 1D SymPy.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>line_idx</strong> – Index of the carrier line.</p></li>
+        <li><p><strong>line_obj</strong> – Parsed SymPy <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.geometry.Line</span></code>.</p></li>
+        <li><p><strong>line_pts</strong> – Deduplicated points and provenance along <code class="docutils literal notranslate"><span class="pre">line_obj</span></code>.</p></li>
+        <li><p><strong>triples</strong> – Candidate index arrays <code class="docutils literal notranslate"><span class="pre">(ii,</span> <span class="pre">jj,</span> <span class="pre">kk)</span></code> from <a class="reference internal" href="#src.geometor.levels.screen_golden_triples_1d" title="src.geometor.levels.screen_golden_triples_1d"><code class="xref py py-func docutils literal notranslate"><span class="pre">screen_golden_triples_1d()</span></code></a>.</p></li>
+        <li><p><strong>lines_srepr</strong> – Full list of line <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        <li><p><strong>circles_srepr</strong> – Full list of circle <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        <li><p><strong>mode</strong> – <code class="docutils literal notranslate"><span class="pre">&quot;mp50&quot;</span></code> for 60-digit numeric verification, or <code class="docutils literal notranslate"><span class="pre">&quot;exact&quot;</span></code> for full
+        symbolic <code class="docutils literal notranslate"><span class="pre">zero_test</span></code> proof on every passing triple.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p><a class="reference internal" href="#src.geometor.levels.CertificationResult" title="src.geometor.levels.CertificationResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">CertificationResult</span></code></a> with verified triples and timing breakdown.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.detect_cgroup_cpus">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">detect_cgroup_cpus</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#src.geometor.levels.detect_cgroup_cpus" title="Link to this definition">¶</a></dt>
+        <dd><p>Return usable CPU count respecting Linux cgroup quotas and CPU affinity.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.expand_d2_results">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">expand_d2_results</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.expand_d2_results" title="Link to this definition">¶</a></dt>
+        <dd><p>Expand orbit JSONL metrics back to full <code class="docutils literal notranslate"><span class="pre">D2</span></code>-weighted 17,562-line totals.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>jsonl_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">orbit_results.jsonl</span></code>.</p></li>
+        <li><p><strong>output_path</strong> – Optional path to write the aggregated summary JSON.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Summary dictionary with expanded totals, chain histogram, and timing stats.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.extract_chains_from_triples">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">extract_chains_from_triples</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">triples</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">5</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.levels.ChainSummary" title="src.geometor.levels.ChainSummary"><span class="pre">ChainSummary</span></a></span></span><a class="headerlink" href="#src.geometor.levels.extract_chains_from_triples" title="Link to this definition">¶</a></dt>
+        <dd><p>Compute exact maximal golden-chain counts and histograms via DAG DP.</p>
+        <p>Matches <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.divine.golden.chains.find_chains_in_sections()</span></code> and
+        <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.divine.golden.chains.unpack_chains()</span></code> exactly: two triples
+        <code class="docutils literal notranslate"><span class="pre">(i,</span> <span class="pre">j,</span> <span class="pre">k)</span></code> and <code class="docutils literal notranslate"><span class="pre">(j,</span> <span class="pre">k,</span> <span class="pre">m)</span></code> connect, and chains require length <code class="docutils literal notranslate"><span class="pre">&gt;=</span> <span class="pre">2</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>triples</strong> – Ordered unique triples <code class="docutils literal notranslate"><span class="pre">(i,</span> <span class="pre">j,</span> <span class="pre">k)</span></code> with <code class="docutils literal notranslate"><span class="pre">i</span> <span class="pre">&lt;</span> <span class="pre">j</span> <span class="pre">&lt;</span> <span class="pre">k</span></code>.</p></li>
+        <li><p><strong>top_k</strong> – Maximum number of longest chain point-index sequences to return.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p><a class="reference internal" href="#src.geometor.levels.ChainSummary" title="src.geometor.levels.ChainSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">ChainSummary</span></code></a> containing <code class="docutils literal notranslate"><span class="pre">n_chains</span></code>, <code class="docutils literal notranslate"><span class="pre">max_chain</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">chain_hist</span></code>, and <code class="docutils literal notranslate"><span class="pre">top_chains</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.extract_progressive_ranges">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">extract_progressive_ranges</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_k</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">40</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_min_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.extract_progressive_ranges" title="Link to this definition">¶</a></dt>
+        <dd><p>Aggregate D2-weighted monotonic progressive golden ranges across <code class="docutils literal notranslate"><span class="pre">orbit_*.npz</span></code> files.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>sections_dir</strong> – Directory containing Tier B <code class="docutils literal notranslate"><span class="pre">orbit_*.npz</span></code> archives.</p></li>
+        <li><p><strong>output_path</strong> – Optional path to write the JSON summary.</p></li>
+        <li><p><strong>min_segments</strong> – Minimum consecutive segment count to include in histograms.</p></li>
+        <li><p><strong>top_k</strong> – Maximum number of longest range records retained in <code class="docutils literal notranslate"><span class="pre">top_ranges</span></code>.</p></li>
+        <li><p><strong>top_min_segments</strong> – Minimum segment count required for candidate <code class="docutils literal notranslate"><span class="pre">top_ranges</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Summary dictionary with expanded histograms, branch counts, and top ranges.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.extract_progressive_ranges_from_triples">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">extract_progressive_ranges_from_triples</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">triples</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pt_s</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">min_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">top_min_segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.extract_progressive_ranges_from_triples" title="Link to this definition">¶</a></dt>
+        <dd><p>Extract monotonic progressive golden ranges from certified triples on one line.</p>
+        <p>Separates strictly expanding triples (<code class="docutils literal notranslate"><span class="pre">d2</span> <span class="pre">&gt;</span> <span class="pre">d1</span></code>, ratio <span class="math notranslate nohighlight">\(\varphi\)</span>) from
+        strictly contracting triples (<code class="docutils literal notranslate"><span class="pre">d2</span> <span class="pre">&lt;</span> <span class="pre">d1</span></code>, ratio <span class="math notranslate nohighlight">\(1/\varphi\)</span>) along sorted
+        1D coordinates <code class="docutils literal notranslate"><span class="pre">pt_s</span></code>, then traces maximal directed chains starting from edges
+        with zero in-degree.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>triples</strong> – Integer array of shape <code class="docutils literal notranslate"><span class="pre">(m,</span> <span class="pre">3)</span></code> with sorted point indices <code class="docutils literal notranslate"><span class="pre">(i,</span> <span class="pre">j,</span> <span class="pre">k)</span></code>.</p></li>
+        <li><p><strong>pt_s</strong> – 1D float64 array of sorted signed coordinates along the line.</p></li>
+        <li><p><strong>min_segments</strong> – Minimum number of consecutive segments to count (default <code class="docutils literal notranslate"><span class="pre">3</span></code>).</p></li>
+        <li><p><strong>top_min_segments</strong> – Minimum segment count retained in <code class="docutils literal notranslate"><span class="pre">long_ranges</span></code> (default <code class="docutils literal notranslate"><span class="pre">10</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Tuple <code class="docutils literal notranslate"><span class="pre">(hist_expanding,</span> <span class="pre">hist_contracting,</span> <span class="pre">long_ranges,</span> <span class="pre">branch_count)</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.intersect_line_structures">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">intersect_line_structures</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">line_idx</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lines_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">circles_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lsigs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">csigs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">verify_collisions</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.levels.LinePoints" title="src.geometor.levels.LinePoints"><span class="pre">LinePoints</span></a></span></span><a class="headerlink" href="#src.geometor.levels.intersect_line_structures" title="Link to this definition">¶</a></dt>
+        <dd><p>Intersect one line with all structures, resolving near-tangencies and collisions.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>line_idx</strong> – Index of the target line inside <code class="docutils literal notranslate"><span class="pre">lines_srepr</span></code>.</p></li>
+        <li><p><strong>line_srepr</strong> – SymPy <code class="docutils literal notranslate"><span class="pre">srepr</span></code> of the target line.</p></li>
+        <li><p><strong>lines_srepr</strong> – Full list of all line <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        <li><p><strong>circles_srepr</strong> – Full list of all circle <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        <li><p><strong>lsigs</strong> – <code class="docutils literal notranslate"><span class="pre">(N_L,</span> <span class="pre">3)</span></code> array of normalized line signatures <code class="docutils literal notranslate"><span class="pre">(ua,</span> <span class="pre">ub,</span> <span class="pre">uc)</span></code>.</p></li>
+        <li><p><strong>csigs</strong> – <code class="docutils literal notranslate"><span class="pre">(N_C,</span> <span class="pre">3)</span></code> array of circle signatures <code class="docutils literal notranslate"><span class="pre">(cx,</span> <span class="pre">cy,</span> <span class="pre">r)</span></code>.</p></li>
+        <li><p><strong>verify_collisions</strong> – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, double-check ambiguous cluster merges with
+        exact symbolic <code class="docutils literal notranslate"><span class="pre">zero_test</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Deduplicated <a class="reference internal" href="#src.geometor.levels.LinePoints" title="src.geometor.levels.LinePoints"><code class="xref py py-class docutils literal notranslate"><span class="pre">LinePoints</span></code></a> ordered along the line.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.load_or_build_sigs">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">load_or_build_sigs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">structures_json</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_npz</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">workers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.load_or_build_sigs" title="Link to this definition">¶</a></dt>
+        <dd><p>Load cached Level 3 <code class="docutils literal notranslate"><span class="pre">srepr</span></code> lists and <code class="docutils literal notranslate"><span class="pre">float64</span></code> signatures.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>structures_json</strong> – Path to <code class="docutils literal notranslate"><span class="pre">runs/l3_structures.json</span></code>.</p></li>
+        <li><p><strong>sigs_npz</strong> – Optional path to the cached signature archive. Defaults to
+        <code class="docutils literal notranslate"><span class="pre">&lt;structures_json</span> <span class="pre">stem&gt;_sigs.npz</span></code> in the same directory.</p></li>
+        <li><p><strong>workers</strong> – Number of worker processes when computing signatures from scratch.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Tuple <code class="docutils literal notranslate"><span class="pre">(lines_srepr,</span> <span class="pre">circles_srepr,</span> <span class="pre">lsigs,</span> <span class="pre">csigs)</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.partition_d2_orbits">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">partition_d2_orbits</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">lsigs</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1e-07</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.geometor.levels.D2Orbit" title="src.geometor.levels.D2Orbit"><span class="pre">D2Orbit</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.partition_d2_orbits" title="Link to this definition">¶</a></dt>
+        <dd><p>Partition lines into exact <code class="docutils literal notranslate"><span class="pre">D2</span></code> symmetry orbits using canonical <code class="docutils literal notranslate"><span class="pre">(|a|,</span> <span class="pre">|b|,</span> <span class="pre">|c|)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>lsigs</strong> – Array of shape <code class="docutils literal notranslate"><span class="pre">(N,</span> <span class="pre">3)</span></code> with unit-normal line signatures <code class="docutils literal notranslate"><span class="pre">(ua,</span> <span class="pre">ub,</span> <span class="pre">uc)</span></code>.</p></li>
+        <li><p><strong>tol</strong> – Distance tolerance in canonical <code class="docutils literal notranslate"><span class="pre">(|ua|,</span> <span class="pre">|ub|,</span> <span class="pre">|uc|)</span></code> space.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Ordered list of <a class="reference internal" href="#src.geometor.levels.D2Orbit" title="src.geometor.levels.D2Orbit"><code class="xref py py-class docutils literal notranslate"><span class="pre">D2Orbit</span></code></a> objects covering every index in <code class="docutils literal notranslate"><span class="pre">range(N)</span></code> once.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.reconstruct_section_points">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">reconstruct_section_points</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">npz_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">section_idx</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lines_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">circles_srepr</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.geometry.Point2D</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.geometry.Point2D</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.geometry.Point2D</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.reconstruct_section_points" title="Link to this definition">¶</a></dt>
+        <dd><p>Reconstruct exact SymPy <code class="docutils literal notranslate"><span class="pre">Point2D</span></code> triple from a saved Tier B <code class="docutils literal notranslate"><span class="pre">.npz</span></code> archive.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>npz_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">sections/orbit_&lt;id&gt;.npz</span></code>.</p></li>
+        <li><p><strong>section_idx</strong> – Row index of the golden section inside <code class="docutils literal notranslate"><span class="pre">triples</span></code>.</p></li>
+        <li><p><strong>lines_srepr</strong> – Full list of Level 3 line <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        <li><p><strong>circles_srepr</strong> – Full list of Level 3 circle <code class="docutils literal notranslate"><span class="pre">srepr</span></code> strings.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact symbolic tuple <code class="docutils literal notranslate"><span class="pre">(P0,</span> <span class="pre">P1,</span> <span class="pre">P2)</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.run_fast_l3_scan">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">run_fast_l3_scan</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">workers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'exact'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">orbit_indices</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">orbit_range</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">line_indices</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">collections.abc.Sequence</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stride</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rel_tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1e-10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">abs_tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1e-12</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">save_sections</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">output_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resume</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structures_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.run_fast_l3_scan" title="Link to this definition">¶</a></dt>
+        <dd><p>Run the fast 2-stage Level 3 orbit scanner with resumable JSONL streaming.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>workers</strong> – Worker process count (defaults to cgroup CPU quota).</p></li>
+        <li><p><strong>mode</strong> – <code class="docutils literal notranslate"><span class="pre">&quot;mp50&quot;</span></code> (60-digit numeric) or <code class="docutils literal notranslate"><span class="pre">&quot;exact&quot;</span></code> (full symbolic SymPy proof).</p></li>
+        <li><p><strong>orbit_indices</strong> – Optional explicit orbit IDs to scan.</p></li>
+        <li><p><strong>orbit_range</strong> – Optional half-open <code class="docutils literal notranslate"><span class="pre">(start,</span> <span class="pre">end)</span></code> slice of orbit IDs.</p></li>
+        <li><p><strong>line_indices</strong> – Optional explicit line indices (mapped to containing orbits).</p></li>
+        <li><p><strong>stride</strong> – Optional sampling stride over orbits (or within <code class="docutils literal notranslate"><span class="pre">orbit_range</span></code>).</p></li>
+        <li><p><strong>limit</strong> – Optional cap on number of selected orbits.</p></li>
+        <li><p><strong>rel_tol</strong> – Relative screening tolerance for the C two-pointer kernel.</p></li>
+        <li><p><strong>abs_tol</strong> – Additive floor tolerance for the C two-pointer kernel.</p></li>
+        <li><p><strong>save_sections</strong> – Save compact Tier B compressed <code class="docutils literal notranslate"><span class="pre">.npz</span></code> triples + provenance per orbit.</p></li>
+        <li><p><strong>output_dir</strong> – Output directory for <code class="docutils literal notranslate"><span class="pre">orbit_results.jsonl</span></code>.</p></li>
+        <li><p><strong>resume</strong> – Skip orbits already present in <code class="docutils literal notranslate"><span class="pre">orbit_results.jsonl</span></code>.</p></li>
+        <li><p><strong>structures_path</strong> – Path to <code class="docutils literal notranslate"><span class="pre">runs/l3_structures.json</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Path to the output <code class="docutils literal notranslate"><span class="pre">orbit_results.jsonl</span></code> file.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.screen_golden_triples_1d">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">screen_golden_triples_1d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">s</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">numpy.ndarray</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">rel_tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1e-10</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">abs_tol</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">1e-12</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_c</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.levels.screen_golden_triples_1d" title="Link to this definition">¶</a></dt>
+        <dd><p>Screen sorted 1D coordinates for candidate golden-section triples <code class="docutils literal notranslate"><span class="pre">(i,</span> <span class="pre">j,</span> <span class="pre">k)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>s</strong> – Monotonically non-decreasing 1D <code class="docutils literal notranslate"><span class="pre">float64</span></code> projections along a line.</p></li>
+        <li><p><strong>rel_tol</strong> – Relative window tolerance around <code class="docutils literal notranslate"><span class="pre">ratio</span> <span class="pre">*</span> <span class="pre">(s[j]</span> <span class="pre">-</span> <span class="pre">s[i])</span></code>.</p></li>
+        <li><p><strong>abs_tol</strong> – Additive floor tolerance for small gaps.</p></li>
+        <li><p><strong>use_c</strong> – Use the compiled C99 two-pointer kernel when <code class="docutils literal notranslate"><span class="pre">gcc</span></code> is available.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Tuple <code class="docutils literal notranslate"><span class="pre">(ii,</span> <span class="pre">jj,</span> <span class="pre">kk)</span></code> of <code class="docutils literal notranslate"><span class="pre">int32</span></code> arrays holding candidate triple indices.</p>
         </dd>
         </dl>
         </dd></dl>
@@ -189,9 +1023,50 @@
         <dd><p>Return all <code class="docutils literal notranslate"><span class="pre">C(N,</span> <span class="pre">2)</span></code> pairs ordered radially outward from the origin.</p>
         </dd></dl>
 
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_k13_by_scale_family_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_k13_by_scale_family_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ranges_json_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">116.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_k13_by_scale_family_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 1400x820 SVG coloring all 36 record k&gt;=13 ranges by radical scale family.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_lucas_fibonacci_atlas_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_lucas_fibonacci_atlas_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_lucas_fibonacci_atlas_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export two-panel Binet–Lucas Cancellation Law &amp; exact L₀–L₇ census SVG.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_mystery_circles_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_mystery_circles_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_mystery_circles_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 3-panel SVG of all-3-circle miracles and the 30.15B:1 dynamic range.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_polar_star_proof_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_polar_star_proof_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_polar_star_proof_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a two-panel geometric proof SVG for the 12-fold twisted polar star.</p>
+        <p>Left panel shows the exact Level-2 origin connecting Vesica vertex
+        <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">(0,</span> <span class="pre">-sqrt(3)/2)</span></code> to <code class="docutils literal notranslate"><span class="pre">Q±</span> <span class="pre">=</span> <span class="pre">(-1/4,</span> <span class="pre">±sqrt(15)/4)</span></code> with slopes
+        <code class="docutils literal notranslate"><span class="pre">-sqrt(3)*phi^3</span></code> and <code class="docutils literal notranslate"><span class="pre">+sqrt(3)/phi^3</span></code>. Right panel illustrates the
+        exact golden projection identity
+        <code class="docutils literal notranslate"><span class="pre">sin(30°</span> <span class="pre">-</span> <span class="pre">θ*)</span> <span class="pre">:</span> <span class="pre">sin(30°</span> <span class="pre">+</span> <span class="pre">θ*)</span> <span class="pre">:</span> <span class="pre">cos(θ*)</span> <span class="pre">=</span> <span class="pre">φ⁻¹</span> <span class="pre">:</span> <span class="pre">1</span> <span class="pre">:</span> <span class="pre">φ</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_projective_pencils_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_projective_pencils_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sections_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">structures_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_projective_pencils_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 3-panel SVG of the projective ray pencils in orbits 3265, 741, and 4331.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.levels.export_l3_spread_bundles_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">export_l3_spread_bundles_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">jsonl_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigs_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">5.0</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.levels.export_l3_spread_bundles_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Export 1500x1040 SVG of 5 reflected-slope rational spread bundles + top-12 bar chart.</p>
+        </dd></dl>
+
         <dl class="py data">
         <dt class="sig sig-object py" id="src.geometor.levels.__version__">
-        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.3.2'</span></span><a class="headerlink" href="#src.geometor.levels.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.levels.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.4.0'</span></span><a class="headerlink" href="#src.geometor.levels.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </section>
@@ -234,20 +1109,102 @@
     <aside class="aside-recent-logs">
       <h3>Recent Logs</h3>
       <ul>
-        <li><a href="../../../../../log/26.323-000000/index.html">Initialize levels (code)</a></li>
+        <li><a href="../../../../../log/26.361-080000/index.html">Making Of Level 3 Technical Companion Film & Completion of the Level 3 Trilogy</a></li>
+        <li><a href="../../../../../log/26.361-070000/index.html">Dead-On 1:1 Orthographic Elevations & Single-Range → Single-Line → 5.65M Tangent Progression</a></li>
+        <li><a href="../../../../../log/26.361-060000/index.html">All 5,647,366 Golden Tangent Rooflines (Colored by Depth k) & Level 3: Hidden Gems Film</a></li>
+        <li><a href="../../../../../log/26.361-050000/index.html">Golden Tangent Rooflines (α = 13.655°), Vanishing-Apex Cones & Four Discovery Vignettes</a></li>
+        <li><a href="../../../../../log/26.361-040000/index.html">Beyond Phi: Musical, Metallic, Radical Proportions & Classical Near-Misses (L2 to L3)</a></li>
       </ul>
     </aside>
     <aside class="aside-tags">
       <h3>Tags</h3>
       <ul>
+        <li><a href="../../../../../tags/24-gon.html">24-gon</a></li>
+        <li><a href="../../../../../tags/ancestors.html">ancestors</a></li>
+        <li><a href="../../../../../tags/apollonian.html">apollonian</a></li>
+        <li><a href="../../../../../tags/bronze-ratio.html">bronze-ratio</a></li>
+        <li><a href="../../../../../tags/c99.html">c99</a></li>
+        <li><a href="../../../../../tags/cathedral-3d.html">cathedral-3d</a></li>
         <li><a href="../../../../../tags/code.html">code</a></li>
+        <li><a href="../../../../../tags/color-atlas.html">color-atlas</a></li>
+        <li><a href="../../../../../tags/concurrency.html">concurrency</a></li>
+        <li><a href="../../../../../tags/constructible-polygons.html">constructible-polygons</a></li>
+        <li><a href="../../../../../tags/decagon.html">decagon</a></li>
+        <li><a href="../../../../../tags/decagons.html">decagons</a></li>
+        <li><a href="../../../../../tags/depth-k.html">depth-k</a></li>
+        <li><a href="../../../../../tags/descartes.html">descartes</a></li>
+        <li><a href="../../../../../tags/exact.html">exact</a></li>
+        <li><a href="../../../../../tags/extremes.html">extremes</a></li>
+        <li><a href="../../../../../tags/fibonacci.html">fibonacci</a></li>
+        <li><a href="../../../../../tags/field-distribution.html">field-distribution</a></li>
+        <li><a href="../../../../../tags/gauss-17-gon.html">gauss-17-gon</a></li>
+        <li><a href="../../../../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../../../../tags/hdr.html">hdr</a></li>
+        <li><a href="../../../../../tags/heptagon.html">heptagon</a></li>
+        <li><a href="../../../../../tags/hexagonal-lattice.html">hexagonal-lattice</a></li>
+        <li><a href="../../../../../tags/hidden-gems.html">hidden-gems</a></li>
+        <li><a href="../../../../../tags/iconic-circles.html">iconic-circles</a></li>
         <li><a href="../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../tags/k-14.html">k-14</a></li>
+        <li><a href="../../../../../tags/k13-constellation.html">k13-constellation</a></li>
+        <li><a href="../../../../../tags/kissing-circles.html">kissing-circles</a></li>
+        <li><a href="../../../../../tags/level-3.html">level-3</a></li>
+        <li><a href="../../../../../tags/lucas.html">lucas</a></li>
+        <li><a href="../../../../../tags/lucas-atlas.html">lucas-atlas</a></li>
+        <li><a href="../../../../../tags/making-of.html">making-of</a></li>
+        <li><a href="../../../../../tags/musical-ratios.html">musical-ratios</a></li>
+        <li><a href="../../../../../tags/mystery-circles.html">mystery-circles</a></li>
+        <li><a href="../../../../../tags/orbit-3265.html">orbit-3265</a></li>
+        <li><a href="../../../../../tags/orthographic-elevation.html">orthographic-elevation</a></li>
+        <li><a href="../../../../../tags/pencils.html">pencils</a></li>
+        <li><a href="../../../../../tags/pentadecagon.html">pentadecagon</a></li>
+        <li><a href="../../../../../tags/pentagons.html">pentagons</a></li>
+        <li><a href="../../../../../tags/polar-star.html">polar-star</a></li>
+        <li><a href="../../../../../tags/progressive-ranges.html">progressive-ranges</a></li>
+        <li><a href="../../../../../tags/proportional-spectrum.html">proportional-spectrum</a></li>
+        <li><a href="../../../../../tags/qhd.html">qhd</a></li>
+        <li><a href="../../../../../tags/qhd-film.html">qhd-film</a></li>
+        <li><a href="../../../../../tags/qhd-vignette.html">qhd-vignette</a></li>
+        <li><a href="../../../../../tags/radicals.html">radicals</a></li>
+        <li><a href="../../../../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../../../../tags/reflected-slopes.html">reflected-slopes</a></li>
+        <li><a href="../../../../../tags/runpod.html">runpod</a></li>
+        <li><a href="../../../../../tags/scale-families.html">scale-families</a></li>
+        <li><a href="../../../../../tags/silver-ratio.html">silver-ratio</a></li>
+        <li><a href="../../../../../tags/six-lenses.html">six-lenses</a></li>
+        <li><a href="../../../../../tags/soddy.html">soddy</a></li>
+        <li><a href="../../../../../tags/spreads.html">spreads</a></li>
+        <li><a href="../../../../../tags/stained-glass.html">stained-glass</a></li>
+        <li><a href="../../../../../tags/sympy.html">sympy</a></li>
+        <li><a href="../../../../../tags/tangent-rooflines.html">tangent-rooflines</a></li>
+        <li><a href="../../../../../tags/theta-star.html">theta-star</a></li>
+        <li><a href="../../../../../tags/threejs.html">threejs</a></li>
+        <li><a href="../../../../../tags/tier-b-provenance.html">tier-b-provenance</a></li>
+        <li><a href="../../../../../tags/totality.html">totality</a></li>
+        <li><a href="../../../../../tags/trilogy.html">trilogy</a></li>
+        <li><a href="../../../../../tags/vanishing-apex.html">vanishing-apex</a></li>
+        <li><a href="../../../../../tags/video.html">video</a></li>
+        <li><a href="../../../../../tags/webgl.html">webgl</a></li>
       </ul>
     </aside>
     <aside class="aside-categories">
       <h3>Categories</h3>
       <ul>
+        <li><a href="../../../../../categories/3d.html">3d</a></li>
+        <li><a href="../../../../../categories/algebra.html">algebra</a></li>
+        <li><a href="../../../../../categories/circles.html">circles</a></li>
+        <li><a href="../../../../../categories/discovery.html">discovery</a></li>
+        <li><a href="../../../../../categories/geometry.html">geometry</a></li>
         <li><a href="../../../../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../../../../categories/level-2.html">level-2</a></li>
+        <li><a href="../../../../../categories/level-3.html">level-3</a></li>
+        <li><a href="../../../../../categories/lucas.html">lucas</a></li>
+        <li><a href="../../../../../categories/milestone.html">milestone</a></li>
+        <li><a href="../../../../../categories/polygons.html">polygons</a></li>
+        <li><a href="../../../../../categories/production.html">production</a></li>
+        <li><a href="../../../../../categories/proportions.html">proportions</a></li>
+        <li><a href="../../../../../categories/symmetry.html">symmetry</a></li>
+        <li><a href="../../../../../categories/visualization.html">visualization</a></li>
       </ul>
     </aside>
     <aside class="aside-types">
@@ -283,7 +1240,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=71d9d8e6"></script>
+  <script src="../../../../../_static/documentation_options.js?v=6c02275b"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
@@ -292,6 +1249,8 @@
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../../../../_static/js/svg_switcher.js?v=116b5b49"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 

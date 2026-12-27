@@ -147,10 +147,11 @@
       "title": "Level 3",
       "url": "https://geometor.github.io/levels/levels/03-level-3/",
       "kicker": "GEOMETOR • levels",
-      "description": "Frontier exploration across \\binom{203}{2} = 20,503 pairs — 17,562 unique lines, 32,719 unique circles, and ~2.37 billion intersection slots.",
+      "description": "Complete exact symbolic scan across all \\binom{203}{2} = 20,503 pairs — 4,449 / 4,449 D_2 symmetry orbits (17,562 unique lines, 32,719 unique circles), yielding 46,534,968 exact SymPy-certified golden sections with 0 false positives.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
-      "image_alt": "Level 3"
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_lucas_fibonacci_atlas.svg",
+      "image_alt": "Binet-Lucas Cancellation Law staircase and exact L0-L7 census"
     },
     "levels/index": {
       "id": "levels/index",
@@ -196,6 +197,519 @@
         ]
       }
     },
+    "log/26.360-010000/index": {
+      "id": "log/26.360-010000/index",
+      "docname": "log/26.360-010000/index",
+      "type": "log",
+      "title": "Level 3 Complete: 46.5 Million Golden Sections",
+      "url": "https://geometor.github.io/levels/log/26.360-010000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "All 4,449 / 4,449 exact D_2 symmetry orbits of GEOMETOR Level 3 — covering 17,562 / 17,562 unique lines and 32,719 unique circles (50,281 structures from \\binom{203}{2} = 20{,}503 Level-2 pairs) — are complete and certified with 0 SymPy…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_totality_structures.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_thumb_d2d2844418.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_hero_a5b5950b5a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
+      "image_alt": "HDR light field of all 50,281 Level 3 structures",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-010000",
+        "tags": [
+          "level-3",
+          "exact",
+          "sympy",
+          "runpod",
+          "totality"
+        ],
+        "categories": [
+          "milestone",
+          "level-3"
+        ]
+      }
+    },
+    "log/26.360-020000/index": {
+      "id": "log/26.360-020000/index",
+      "docname": "log/26.360-020000/index",
+      "type": "log",
+      "title": "Progressive Ranges, Twin k=14 Ladders & the Lucas Numbers",
+      "url": "https://geometor.github.io/levels/log/26.360-020000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Restricting golden triples to one monotonic direction only extracts pure geometric progressions 1 : \\varphi : \\varphi^2 : \\dots : \\varphi^{k-1} (k \\ge 3 consecutive segments). Across all 46,534,968 exact Level 3 golden sections, we found…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/svg/l3_ranges/l3_range_k14_twin.svg",
+      "image_alt": "Orbit 3265 twin 14-segment progressive golden ladders",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-020000",
+        "tags": [
+          "progressive-ranges",
+          "lucas",
+          "fibonacci",
+          "k-14",
+          "orbit-3265"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "lucas"
+        ]
+      }
+    },
+    "log/26.360-030000/index": {
+      "id": "log/26.360-030000/index",
+      "docname": "log/26.360-030000/index",
+      "type": "log",
+      "title": "Explaining the Hidden 12-Fold Twisted Polar Star (±7.761°)",
+      "url": "https://geometor.github.io/levels/log/26.360-030000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "One of the biggest surprises in the Level 3 angular rose is a razor-sharp 12-fold twisted golden star tilted off the hexagonal axes by:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_polar_star_proof.svg",
+      "image_alt": "Two-panel geometric proof of the 12-fold twisted polar star",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-030000",
+        "tags": [
+          "polar-star",
+          "theta-star",
+          "hexagonal-lattice",
+          "field-distribution"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "symmetry"
+        ]
+      }
+    },
+    "log/26.360-040000/index": {
+      "id": "log/26.360-040000/index",
+      "docname": "log/26.360-040000/index",
+      "type": "log",
+      "title": "Extremes (30.15 Billion : 1), Mystery Circles & Projective Pencils",
+      "url": "https://geometor.github.io/levels/log/26.360-040000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Across all 46,534,968 exact golden sections, the ratio between the largest and smallest exact span exceeds 30 billion to one (10^{10.48}):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_ancestors_k14.svg",
+      "image_alt": "Complete 4-layer ancestor proof for orbit 3265 k=14 ladder",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-040000",
+        "tags": [
+          "extremes",
+          "mystery-circles",
+          "pencils",
+          "harmonics"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "geometry"
+        ]
+      }
+    },
+    "log/26.360-050000/index": {
+      "id": "log/26.360-050000/index",
+      "docname": "log/26.360-050000/index",
+      "type": "log",
+      "title": "The 3D Perpendicular Golden Cathedral",
+      "url": "https://geometor.github.io/levels/log/26.360-050000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Rather than laying progressive golden-range semicircles flat in the Euclidean plane, we elevated every segment vertically perpendicular to z = 0, transforming the ladders into luminous 3D stained-glass cathedrals standing directly above…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_3d_cathedral_hero.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_3d_cathedral_hero_thumb_cc19330f79.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_3d_cathedral_hero_hero_2967f8431f.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "2560x1440 hero still of the 3D Perpendicular Golden Cathedral",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-050000",
+        "tags": [
+          "cathedral-3d",
+          "qhd",
+          "threejs",
+          "stained-glass",
+          "video"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "visualization",
+          "3d"
+        ]
+      }
+    },
+    "log/26.360-060000/index": {
+      "id": "log/26.360-060000/index",
+      "docname": "log/26.360-060000/index",
+      "type": "log",
+      "title": "Overnight Production: Full 1440p Film, Wonder Plates & Upgraded 3D Cathedral",
+      "url": "https://geometor.github.io/levels/log/26.360-060000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Complete overnight production delivering the flagship 8-act native 2560×1440 @ 30 fps feature film, two standalone QHD cinema vignettes, three new vector wonder plates, and an upgraded offline interactive Three.js 3D Golden Cathedral…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_mystery_circles.svg",
+      "image_alt": "All-3-circle miracles and 30.15 billion to 1 dynamic range",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-060000",
+        "tags": [
+          "qhd-film",
+          "mystery-circles",
+          "lucas-atlas",
+          "pencils",
+          "threejs"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "production"
+        ]
+      }
+    },
+    "log/26.360-070000/index": {
+      "id": "log/26.360-070000/index",
+      "docname": "log/26.360-070000/index",
+      "type": "log",
+      "title": "Color by Algebraic Scale: The Radical Families of Level 3",
+      "url": "https://geometor.github.io/levels/log/26.360-070000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Canonicalizing every progressive golden range’s smallest segment modulo powers of \\varphi separates the 5,647,366 monotonic ladders of Level 3 into distinct radical cosets — each forming its own unmistakable crystal silhouette when…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_ranges_by_scale_family.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_ranges_by_scale_family_thumb_5afd5501a9.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 356,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_ranges_by_scale_family_hero_22cf4b3386.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 713,
+      "image_alt": "3x2 HDR atlas of Level 3 progressive golden ranges colored by radical scale family",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-070000",
+        "tags": [
+          "scale-families",
+          "radicals",
+          "color-atlas",
+          "k13-constellation",
+          "qhd-vignette"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "algebra"
+        ]
+      }
+    },
+    "log/26.360-080000/index": {
+      "id": "log/26.360-080000/index",
+      "docname": "log/26.360-080000/index",
+      "type": "log",
+      "title": "Line Groupings: Rational Spreads, Reflected Slopes & Golden Pencils",
+      "url": "https://geometor.github.io/levels/log/26.360-080000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Grouping all 17,562 Level 3 lines by spread s = \\frac{a^2}{a^2 + b^2} (identifying +\\theta and -\\theta reflected slopes) and by concurrent point pencils reveals that 850 lines (4.84%) across five exact D_6 spread stars carry 21,997,480…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_lines_by_spread_family.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_lines_by_spread_family_thumb_8c4cb7612e.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 356,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_lines_by_spread_family_hero_648695b263.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 713,
+      "image_alt": "3x2 HDR atlas of the five major D6 spread stars plus dominant-hue composite",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.360-080000",
+        "tags": [
+          "spreads",
+          "reflected-slopes",
+          "pencils",
+          "concurrency",
+          "rational-trigonometry"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "geometry"
+        ]
+      }
+    },
+    "log/26.361-010000/index": {
+      "id": "log/26.361-010000/index",
+      "docname": "log/26.361-010000/index",
+      "type": "log",
+      "title": "Pentagons & Decagons Awaken in Level 3 (96 Pentagons, 4 Decagons)",
+      "url": "https://geometor.github.io/levels/log/26.361-010000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "While Level 2 contains zero exact regular pentagons or decagons (all 203 points are depth-1 square roots), Level 3 crosses into depth-2 nested radicals — birthing \\sin(36^\\circ) = \\frac{\\sqrt{10 - 2\\sqrt{5}}}{4} directly where Level-3…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_pentagons_ancestors.svg",
+      "image_alt": "All 96 exact axial pentagons and 4 decagons with Seed A ancestor proof",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-010000",
+        "tags": [
+          "pentagons",
+          "decagons",
+          "ancestors",
+          "constructible-polygons"
+        ],
+        "categories": [
+          "discovery",
+          "level-2",
+          "level-3",
+          "polygons"
+        ]
+      }
+    },
+    "log/26.361-020000/index": {
+      "id": "log/26.361-020000/index",
+      "docname": "log/26.361-020000/index",
+      "type": "log",
+      "title": "Iconic Polygon Host Circles: From L2’s 12-gon to L3’s 15-gon & 24-gon",
+      "url": "https://geometor.github.io/levels/log/26.361-020000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Comparing exact regular n-gons formed directly on single circles by model intersections reveals the exact level-by-level awakening of Euclidean polygons:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_iconic_circles_ngons.svg",
+      "image_alt": "Three ancestor-traced iconic Level 3 polygon host circles",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-020000",
+        "tags": [
+          "iconic-circles",
+          "pentadecagon",
+          "24-gon",
+          "decagon",
+          "ancestors"
+        ],
+        "categories": [
+          "discovery",
+          "level-2",
+          "level-3",
+          "polygons"
+        ]
+      }
+    },
+    "log/26.361-030000/index": {
+      "id": "log/26.361-030000/index",
+      "docname": "log/26.361-030000/index",
+      "type": "log",
+      "title": "Exact Descartes 4-Circle Kisses & Soddy Circles Around Seeds A and B",
+      "url": "https://geometor.github.io/levels/log/26.361-030000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Scanning exact circle tangencies compares Level 2 against the Level 3 core (23,547 circles with r \\le 3.5 and |c_x|, |c_y| \\le 3.5):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_descartes_soddy_kisses.svg",
+      "image_alt": "All 8 exact Descartes 4-circle kisses and Seed B quad ancestor proof",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-030000",
+        "tags": [
+          "descartes",
+          "soddy",
+          "apollonian",
+          "kissing-circles",
+          "ancestors"
+        ],
+        "categories": [
+          "discovery",
+          "level-2",
+          "level-3",
+          "circles"
+        ]
+      }
+    },
+    "log/26.361-040000/index": {
+      "id": "log/26.361-040000/index",
+      "docname": "log/26.361-040000/index",
+      "type": "log",
+      "title": "Beyond Phi: Musical, Metallic, Radical Proportions & Classical Near-Misses (L2 to L3)",
+      "url": "https://geometor.github.io/levels/log/26.361-040000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "To separate exact algebraic proportions from floating-point coincidence, we ran a tight tol = 1e-12 screen across all 10 Level-2 lines and all 20,771 exact points on the Level-3 x-axis (|x| \\le 3), alongside 3 impossible null controls…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_proportional_spectrum.svg",
+      "image_alt": "Paired Level 2 vs Level 3 exact proportional spectrum and classical near-misses",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-040000",
+        "tags": [
+          "bronze-ratio",
+          "silver-ratio",
+          "musical-ratios",
+          "heptagon",
+          "gauss-17-gon"
+        ],
+        "categories": [
+          "discovery",
+          "level-2",
+          "level-3",
+          "proportions"
+        ]
+      }
+    },
+    "log/26.361-050000/index": {
+      "id": "log/26.361-050000/index",
+      "docname": "log/26.361-050000/index",
+      "type": "log",
+      "title": "Golden Tangent Rooflines (α = 13.655°), Vanishing-Apex Cones & Four Discovery Vignettes",
+      "url": "https://geometor.github.io/levels/log/26.361-050000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Extending the 3D Golden Cathedral with exact common tangent rooflines across all progressive ladders, paired with four standalone native 2560×1440 @ 30 fps ancestor-traced cinema vignettes covering the discoveries logged in 26.361-010000…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_3d_tangent_rooflines.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_3d_tangent_rooflines_thumb_33e04b1542.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_3d_tangent_rooflines_hero_e4c57cfb9d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "Golden tangent rooflines and vanishing-apex cones in 3D",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-050000",
+        "tags": [
+          "tangent-rooflines",
+          "vanishing-apex",
+          "pentagons",
+          "descartes",
+          "proportional-spectrum",
+          "qhd"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "production"
+        ]
+      }
+    },
+    "log/26.361-060000/index": {
+      "id": "log/26.361-060000/index",
+      "docname": "log/26.361-060000/index",
+      "type": "log",
+      "title": "All 5,647,366 Golden Tangent Rooflines (Colored by Depth k) & Level 3: Hidden Gems Film",
+      "url": "https://geometor.github.io/levels/log/26.361-060000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Extracted exact 3D common tangent rays (\\alpha = \\arcsin(\\varphi^{-3}) \\approx 13.6546^\\circ) for every progressive golden range in Level 3, rendered high-resolution depth-k HDR plates, upgraded the interactive 3D Golden Cathedral viewer…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_all_tangent_rooflines_hero.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_all_tangent_rooflines_hero_thumb_73fb0be0c0.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_all_tangent_rooflines_hero_hero_6454670053.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "All 5,647,366 golden tangent rooflines colored by depth k",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-060000",
+        "tags": [
+          "tangent-rooflines",
+          "vanishing-apex",
+          "depth-k",
+          "hidden-gems",
+          "qhd",
+          "webgl"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "production"
+        ]
+      }
+    },
+    "log/26.361-070000/index": {
+      "id": "log/26.361-070000/index",
+      "docname": "log/26.361-070000/index",
+      "type": "log",
+      "title": "Dead-On 1:1 Orthographic Elevations & Single-Range → Single-Line → 5.65M Tangent Progression",
+      "url": "https://geometor.github.io/levels/log/26.361-070000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Added three true 1:1 orthographic architectural elevation plates (2560×1440), a 36-second QHD pedagogical progression film (sample_n_tangent_elevation_progression_1440p.mp4), and live Orthographic / Perspective elevation presets in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_elevation_single_range_proof.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_elevation_single_range_proof_thumb_1737a361ef.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_elevation_single_range_proof_hero_d92da36da9.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "Dead-on 1:1 orthographic elevation proof of one k=14 golden range",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-070000",
+        "tags": [
+          "orthographic-elevation",
+          "tangent-rooflines",
+          "orbit-3265",
+          "depth-k",
+          "qhd",
+          "webgl"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "production"
+        ]
+      }
+    },
+    "log/26.361-080000/index": {
+      "id": "log/26.361-080000/index",
+      "docname": "log/26.361-080000/index",
+      "type": "log",
+      "title": "Making Of Level 3 Technical Companion Film & Completion of the Level 3 Trilogy",
+      "url": "https://geometor.github.io/levels/log/26.361-080000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Produced the standalone 8-act technical companion documentary Making Of GEOMETOR Level 3 — Exact Symbolic Discovery at Scale (videos/level3_making_of/level3_making_of_1440p.mp4, native 2560×1440 @ 30.00 fps, 660.23 s / 19,807 frames…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "Making Of Level 3 Technical Companion Film & Completion of the Level 3 Trilogy",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.361-080000",
+        "tags": [
+          "making-of",
+          "c99",
+          "sympy",
+          "tier-b-provenance",
+          "runpod",
+          "six-lenses",
+          "hdr",
+          "qhd",
+          "trilogy"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "production"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -206,7 +720,14 @@
       "description": "Chronological development and research log for geometor.levels.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
-      "image_alt": "Log"
+      "image": "https://geometor.github.io/levels/_images/l3_totality_structures.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_thumb_d2d2844418.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_hero_a5b5950b5a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
+      "image_alt": "HDR light field of all 50,281 Level 3 structures"
     },
     "modules/api/src/geometor/levels/__main__/index": {
       "id": "modules/api/src/geometor/levels/__main__/index",
@@ -232,6 +753,18 @@
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "src.geometor.levels.app"
     },
+    "modules/api/src/geometor/levels/field_render/index": {
+      "id": "modules/api/src/geometor/levels/field_render/index",
+      "docname": "modules/api/src/geometor/levels/field_render/index",
+      "type": "article",
+      "title": "src.geometor.levels.field_render",
+      "url": "https://geometor.github.io/levels/modules/api/src/geometor/levels/field_render/",
+      "kicker": "GEOMETOR • levels",
+      "description": "High-resolution HDR light-field and distribution renderers for Level 3.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "src.geometor.levels.field_render"
+    },
     "modules/api/src/geometor/levels/index": {
       "id": "modules/api/src/geometor/levels/index",
       "docname": "modules/api/src/geometor/levels/index",
@@ -243,6 +776,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "src.geometor.levels"
+    },
+    "modules/api/src/geometor/levels/l3_fast_scan/index": {
+      "id": "modules/api/src/geometor/levels/l3_fast_scan/index",
+      "docname": "modules/api/src/geometor/levels/l3_fast_scan/index",
+      "type": "article",
+      "title": "src.geometor.levels.l3_fast_scan",
+      "url": "https://geometor.github.io/levels/modules/api/src/geometor/levels/l3_fast_scan/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Fast 2-stage exact Level 3 structure scanner with D2 symmetry reduction.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "src.geometor.levels.l3_fast_scan"
     },
     "modules/api/src/geometor/levels/levels/index": {
       "id": "modules/api/src/geometor/levels/levels/index",

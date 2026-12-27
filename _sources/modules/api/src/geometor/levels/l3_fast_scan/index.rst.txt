@@ -1,0 +1,491 @@
+src.geometor.levels.l3_fast_scan
+================================
+
+.. py:module:: src.geometor.levels.l3_fast_scan
+
+.. autoapi-nested-parse::
+
+   Fast 2-stage exact Level 3 structure scanner with D2 symmetry reduction.
+
+   This module decouples Level 3 discovery into three exact stages:
+
+   1. **D2 symmetry orbit partitioning:** Group the 17,562 Level 3 lines into 4,449
+      symmetry orbits under the Klein 4-group ``(x, +-y), (-x, +-y)``.
+   2. **Vectorized float64 screening + C two-pointer scan:** Compute all line-line
+      and line-circle intersections in NumPy, resolve near-tangencies and sub-``1e-8``
+      clusters using 60-digit ``mpmath`` (falling back to exact SymPy when close),
+      and run a compiled C99 monotonic two-pointer ``O(n^2)`` golden-ratio screen.
+   3. **1D exact certification & DAG chain analysis:** Re-verify candidate triples
+      with 60-digit ``mpmath`` (``mode="mp50"``) and optionally 100% exact symbolic
+      SymPy 1D linear coordinate ratios (``mode="exact"``), then extract maximal
+      golden chain histograms and top chains using reverse-topological DP.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.levels.l3_fast_scan.D2Orbit
+   src.geometor.levels.l3_fast_scan.LinePoints
+   src.geometor.levels.l3_fast_scan.CertificationResult
+   src.geometor.levels.l3_fast_scan.ChainSummary
+   src.geometor.levels.l3_fast_scan.ProgressiveRange
+   src.geometor.levels.l3_fast_scan.ProgressiveRangeSummary
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.levels.l3_fast_scan.detect_cgroup_cpus
+   src.geometor.levels.l3_fast_scan.screen_golden_triples_1d
+   src.geometor.levels.l3_fast_scan.load_or_build_sigs
+   src.geometor.levels.l3_fast_scan.partition_d2_orbits
+   src.geometor.levels.l3_fast_scan.reconstruct_section_points
+   src.geometor.levels.l3_fast_scan.intersect_line_structures
+   src.geometor.levels.l3_fast_scan.certify_golden_triples
+   src.geometor.levels.l3_fast_scan.extract_chains_from_triples
+   src.geometor.levels.l3_fast_scan.run_fast_l3_scan
+   src.geometor.levels.l3_fast_scan.expand_d2_results
+   src.geometor.levels.l3_fast_scan.extract_progressive_ranges_from_triples
+   src.geometor.levels.l3_fast_scan.extract_progressive_ranges
+
+
+Module Contents
+---------------
+
+.. py:class:: D2Orbit
+
+   Symmetry orbit of Level 3 lines under the Klein 4-group ``D2``.
+
+
+   .. py:attribute:: orbit_id
+      :type:  int
+
+
+   .. py:attribute:: rep_line_idx
+      :type:  int
+
+
+   .. py:attribute:: members
+      :type:  tuple[int, ...]
+
+
+   .. py:attribute:: multiplicity
+      :type:  int
+
+
+.. py:class:: LinePoints
+
+   Deduplicated intersection points along a single line with parent provenance.
+
+
+   .. py:attribute:: line_idx
+      :type:  int
+
+
+   .. py:attribute:: ua
+      :type:  float
+
+
+   .. py:attribute:: ub
+      :type:  float
+
+
+   .. py:attribute:: uc
+      :type:  float
+
+
+   .. py:attribute:: x0
+      :type:  float
+
+
+   .. py:attribute:: y0
+      :type:  float
+
+
+   .. py:attribute:: ux
+      :type:  float
+
+
+   .. py:attribute:: uy
+      :type:  float
+
+
+   .. py:attribute:: s
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: x
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: y
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: kinds
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: struct_ids
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: branches
+      :type:  numpy.ndarray
+
+
+   .. py:attribute:: n_raw
+      :type:  int
+
+
+   .. py:attribute:: n_near_tangencies
+      :type:  int
+
+
+   .. py:attribute:: n_clusters
+      :type:  int
+
+
+   .. py:property:: n_pts
+      :type: int
+
+
+      Number of unique real intersection points on the line.
+
+
+.. py:class:: CertificationResult
+
+   Result of certifying candidate golden triples along one line.
+
+
+   .. py:attribute:: triples
+      :type:  list[tuple[int, int, int]]
+
+
+   .. py:attribute:: n_candidates_f64
+      :type:  int
+
+
+   .. py:attribute:: n_mp50
+      :type:  int
+
+
+   .. py:attribute:: n_exact
+      :type:  int
+
+
+   .. py:attribute:: n_sympy_false_pos
+      :type:  int
+
+
+   .. py:attribute:: t_mp50_s
+      :type:  float
+
+
+   .. py:attribute:: t_sympy_s
+      :type:  float
+
+
+.. py:class:: ChainSummary
+
+   DAG summary of maximal connected golden-section chains on one line.
+
+
+   .. py:attribute:: n_chains
+      :type:  int
+
+
+   .. py:attribute:: max_chain
+      :type:  int
+
+
+   .. py:attribute:: chain_hist
+      :type:  dict[int, int]
+
+
+   .. py:attribute:: top_chains
+      :type:  list[list[int]]
+
+
+.. py:class:: ProgressiveRange
+
+   Single maximal monotonic progressive golden range along one line.
+
+
+   .. py:attribute:: orbit_id
+      :type:  int
+
+
+   .. py:attribute:: rep_line_idx
+      :type:  int
+
+
+   .. py:attribute:: multiplicity
+      :type:  int
+
+
+   .. py:attribute:: members
+      :type:  tuple[int, ...]
+
+
+   .. py:attribute:: direction
+      :type:  str
+
+
+   .. py:attribute:: k_segments
+      :type:  int
+
+
+   .. py:attribute:: n_points
+      :type:  int
+
+
+   .. py:attribute:: point_indices
+      :type:  tuple[int, ...]
+
+
+   .. py:attribute:: s_start
+      :type:  float
+
+
+   .. py:attribute:: s_end
+      :type:  float
+
+
+   .. py:attribute:: span
+      :type:  float
+
+
+   .. py:attribute:: s_coords
+      :type:  tuple[float, ...]
+
+
+   .. py:attribute:: xy_start
+      :type:  tuple[float, float]
+
+
+   .. py:attribute:: xy_end
+      :type:  tuple[float, float]
+
+
+   .. py:attribute:: npz_path
+      :type:  str
+
+
+.. py:class:: ProgressiveRangeSummary
+
+   Aggregated D2-weighted summary of monotonic progressive golden ranges.
+
+
+   .. py:attribute:: n_orbits_scanned
+      :type:  int
+
+
+   .. py:attribute:: elapsed_s
+      :type:  float
+
+
+   .. py:attribute:: total_branch_vertices
+      :type:  int
+
+
+   .. py:attribute:: max_k_segments
+      :type:  int
+
+
+   .. py:attribute:: max_n_points
+      :type:  int
+
+
+   .. py:attribute:: total_ranges_expanded
+      :type:  int
+
+
+   .. py:attribute:: total_ranges_orbits
+      :type:  int
+
+
+   .. py:attribute:: hist_total_expanded
+      :type:  dict[int, int]
+
+
+   .. py:attribute:: hist_expanding_expanded
+      :type:  dict[int, int]
+
+
+   .. py:attribute:: hist_contracting_expanded
+      :type:  dict[int, int]
+
+
+   .. py:attribute:: hist_total_orbits
+      :type:  dict[int, int]
+
+
+   .. py:attribute:: top_ranges
+      :type:  tuple[ProgressiveRange, ...]
+
+
+.. py:function:: detect_cgroup_cpus() -> int
+
+   Return usable CPU count respecting Linux cgroup quotas and CPU affinity.
+
+
+.. py:function:: screen_golden_triples_1d(s: numpy.ndarray, *, rel_tol: float = 1e-10, abs_tol: float = 1e-12, use_c: bool = True) -> tuple[numpy.ndarray, numpy.ndarray, numpy.ndarray]
+
+   Screen sorted 1D coordinates for candidate golden-section triples ``(i, j, k)``.
+
+   :param s: Monotonically non-decreasing 1D ``float64`` projections along a line.
+   :param rel_tol: Relative window tolerance around ``ratio * (s[j] - s[i])``.
+   :param abs_tol: Additive floor tolerance for small gaps.
+   :param use_c: Use the compiled C99 two-pointer kernel when ``gcc`` is available.
+
+   :returns: Tuple ``(ii, jj, kk)`` of ``int32`` arrays holding candidate triple indices.
+
+
+.. py:function:: load_or_build_sigs(structures_json: pathlib.Path, sigs_npz: pathlib.Path | None = None, workers: int | None = None) -> tuple[list[str], list[str], numpy.ndarray, numpy.ndarray]
+
+   Load cached Level 3 ``srepr`` lists and ``float64`` signatures.
+
+   :param structures_json: Path to ``runs/l3_structures.json``.
+   :param sigs_npz: Optional path to the cached signature archive. Defaults to
+                    ``<structures_json stem>_sigs.npz`` in the same directory.
+   :param workers: Number of worker processes when computing signatures from scratch.
+
+   :returns: Tuple ``(lines_srepr, circles_srepr, lsigs, csigs)``.
+
+
+.. py:function:: partition_d2_orbits(lsigs: numpy.ndarray, tol: float = 1e-07) -> list[D2Orbit]
+
+   Partition lines into exact ``D2`` symmetry orbits using canonical ``(|a|, |b|, |c|)``.
+
+   :param lsigs: Array of shape ``(N, 3)`` with unit-normal line signatures ``(ua, ub, uc)``.
+   :param tol: Distance tolerance in canonical ``(|ua|, |ub|, |uc|)`` space.
+
+   :returns: Ordered list of :class:`D2Orbit` objects covering every index in ``range(N)`` once.
+
+
+.. py:function:: reconstruct_section_points(npz_path: pathlib.Path, section_idx: int, lines_srepr: collections.abc.Sequence[str], circles_srepr: collections.abc.Sequence[str]) -> tuple[sympy.geometry.Point2D, sympy.geometry.Point2D, sympy.geometry.Point2D]
+
+   Reconstruct exact SymPy ``Point2D`` triple from a saved Tier B ``.npz`` archive.
+
+   :param npz_path: Path to ``sections/orbit_<id>.npz``.
+   :param section_idx: Row index of the golden section inside ``triples``.
+   :param lines_srepr: Full list of Level 3 line ``srepr`` strings.
+   :param circles_srepr: Full list of Level 3 circle ``srepr`` strings.
+
+   :returns: Exact symbolic tuple ``(P0, P1, P2)``.
+
+
+.. py:function:: intersect_line_structures(line_idx: int, line_srepr: str, lines_srepr: collections.abc.Sequence[str], circles_srepr: collections.abc.Sequence[str], lsigs: numpy.ndarray, csigs: numpy.ndarray, *, verify_collisions: bool = False) -> LinePoints
+
+   Intersect one line with all structures, resolving near-tangencies and collisions.
+
+   :param line_idx: Index of the target line inside ``lines_srepr``.
+   :param line_srepr: SymPy ``srepr`` of the target line.
+   :param lines_srepr: Full list of all line ``srepr`` strings.
+   :param circles_srepr: Full list of all circle ``srepr`` strings.
+   :param lsigs: ``(N_L, 3)`` array of normalized line signatures ``(ua, ub, uc)``.
+   :param csigs: ``(N_C, 3)`` array of circle signatures ``(cx, cy, r)``.
+   :param verify_collisions: If ``True``, double-check ambiguous cluster merges with
+                             exact symbolic ``zero_test``.
+
+   :returns: Deduplicated :class:`LinePoints` ordered along the line.
+
+
+.. py:function:: certify_golden_triples(line_idx: int, line_obj: sympy.geometry.Line, line_pts: LinePoints, triples: tuple[numpy.ndarray, numpy.ndarray, numpy.ndarray], lines_srepr: collections.abc.Sequence[str], circles_srepr: collections.abc.Sequence[str], *, mode: str = 'exact') -> CertificationResult
+
+   Certify candidate golden triples with 60-digit ``mpmath`` and exact 1D SymPy.
+
+   :param line_idx: Index of the carrier line.
+   :param line_obj: Parsed SymPy :class:`sympy.geometry.Line`.
+   :param line_pts: Deduplicated points and provenance along ``line_obj``.
+   :param triples: Candidate index arrays ``(ii, jj, kk)`` from :func:`screen_golden_triples_1d`.
+   :param lines_srepr: Full list of line ``srepr`` strings.
+   :param circles_srepr: Full list of circle ``srepr`` strings.
+   :param mode: ``"mp50"`` for 60-digit numeric verification, or ``"exact"`` for full
+                symbolic ``zero_test`` proof on every passing triple.
+
+   :returns: :class:`CertificationResult` with verified triples and timing breakdown.
+
+
+.. py:function:: extract_chains_from_triples(triples: collections.abc.Sequence[tuple[int, int, int]], *, top_k: int = 5) -> ChainSummary
+
+   Compute exact maximal golden-chain counts and histograms via DAG DP.
+
+   Matches :func:`geometor.divine.golden.chains.find_chains_in_sections` and
+   :func:`geometor.divine.golden.chains.unpack_chains` exactly: two triples
+   ``(i, j, k)`` and ``(j, k, m)`` connect, and chains require length ``>= 2``.
+
+   :param triples: Ordered unique triples ``(i, j, k)`` with ``i < j < k``.
+   :param top_k: Maximum number of longest chain point-index sequences to return.
+
+   :returns: :class:`ChainSummary` containing ``n_chains``, ``max_chain``,
+             ``chain_hist``, and ``top_chains``.
+
+
+.. py:function:: run_fast_l3_scan(*, workers: int | None = None, mode: str = 'exact', orbit_indices: collections.abc.Sequence[int] | None = None, orbit_range: tuple[int, int] | None = None, line_indices: collections.abc.Sequence[int] | None = None, stride: int | None = None, limit: int | None = None, rel_tol: float = 1e-10, abs_tol: float = 1e-12, save_sections: bool = False, output_dir: pathlib.Path | None = None, resume: bool = True, structures_path: pathlib.Path | None = None) -> pathlib.Path
+
+   Run the fast 2-stage Level 3 orbit scanner with resumable JSONL streaming.
+
+   :param workers: Worker process count (defaults to cgroup CPU quota).
+   :param mode: ``"mp50"`` (60-digit numeric) or ``"exact"`` (full symbolic SymPy proof).
+   :param orbit_indices: Optional explicit orbit IDs to scan.
+   :param orbit_range: Optional half-open ``(start, end)`` slice of orbit IDs.
+   :param line_indices: Optional explicit line indices (mapped to containing orbits).
+   :param stride: Optional sampling stride over orbits (or within ``orbit_range``).
+   :param limit: Optional cap on number of selected orbits.
+   :param rel_tol: Relative screening tolerance for the C two-pointer kernel.
+   :param abs_tol: Additive floor tolerance for the C two-pointer kernel.
+   :param save_sections: Save compact Tier B compressed ``.npz`` triples + provenance per orbit.
+   :param output_dir: Output directory for ``orbit_results.jsonl``.
+   :param resume: Skip orbits already present in ``orbit_results.jsonl``.
+   :param structures_path: Path to ``runs/l3_structures.json``.
+
+   :returns: Path to the output ``orbit_results.jsonl`` file.
+
+
+.. py:function:: expand_d2_results(jsonl_path: pathlib.Path, output_path: pathlib.Path | None = None) -> dict[str, object]
+
+   Expand orbit JSONL metrics back to full ``D2``-weighted 17,562-line totals.
+
+   :param jsonl_path: Path to ``orbit_results.jsonl``.
+   :param output_path: Optional path to write the aggregated summary JSON.
+
+   :returns: Summary dictionary with expanded totals, chain histogram, and timing stats.
+
+
+.. py:function:: extract_progressive_ranges_from_triples(triples: numpy.ndarray, pt_s: numpy.ndarray, *, min_segments: int = 3, top_min_segments: int = 10) -> tuple[dict[int, int], dict[int, int], list[dict[str, object]], int]
+
+   Extract monotonic progressive golden ranges from certified triples on one line.
+
+   Separates strictly expanding triples (``d2 > d1``, ratio :math:`\varphi`) from
+   strictly contracting triples (``d2 < d1``, ratio :math:`1/\varphi`) along sorted
+   1D coordinates ``pt_s``, then traces maximal directed chains starting from edges
+   with zero in-degree.
+
+   :param triples: Integer array of shape ``(m, 3)`` with sorted point indices ``(i, j, k)``.
+   :param pt_s: 1D float64 array of sorted signed coordinates along the line.
+   :param min_segments: Minimum number of consecutive segments to count (default ``3``).
+   :param top_min_segments: Minimum segment count retained in ``long_ranges`` (default ``10``).
+
+   :returns: Tuple ``(hist_expanding, hist_contracting, long_ranges, branch_count)``.
+
+
+.. py:function:: extract_progressive_ranges(sections_dir: pathlib.Path, *, output_path: pathlib.Path | None = None, min_segments: int = 3, top_k: int = 40, top_min_segments: int = 10) -> dict[str, object]
+
+   Aggregate D2-weighted monotonic progressive golden ranges across ``orbit_*.npz`` files.
+
+   :param sections_dir: Directory containing Tier B ``orbit_*.npz`` archives.
+   :param output_path: Optional path to write the JSON summary.
+   :param min_segments: Minimum consecutive segment count to include in histograms.
+   :param top_k: Maximum number of longest range records retained in ``top_ranges``.
+   :param top_min_segments: Minimum segment count required for candidate ``top_ranges``.
+
+   :returns: Summary dictionary with expanded histograms, branch counts, and top ranges.
+
+

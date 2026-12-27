@@ -18,6 +18,16 @@ Functions
    src.geometor.levels.svg_export.export_level2_svgs
    src.geometor.levels.svg_export.export_level3_ancestor_svgs
    src.geometor.levels.svg_export.export_round_robin_pairs
+   src.geometor.levels.svg_export.export_l3_progressive_range_svgs
+   src.geometor.levels.svg_export.export_l3_k14_full_ancestors_svg
+   src.geometor.levels.svg_export.export_l3_k13_constellation_svg
+   src.geometor.levels.svg_export.export_l3_twisted_star_svg
+   src.geometor.levels.svg_export.export_l3_polar_star_proof_svg
+   src.geometor.levels.svg_export.export_l3_mystery_circles_svg
+   src.geometor.levels.svg_export.export_l3_lucas_fibonacci_atlas_svg
+   src.geometor.levels.svg_export.export_l3_projective_pencils_svg
+   src.geometor.levels.svg_export.export_l3_k13_by_scale_family_svg
+   src.geometor.levels.svg_export.export_l3_spread_bundles_svg
 
 
 Module Contents
@@ -41,5 +51,87 @@ Module Contents
 .. py:function:: export_round_robin_pairs(ckpt_path: pathlib.Path, out_dir: pathlib.Path) -> list[dict[str, Any]]
 
    Export per-pair overlays (no labels + size stats) and individual golden SVGs.
+
+
+.. py:function:: export_l3_progressive_range_svgs(sections_dir: pathlib.Path, structures_path: pathlib.Path, out_dir: pathlib.Path, *, orbit_id: int = 3265) -> list[pathlib.Path]
+
+   Export three SVG plates illustrating the record twin k=14 progressive golden ladders.
+
+   Generates:
+       - ``l3_range_k14_twin.svg`` (1200×460 symmetric panorama, Lucas span 29)
+       - ``l3_range_k14_scales.svg`` (1200×680 3-tier telescopic zoom plate)
+       - ``l3_range_k14_core.svg`` (1000×1000 square Vesica core with 15 parent lines)
+
+   :param sections_dir: Directory containing Tier B ``orbit_*.npz`` archives.
+   :param structures_path: Path to ``l3_structures.json``.
+   :param out_dir: Output directory for the three SVG plates.
+   :param orbit_id: Target D2 orbit ID (default ``3265``).
+
+   :returns: List of the three written SVG file paths.
+
+
+.. py:function:: export_l3_k14_full_ancestors_svg(sections_dir: pathlib.Path, structures_path: pathlib.Path, out_path: pathlib.Path, *, orbit_id: int = 3265) -> pathlib.Path
+
+   Export the 4-layer vector proof plate tracing orbit 3265 k=14 back to A and B.
+
+
+.. py:function:: export_l3_k13_constellation_svg(ranges_json_path: pathlib.Path, out_path: pathlib.Path, *, extent: float = 42.0) -> pathlib.Path
+
+   Export D2-symmetric constellation plate of all 36 record ranges (k=13 and k=14).
+
+
+.. py:function:: export_l3_twisted_star_svg(sigs_path: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 5.5) -> pathlib.Path
+
+   Export the 150-line Level 3 twisted 12-fold golden star as a chiral vector SVG.
+
+   Selects all Level 3 lines matching theta_fold in
+   {theta*, 30-theta*, 30+theta*, 60-theta*, 60+theta*, 90-theta*} within 0.01
+   degrees, where theta* = arctan(1 / (sqrt(3) * phi^3)) ~= 7.761244 deg, and splits
+   them into the two exact 75-line chiral 6-fold families:
+
+   - Chiral A (+theta* mod 30 deg, gold #ffd166)
+   - Chiral B (-theta* mod 30 deg, cyan #4cc9f0)
+
+   :param sigs_path: Path to runs/l3_structures_sigs.npz.
+   :param out_path: Destination SVG file path.
+   :param extent: Half-width of the square world viewport (default 5.5).
+
+   :returns: Path to the written SVG file.
+
+
+.. py:function:: export_l3_polar_star_proof_svg(out_path: pathlib.Path | str) -> pathlib.Path
+
+   Export a two-panel geometric proof SVG for the 12-fold twisted polar star.
+
+   Left panel shows the exact Level-2 origin connecting Vesica vertex
+   ``D = (0, -sqrt(3)/2)`` to ``Q± = (-1/4, ±sqrt(15)/4)`` with slopes
+   ``-sqrt(3)*phi^3`` and ``+sqrt(3)/phi^3``. Right panel illustrates the
+   exact golden projection identity
+   ``sin(30° - θ*) : sin(30° + θ*) : cos(θ*) = φ⁻¹ : 1 : φ``.
+
+
+.. py:function:: export_l3_mystery_circles_svg(out_path: pathlib.Path | str) -> pathlib.Path
+
+   Export 3-panel SVG of all-3-circle miracles and the 30.15B:1 dynamic range.
+
+
+.. py:function:: export_l3_lucas_fibonacci_atlas_svg(out_path: pathlib.Path | str) -> pathlib.Path
+
+   Export two-panel Binet–Lucas Cancellation Law & exact L₀–L₇ census SVG.
+
+
+.. py:function:: export_l3_projective_pencils_svg(sections_dir: pathlib.Path | str, structures_path: pathlib.Path | str, out_path: pathlib.Path | str) -> pathlib.Path
+
+   Export 3-panel SVG of the projective ray pencils in orbits 3265, 741, and 4331.
+
+
+.. py:function:: export_l3_k13_by_scale_family_svg(ranges_json_path: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 116.0) -> pathlib.Path
+
+   Export 1400x820 SVG coloring all 36 record k>=13 ranges by radical scale family.
+
+
+.. py:function:: export_l3_spread_bundles_svg(jsonl_path: pathlib.Path | str, sigs_path: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 5.0) -> pathlib.Path
+
+   Export 1500x1040 SVG of 5 reflected-slope rational spread bundles + top-12 bar chart.
 
 

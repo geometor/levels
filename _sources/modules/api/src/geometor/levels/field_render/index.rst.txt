@@ -1,0 +1,149 @@
+src.geometor.levels.field_render
+================================
+
+.. py:module:: src.geometor.levels.field_render
+
+.. autoapi-nested-parse::
+
+   High-resolution HDR light-field and distribution renderers for Level 3.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.levels.field_render.SCALE_FAMILY_SPECS
+   src.geometor.levels.field_render.SPREAD_FAMILY_SPECS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.levels.field_render.accum_segments
+   src.geometor.levels.field_render.accum_lines
+   src.geometor.levels.field_render.accum_circles
+   src.geometor.levels.field_render.accum_points
+   src.geometor.levels.field_render.accum_star_points
+   src.geometor.levels.field_render.render_totality_structures
+   src.geometor.levels.field_render.render_totality_golden_field
+   src.geometor.levels.field_render.render_totality_multiscale
+   src.geometor.levels.field_render.render_grouped_by_range_size
+   src.geometor.levels.field_render.render_grouped_by_segment_size
+   src.geometor.levels.field_render.render_field_distribution_atlas
+   src.geometor.levels.field_render.render_twisted_star_hdr
+   src.geometor.levels.field_render.classify_scale_family
+   src.geometor.levels.field_render.render_ranges_by_scale_family
+   src.geometor.levels.field_render.render_lines_by_spread_family
+   src.geometor.levels.field_render.render_golden_pencils_atlas
+
+
+Module Contents
+---------------
+
+.. py:function:: accum_segments(buf: numpy.ndarray, x0: numpy.ndarray, y0: numpy.ndarray, x1: numpy.ndarray, y1: numpy.ndarray, weights: numpy.ndarray | None = None, *, xmin: float, xmax: float, ymin: float, ymax: float, reflect_d2: bool = False) -> None
+
+   Accumulate anti-aliased line segments into a ``float32[H, W]`` buffer.
+
+
+.. py:function:: accum_lines(buf: numpy.ndarray, a: numpy.ndarray, b: numpy.ndarray, c: numpy.ndarray, *, xmin: float, xmax: float, ymin: float, ymax: float, weight: float = 1.0) -> None
+
+   Accumulate infinite lines ``a*x + b*y + c = 0`` into a ``float32[H, W]`` buffer.
+
+
+.. py:function:: accum_circles(buf: numpy.ndarray, cx: numpy.ndarray, cy: numpy.ndarray, r: numpy.ndarray, *, xmin: float, xmax: float, ymin: float, ymax: float, weight: float = 1.0) -> None
+
+   Accumulate circles ``(cx, cy, r)`` into a ``float32[H, W]`` buffer.
+
+
+.. py:function:: accum_points(buf: numpy.ndarray, x: numpy.ndarray, y: numpy.ndarray, weights: numpy.ndarray | None = None, *, xmin: float, xmax: float, ymin: float, ymax: float, reflect_d2: bool = False) -> None
+
+   Accumulate weighted 2D points into a ``float32[H, W]`` buffer.
+
+
+.. py:function:: accum_star_points(buf: numpy.ndarray, x: numpy.ndarray, y: numpy.ndarray, weights: numpy.ndarray | None = None, *, xmin: float, xmax: float, ymin: float, ymax: float, radius_px: float = 2.0, reflect_d2: bool = False) -> None
+
+   Splat sub-pixel Gaussian star-discs into a ``float32[H, W]`` buffer.
+
+
+.. py:function:: render_totality_structures(sigs_path: pathlib.Path, out_path: pathlib.Path, *, size: int = 2400, extent: float = 5.5) -> pathlib.Path
+
+   Render all 17,562 lines (cyan) and 32,719 circles (magenta) as an HDR light field.
+
+
+.. py:function:: render_totality_golden_field(sections_dir: pathlib.Path, out_path: pathlib.Path, *, size: int = 2400, extent: float = 6.5) -> pathlib.Path
+
+   Render all 10.69M golden-participating points weighted by section incidence.
+
+
+.. py:function:: render_totality_multiscale(sections_dir: pathlib.Path, out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 3-panel nested-scale triptych of the Level 3 golden field.
+
+
+.. py:function:: render_grouped_by_range_size(sections_dir: pathlib.Path, out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 2x3 HDR gallery grouping all 5.65M progressive ranges by segment count k.
+
+
+.. py:function:: render_grouped_by_segment_size(sections_dir: pathlib.Path, out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 2x3 HDR gallery grouping golden sections by major algebraic segment length.
+
+
+.. py:function:: render_field_distribution_atlas(jsonl_path: pathlib.Path, sigs_path: pathlib.Path, sections_dir: pathlib.Path, ranges_json_path: pathlib.Path, out_path: pathlib.Path) -> pathlib.Path
+
+   Render the 3-panel analytical atlas: polar angular rose, radial density, size spectrum.
+
+
+.. py:function:: render_twisted_star_hdr(jsonl_path: pathlib.Path, sigs_path: pathlib.Path, sections_dir: pathlib.Path, out_path: pathlib.Path, *, size: int = 2400, extent: float = 6.5) -> pathlib.Path
+
+   Render the 38-orbit (150-line) 12-fold twisted golden star as an HDR light-plate.
+
+   Accumulates only the golden-participating points from the exact 38 D2 orbits whose
+   representative lines lie on the ``theta* = arctan(1/(sqrt(3)*phi^3)) ~= 7.761 deg``
+   12-fold chiral star (7,405,244 exact golden sections, 15.91% of Level 3), layered over
+   a subtle cyan/gold trace of the 150 carrier lines and the Level-1 Vesica outline.
+
+   :param jsonl_path: Path to ``orbit_results.jsonl``.
+   :param sigs_path: Path to ``l3_structures_sigs.npz``.
+   :param sections_dir: Directory containing Tier B ``orbit_*.npz`` files.
+   :param out_path: Destination PNG file path.
+   :param size: Square image width/height in pixels (default ``2400``).
+   :param extent: Half-width of the square world viewport (default ``6.5``).
+
+   :returns: Path to the written PNG file.
+
+
+.. py:data:: SCALE_FAMILY_SPECS
+   :type:  tuple[dict[str, object], ...]
+
+.. py:function:: classify_scale_family(g0: float, *, tol: float = 0.0002) -> int
+
+   Classify a positive segment length ``g0`` into one of 6 radical scale families.
+
+   Returns an index ``0..5`` matching :data:`SCALE_FAMILY_SPECS`, or ``-1`` if the scale
+   lies outside the six named radical cosets modulo powers of ``phi``.
+
+
+.. py:function:: render_ranges_by_scale_family(sections_dir: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 12.0) -> pathlib.Path
+
+   Render a 3x2 HDR atlas coloring all Level 3 progressive ranges by radical scale family.
+
+
+.. py:data:: SPREAD_FAMILY_SPECS
+   :type:  tuple[dict[str, object], ...]
+
+.. py:function:: render_lines_by_spread_family(jsonl_path: pathlib.Path | str, sigs_path: pathlib.Path | str, sections_dir: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 7.5) -> pathlib.Path
+
+   Render 3x2 HDR atlas of the 5 major D6 spread stars plus a dominant-hue composite.
+
+
+.. py:function:: render_golden_pencils_atlas(jsonl_path: pathlib.Path | str, sigs_path: pathlib.Path | str, out_path: pathlib.Path | str, *, extent: float = 6.5) -> pathlib.Path
+
+   Render 3x2 HDR atlas of the top concurrent Level-2 and emergent Level-3 golden pencils.
+
+

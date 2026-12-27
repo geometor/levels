@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" width="100%" height="100%" class="levels-svg">
+<rect x="0" y="0" width="1440" height="760" fill="#05070c"/>
+<text x="720" y="34" fill="#f8f9fa" font-family="monospace" font-size="21" font-weight="bold" text-anchor="middle">Beyond Phi · Proportional Spectrum (Level 2 → Level 3)</text>
+<text x="720" y="58" fill="#94a3b8" font-family="monospace" font-size="13" text-anchor="middle">Exact hits (tol = 1e-12): all 10 L2 lines vs. L3 x-axis (|x| ≤ 3, 20,771 pts) with cubic &amp; transcendental null controls</text>
+<rect x="24" y="82" width="872" height="654" rx="10" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="920" y="82" width="496" height="654" rx="10" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+<text x="46" y="112" fill="#ffd166" font-family="monospace" font-size="14.5" font-weight="bold">I. Exact Sections (log₁₀): Level 2 vs. Level 3 x-axis</text>
+<text x="942" y="112" fill="#ffd166" font-family="monospace" font-size="14.5" font-weight="bold">II. Near-Misses &amp; Exact Surprises</text>
+<text x="204.0" y="149.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Octave 2:1</text>
+<rect x="216.0" y="136.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="136.0" width="492.6" height="11" rx="2" fill="#38bdf8" fill-opacity="0.88"/>
+<rect x="216.0" y="148.0" width="236.8" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="148.0" fill="#38bdf8" font-family="monospace" font-size="10.8" font-weight="bold">21,499 (k=7)</text>
+<text x="818.0" y="148.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:120</text>
+<text x="204.0" y="178.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Vesica √3</text>
+<rect x="216.0" y="165.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="165.5" width="469.6" height="11" rx="2" fill="#4cc9f0" fill-opacity="0.88"/>
+<rect x="216.0" y="177.5" width="232.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="177.5" fill="#4cc9f0" font-family="monospace" font-size="10.8" font-weight="bold">13,509 (k=6)</text>
+<text x="818.0" y="177.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:110</text>
+<text x="204.0" y="208.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Fifth 3:2</text>
+<rect x="216.0" y="195.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="195.0" width="448.5" height="11" rx="2" fill="#38bdf8" fill-opacity="0.88"/>
+<rect x="216.0" y="207.0" width="178.3" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="207.0" fill="#38bdf8" font-family="monospace" font-size="10.8" font-weight="bold">8,812 (k=4)</text>
+<text x="818.0" y="207.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:36</text>
+<text x="204.0" y="237.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Dodecagon 2+√3</text>
+<rect x="216.0" y="224.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="224.5" width="447.6" height="11" rx="2" fill="#4cc9f0" fill-opacity="0.88"/>
+<rect x="216.0" y="236.5" width="231.6" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="236.5" fill="#4cc9f0" font-family="monospace" font-size="10.8" font-weight="bold">8,650 (k=5)</text>
+<text x="818.0" y="236.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:108</text>
+<text x="204.0" y="267.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Golden φ</text>
+<rect x="216.0" y="254.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="254.0" width="428.3" height="11" rx="2" fill="#ffd166" fill-opacity="0.88"/>
+<rect x="216.0" y="266.0" width="175.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="266.0" fill="#ffd166" font-family="monospace" font-size="10.8" font-weight="bold">5,854 (k=8*)</text>
+<text x="818.0" y="266.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:34</text>
+<text x="204.0" y="296.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Bronze (3+√13)/2</text>
+<rect x="216.0" y="283.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="283.5" width="407.2" height="11" rx="2" fill="#f59e0b" fill-opacity="0.88"/>
+<rect x="216.0" y="295.5" width="192.2" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="295.5" fill="#f59e0b" font-family="monospace" font-size="10.8" font-weight="bold">3,816 (k=6)</text>
+<text x="818.0" y="295.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:48</text>
+<text x="204.0" y="326.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">√6 (√2·√3)</text>
+<rect x="216.0" y="313.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="313.0" width="406.7" height="11" rx="2" fill="#a78bfa" fill-opacity="0.88"/>
+<rect x="216.0" y="325.0" width="108.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="325.0" fill="#a78bfa" font-family="monospace" font-size="10.8" font-weight="bold">3,781 (k=5)</text>
+<text x="818.0" y="325.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:8</text>
+<text x="204.0" y="355.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Fourth 4:3</text>
+<rect x="216.0" y="342.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="342.5" width="403.6" height="11" rx="2" fill="#38bdf8" fill-opacity="0.88"/>
+<rect x="216.0" y="354.5" width="108.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="354.5" fill="#38bdf8" font-family="monospace" font-size="10.8" font-weight="bold">3,548 (k=5)</text>
+<text x="818.0" y="354.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:8</text>
+<text x="204.0" y="385.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Copper φ³</text>
+<rect x="216.0" y="372.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="372.0" width="397.9" height="11" rx="2" fill="#f59e0b" fill-opacity="0.88"/>
+<rect x="216.0" y="384.0" width="118.4" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="384.0" fill="#f59e0b" font-family="monospace" font-size="10.8" font-weight="bold">3,158 (k=5)</text>
+<text x="818.0" y="384.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:10</text>
+<text x="204.0" y="414.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Double-Sq √5</text>
+<rect x="216.0" y="401.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="401.5" width="395.1" height="11" rx="2" fill="#a78bfa" fill-opacity="0.88"/>
+<rect x="216.0" y="413.5" width="145.4" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="413.5" fill="#a78bfa" font-family="monospace" font-size="10.8" font-weight="bold">2,988 (k=5)</text>
+<text x="818.0" y="413.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:18</text>
+<text x="204.0" y="444.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Octagon √2</text>
+<rect x="216.0" y="431.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="431.0" width="391.7" height="11" rx="2" fill="#a78bfa" fill-opacity="0.88"/>
+<rect x="216.0" y="443.0" width="108.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="443.0" fill="#a78bfa" font-family="monospace" font-size="10.8" font-weight="bold">2,785 (k=6)</text>
+<text x="818.0" y="443.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:8</text>
+<text x="204.0" y="473.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Silver 1+√2</text>
+<rect x="216.0" y="460.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="460.5" width="387.0" height="11" rx="2" fill="#f59e0b" fill-opacity="0.88"/>
+<rect x="216.0" y="472.5" width="108.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="472.5" fill="#f59e0b" font-family="monospace" font-size="10.8" font-weight="bold">2,535 (k=5)</text>
+<text x="818.0" y="472.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:8</text>
+<text x="204.0" y="503.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">Major Third 5:4</text>
+<rect x="216.0" y="490.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="490.0" width="385.6" height="11" rx="2" fill="#38bdf8" fill-opacity="0.88"/>
+<rect x="216.0" y="502.0" width="79.5" height="5" rx="1.5" fill="#ff4dff" fill-opacity="0.85"/>
+<text x="728.0" y="502.0" fill="#38bdf8" font-family="monospace" font-size="10.8" font-weight="bold">2,463 (k=4)</text>
+<text x="818.0" y="502.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:4</text>
+<text x="204.0" y="532.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">√7</text>
+<rect x="216.0" y="519.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="519.5" width="292.2" height="11" rx="2" fill="#c084fc" fill-opacity="0.88"/>
+<text x="728.0" y="531.5" fill="#c084fc" font-family="monospace" font-size="10.8" font-weight="bold">371 (k=4)</text>
+<text x="818.0" y="531.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<text x="204.0" y="562.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">√15 (√3·√5)</text>
+<rect x="216.0" y="549.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="549.0" width="278.0" height="11" rx="2" fill="#c084fc" fill-opacity="0.88"/>
+<text x="728.0" y="561.0" fill="#c084fc" font-family="monospace" font-size="10.8" font-weight="bold">278 (k=3)</text>
+<text x="818.0" y="561.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<text x="204.0" y="591.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">17-gon (1+√17)/2</text>
+<rect x="216.0" y="578.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="578.5" width="197.0" height="11" rx="2" fill="#00f5d4" fill-opacity="0.88"/>
+<text x="728.0" y="590.5" fill="#00f5d4" font-family="monospace" font-size="10.8" font-weight="bold">53 (k=4)</text>
+<text x="818.0" y="590.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<line x1="46" y1="602.0" x2="874" y2="602.0" stroke="#334155" stroke-width="1.0" stroke-dasharray="4,4"/>
+<text x="204.0" y="621.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">NULL: Plastic ρ</text>
+<rect x="216.0" y="608.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="608.0" width="96.1" height="11" rx="2" fill="#64748b" fill-opacity="0.88"/>
+<text x="728.0" y="620.0" fill="#64748b" font-family="monospace" font-size="10.8" font-weight="bold">6 (k=3)</text>
+<text x="818.0" y="620.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<text x="204.0" y="650.5" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">NULL: Supergold ψ</text>
+<rect x="216.0" y="637.5" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="637.5" width="68.4" height="11" rx="2" fill="#64748b" fill-opacity="0.88"/>
+<text x="728.0" y="649.5" fill="#64748b" font-family="monospace" font-size="10.8" font-weight="bold">3 (k=3)</text>
+<text x="818.0" y="649.5" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<text x="204.0" y="680.0" fill="#e2e8f0" font-family="monospace" font-size="11.2" font-weight="bold" text-anchor="end">NULL: π/2</text>
+<rect x="216.0" y="667.0" width="500.0" height="17" rx="3" fill="#111827"/>
+<rect x="216.0" y="667.0" width="54.2" height="11" rx="2" fill="#64748b" fill-opacity="0.88"/>
+<text x="728.0" y="679.0" fill="#64748b" font-family="monospace" font-size="10.8" font-weight="bold">2 (k=3)</text>
+<text x="818.0" y="679.0" fill="#ff7aff" font-family="monospace" font-size="10.0">L2:0</text>
+<text x="46" y="716" fill="#94a3b8" font-family="monospace" font-size="10.8">Colors: Cyan=Hex/Dodec · Sky=Musical · Gold/Amber=Metallic · Violet=Radicals · Teal=17-gon · Pink bar=L2 · *φ hits k=14 globally</text>
+<rect x="942" y="136" width="452" height="136" rx="8" fill="#0d1321" stroke="#ffd166" stroke-width="1.2" stroke-opacity="0.55"/>
+<text x="960" y="162" fill="#ffd166" font-family="monospace" font-size="12.5" font-weight="bold">Classical "Impossibles" — Near-Misses</text>
+<text x="960" y="185" fill="#cbd5e1" font-family="monospace" font-size="11.0">Heptagon 360°/7 = 51.428571°</text>
+<text x="960" y="204" fill="#cbd5e1" font-family="monospace" font-size="11.0">  → L3 line: 51.426895°  (6.04 arcsec!)</text>
+<text x="960" y="223" fill="#cbd5e1" font-family="monospace" font-size="11.0">π = 3.14159265  →  r = 3.141743 (0.0048%)</text>
+<text x="960" y="242" fill="#cbd5e1" font-family="monospace" font-size="11.0">√π = 1.772454   →  r = 1.773368 (0.052%)</text>
+<text x="960" y="261" fill="#cbd5e1" font-family="monospace" font-size="11.0">2·sin(π/7)      →  r = 0.867497 (0.031%)</text>
+<rect x="942" y="286" width="452" height="120" rx="8" fill="#0d1321" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.55"/>
+<text x="960" y="312" fill="#00f5d4" font-family="monospace" font-size="12.5" font-weight="bold">Gauss 17-Gon Prime Enters Level 3</text>
+<text x="960" y="335" fill="#cbd5e1" font-family="monospace" font-size="11.0">22 exact Level-3 circles have radius √17</text>
+<text x="960" y="354" fill="#cbd5e1" font-family="monospace" font-size="11.0">53 exact (1+√17)/2 sections on x-axis (k=4)</text>
+<text x="960" y="373" fill="#cbd5e1" font-family="monospace" font-size="11.0">Null noise floor is 2–6 hits (10× below!)</text>
+<text x="960" y="392" fill="#cbd5e1" font-family="monospace" font-size="11.0">Depth-1 √17 sets up the 17-gon tower</text>
+<rect x="942" y="420" width="452" height="136" rx="8" fill="#0d1321" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.55"/>
+<text x="960" y="446" fill="#f59e0b" font-family="monospace" font-size="12.5" font-weight="bold">Three Big Proportional Surprises</text>
+<text x="960" y="469" fill="#cbd5e1" font-family="monospace" font-size="11.0">1. √3 (13,509) &amp; 2+√3 (8,650) beat φ</text>
+<text x="960" y="488" fill="#cbd5e1" font-family="monospace" font-size="11.0">   in raw x-axis count (hexagonal Vesica)</text>
+<text x="960" y="507" fill="#cbd5e1" font-family="monospace" font-size="11.0">2. Bronze (3,816) beats Silver (2,535)</text>
+<text x="960" y="526" fill="#cbd5e1" font-family="monospace" font-size="11.0">   in BOTH Level 2 (48 vs 8) and Level 3!</text>
+<text x="960" y="545" fill="#cbd5e1" font-family="monospace" font-size="11.0">3. Only φ climbs to k=14 (φⁿ = φⁿ⁻¹ + φⁿ⁻²)</text>
+<rect x="942" y="570" width="452" height="140" rx="8" fill="#0d1321" stroke="#c4b5fd" stroke-width="1.2" stroke-opacity="0.55"/>
+<text x="960" y="596" fill="#c4b5fd" font-family="monospace" font-size="12.5" font-weight="bold">36 Exact √n Radicals in Level-2 Points</text>
+<text x="960" y="619" fill="#cbd5e1" font-family="monospace" font-size="11.0">2, 3, 5, 6, 7, 10, 11, 13, 14, 15, 17, 19,</text>
+<text x="960" y="638" fill="#cbd5e1" font-family="monospace" font-size="11.0">21, 22, 23, 30, 31, 33, 34, 35, 37, 39,</text>
+<text x="960" y="657" fill="#cbd5e1" font-family="monospace" font-size="11.0">43, 46, 51, 57, 58, 66, 73, 82, 93, 94,</text>
+<text x="960" y="676" fill="#cbd5e1" font-family="monospace" font-size="11.0">111, 141, 201, 219</text>
+<text x="960" y="695" fill="#cbd5e1" font-family="monospace" font-size="11.0">(Depth-1 in L2 → depth-2 nested in L3)</text>
+</svg>

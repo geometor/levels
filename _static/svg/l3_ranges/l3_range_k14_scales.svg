@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1080" width="100%" height="100%" class="levels-svg">
+<rect x="0" y="0" width="1200" height="1080" fill="#0b0e14"/>
+<text x="600" y="36" fill="#f8f9fa" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">Telescopic Self-Similarity · Expanding Wing (P₀ → P₁₄)</text>
+<text x="600" y="58" fill="#94a3b8" font-family="monospace" font-size="12" text-anchor="middle">Each tier zooms by φ⁴ ≈ 6.854× on the overlapping 2-segment window</text>
+<polygon points="76.00,384.00 176.08,384.00 1124.00,424.00 76.00,424.00" fill="#4cc9f0" fill-opacity="0.06" stroke="none"/>
+<line x1="76.00" y1="384.00" x2="76.00" y2="424.00" stroke="#4cc9f0" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<line x1="176.08" y1="384.00" x2="1124.00" y2="424.00" stroke="#4cc9f0" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<polygon points="76.00,724.00 176.08,724.00 1124.00,764.00 76.00,764.00" fill="#4cc9f0" fill-opacity="0.06" stroke="none"/>
+<line x1="76.00" y1="724.00" x2="76.00" y2="764.00" stroke="#4cc9f0" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<line x1="176.08" y1="724.00" x2="1124.00" y2="764.00" stroke="#4cc9f0" stroke-width="1.2" stroke-dasharray="5,4" stroke-opacity="0.6"/>
+<text x="76.00" y="100.00" fill="#4cc9f0" font-family="monospace" font-size="13" font-weight="bold">Tier 1 · Outer scale</text>
+<text x="1124.00" y="100.00" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="end">P₈ – P₁₄  (1 … φ⁵)</text>
+<line x1="52.00" y1="336.00" x2="1148.00" y2="336.00" stroke="#2a394f" stroke-width="1.2"/>
+<path d="M 76.00 336.00 A 19.11 19.11 0 0 1 114.23 336.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="76.00" y1="336.00" x2="114.23" y2="336.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="95.11" y1="314.89" x2="95.11" y2="276.89" stroke="#ffd166" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="95.11" y="272.89" fill="#ffd166" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">1</text>
+<path d="M 114.23 336.00 A 30.92 30.92 0 0 1 176.08 336.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="114.23" y1="336.00" x2="176.08" y2="336.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="145.15" y1="303.08" x2="145.15" y2="283.08" stroke="#f77f00" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="145.15" y="279.08" fill="#f77f00" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">φ</text>
+<path d="M 176.08 336.00 A 50.04 50.04 0 0 1 276.15 336.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="176.08" y1="336.00" x2="276.15" y2="336.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="226.11" y="274.96" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ²</text>
+<path d="M 276.15 336.00 A 80.96 80.96 0 0 1 438.08 336.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="276.15" y1="336.00" x2="438.08" y2="336.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="357.11" y="244.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ³</text>
+<path d="M 438.08 336.00 A 131.00 131.00 0 0 1 700.08 336.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="438.08" y1="336.00" x2="700.08" y2="336.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="569.08" y="194.00" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁴</text>
+<path d="M 700.08 336.00 A 211.96 211.96 0 0 1 1124.00 336.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="700.08" y1="336.00" x2="1124.00" y2="336.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="912.04" y="113.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁵</text>
+<circle cx="76.00" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="76.00" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="76.00" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₈</text>
+<text x="76.00" y="375.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=1.809</text>
+<circle cx="114.23" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="114.23" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="114.23" y="376.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₉</text>
+<circle cx="176.08" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="176.08" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="176.08" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₀</text>
+<text x="176.08" y="375.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=4.427</text>
+<circle cx="276.15" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="276.15" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="276.15" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₁</text>
+<circle cx="438.08" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="438.08" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="438.08" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₂</text>
+<text x="438.08" y="375.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=11.281</text>
+<circle cx="700.08" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="700.08" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="700.08" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₃</text>
+<circle cx="1124.00" cy="336.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="1124.00" cy="336.00" r="2.2" fill="#f8f9fa"/>
+<text x="1124.00" y="358.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₄</text>
+<text x="1124.00" y="375.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=29.225</text>
+<text x="76.00" y="440.00" fill="#4cc9f0" font-family="monospace" font-size="13" font-weight="bold">Tier 2 · Middle scale (×φ⁴ ≈ 6.85×)</text>
+<text x="1124.00" y="440.00" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="end">P₄ – P₁₀  (φ⁻⁴ … φ¹)</text>
+<line x1="52.00" y1="676.00" x2="1148.00" y2="676.00" stroke="#2a394f" stroke-width="1.2"/>
+<path d="M 76.00 676.00 A 19.11 19.11 0 0 1 114.23 676.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="76.00" y1="676.00" x2="114.23" y2="676.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="95.11" y1="654.89" x2="95.11" y2="616.89" stroke="#ffd166" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="95.11" y="612.89" fill="#ffd166" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">φ⁻⁴</text>
+<path d="M 114.23 676.00 A 30.92 30.92 0 0 1 176.08 676.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="114.23" y1="676.00" x2="176.08" y2="676.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="145.15" y1="643.08" x2="145.15" y2="623.08" stroke="#f77f00" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="145.15" y="619.08" fill="#f77f00" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">φ⁻³</text>
+<path d="M 176.08 676.00 A 50.04 50.04 0 0 1 276.15 676.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="176.08" y1="676.00" x2="276.15" y2="676.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="226.11" y="614.96" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻²</text>
+<path d="M 276.15 676.00 A 80.96 80.96 0 0 1 438.08 676.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="276.15" y1="676.00" x2="438.08" y2="676.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="357.11" y="584.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻¹</text>
+<path d="M 438.08 676.00 A 131.00 131.00 0 0 1 700.08 676.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="438.08" y1="676.00" x2="700.08" y2="676.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="569.08" y="534.00" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+<path d="M 700.08 676.00 A 211.96 211.96 0 0 1 1124.00 676.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="700.08" y1="676.00" x2="1124.00" y2="676.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="912.04" y="453.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ</text>
+<circle cx="76.00" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="76.00" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="76.00" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₄</text>
+<text x="76.00" y="715.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.427</text>
+<circle cx="114.23" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="114.23" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="114.23" y="716.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₅</text>
+<circle cx="176.08" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="176.08" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="176.08" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₆</text>
+<text x="176.08" y="715.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.809</text>
+<circle cx="276.15" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="276.15" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="276.15" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₇</text>
+<circle cx="438.08" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="438.08" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="438.08" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₈</text>
+<text x="438.08" y="715.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=1.809</text>
+<circle cx="700.08" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="700.08" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="700.08" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₉</text>
+<circle cx="1124.00" cy="676.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="1124.00" cy="676.00" r="2.2" fill="#f8f9fa"/>
+<text x="1124.00" y="698.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁₀</text>
+<text x="1124.00" y="715.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=4.427</text>
+<text x="76.00" y="780.00" fill="#4cc9f0" font-family="monospace" font-size="13" font-weight="bold">Tier 3 · Inner scale (×φ⁸ ≈ 46.98×)</text>
+<text x="1124.00" y="780.00" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="end">P₀ – P₆  (φ⁻⁸ … φ⁻³)</text>
+<line x1="52.00" y1="1016.00" x2="1148.00" y2="1016.00" stroke="#2a394f" stroke-width="1.2"/>
+<path d="M 76.00 1016.00 A 19.11 19.11 0 0 1 114.23 1016.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="76.00" y1="1016.00" x2="114.23" y2="1016.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="95.11" y1="994.89" x2="95.11" y2="956.89" stroke="#ffd166" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="95.11" y="952.89" fill="#ffd166" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">φ⁻⁸</text>
+<path d="M 114.23 1016.00 A 30.92 30.92 0 0 1 176.08 1016.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="114.23" y1="1016.00" x2="176.08" y2="1016.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="145.15" y1="983.08" x2="145.15" y2="963.08" stroke="#f77f00" stroke-width="1.0" stroke-opacity="0.65"/>
+<text x="145.15" y="959.08" fill="#f77f00" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">φ⁻⁷</text>
+<path d="M 176.08 1016.00 A 50.04 50.04 0 0 1 276.15 1016.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="176.08" y1="1016.00" x2="276.15" y2="1016.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="226.11" y="954.96" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻⁶</text>
+<path d="M 276.15 1016.00 A 80.96 80.96 0 0 1 438.08 1016.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="276.15" y1="1016.00" x2="438.08" y2="1016.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="357.11" y="924.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻⁵</text>
+<path d="M 438.08 1016.00 A 131.00 131.00 0 0 1 700.08 1016.00" fill="#ffd166" fill-opacity="0.09" stroke="#ffd166" stroke-width="2.6"/>
+<line x1="438.08" y1="1016.00" x2="700.08" y2="1016.00" stroke="#ffd166" stroke-width="5.2" stroke-linecap="round"/>
+<text x="569.08" y="874.00" fill="#ffd166" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻⁴</text>
+<path d="M 700.08 1016.00 A 211.96 211.96 0 0 1 1124.00 1016.00" fill="#f77f00" fill-opacity="0.09" stroke="#f77f00" stroke-width="2.6"/>
+<line x1="700.08" y1="1016.00" x2="1124.00" y2="1016.00" stroke="#f77f00" stroke-width="5.2" stroke-linecap="round"/>
+<text x="912.04" y="793.04" fill="#f77f00" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">φ⁻³</text>
+<circle cx="76.00" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="76.00" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="76.00" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₀</text>
+<text x="76.00" y="1055.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.225</text>
+<circle cx="114.23" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="114.23" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="114.23" y="1056.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₁</text>
+<circle cx="176.08" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="176.08" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="176.08" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₂</text>
+<text x="176.08" y="1055.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.281</text>
+<circle cx="276.15" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="276.15" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="276.15" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₃</text>
+<circle cx="438.08" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="438.08" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="438.08" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₄</text>
+<text x="438.08" y="1055.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.427</text>
+<circle cx="700.08" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="700.08" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="700.08" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₅</text>
+<circle cx="1124.00" cy="1016.00" r="5.5" fill="#0b0e14" stroke="#ffd166" stroke-width="2.2"/>
+<circle cx="1124.00" cy="1016.00" r="2.2" fill="#f8f9fa"/>
+<text x="1124.00" y="1038.00" fill="#f8f9fa" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">P₆</text>
+<text x="1124.00" y="1055.00" fill="#94a3b8" font-family="monospace" font-size="10" text-anchor="middle">x=0.809</text>
+</svg>
