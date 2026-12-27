@@ -1,0 +1,74 @@
+{
+  "title": "GEOMETOR Level 3: The Golden Galaxy (46.5M Exact Golden Sections)",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "video_file": "level3_galaxy_1440p.mp4",
+  "thumbnail_file": "level3_galaxy_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "level3_galaxy_1440p.mp4",
+    "thumbnail": "level3_galaxy_thumb.png",
+    "thumbnail_16x9_png": "level3_galaxy_thumb.png"
+  },
+  "duration_sec": 246.0,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 Genesis \u2014 Two Points, Level 1 & Level 2 (50 Golden Sections)",
+    "0:24 Combinatorial Explosion \u2014 50,281 Structures",
+    "0:43 D\u2082 Symmetry & Crawling Single-Line Scan",
+    "1:09 122\u00d7 Point-Reveal Zoom & 12-Fold Twisted Polar Star (\u00b17.761\u00b0)",
+    "1:49 Progressive Golden Range Sweep (k = 3 to k = 14)",
+    "2:15 Pure 2D Sequential Ancestors \u2014 Building P\u2080\u2013P\u2081\u2084 (L\u2087 = 29)",
+    "3:13 2D \u2192 3D Shift: Hopping Arches, Nested Vaults, Mirror & Others",
+    "3:53 Deep Field Reach & Return to Two Seeds"
+  ],
+  "description": "Complete exact symbolic exploration of GEOMETOR Level 3 (following the iterative constructive levels hierarchy introduced by Joel David Hamkins): 4,449 D2 symmetry orbits (17,562 unique lines, 32,719 unique circles, 50,281 structures) yielding 46,534,968 exact SymPy-certified golden sections with zero false positives.\n\nProgressive golden range maxima across levels: k_max(0)=0, k_max(1)=0, k_max(2)=3 (k=2: 14, k=3: 10), k_max(3)=14.\n\nChapters:\n0:00 Genesis \u2014 Two Points, Level 1 & Level 2 (50 Golden Sections)\n0:24 Combinatorial Explosion \u2014 50,281 Structures\n0:43 D\u2082 Symmetry & Crawling Single-Line Scan\n1:09 122\u00d7 Point-Reveal Zoom & 12-Fold Twisted Polar Star (\u00b17.761\u00b0)\n1:49 Progressive Golden Range Sweep (k = 3 to k = 14)\n2:15 Pure 2D Sequential Ancestors \u2014 Building P\u2080\u2013P\u2081\u2084 (L\u2087 = 29)\n3:13 2D \u2192 3D Shift: Hopping Arches, Nested Vaults, Mirror & Others\n3:53 Deep Field Reach & Return to Two Seeds\n\nEvery line, circle, ratio, and progressive ladder is computed exactly via SymPy and rendered with GEOMETOR's native HDR accumulators.",
+  "tags": [
+    "GEOMETOR",
+    "golden ratio",
+    "Euclidean geometry",
+    "compass and straightedge",
+    "Lucas numbers",
+    "SymPy",
+    "mathematical visualization"
+  ],
+  "uploads": {
+    "wide_1080p": {
+      "version": 2,
+      "video_id": "ZgtCKQkibeA",
+      "url": "https://youtu.be/ZgtCKQkibeA",
+      "studio_url": "https://studio.youtube.com/video/ZgtCKQkibeA/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy41NkI0NEY2RDEwNTU3Q0M2",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-27T13:58:11.050507+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-27T19:43:45.257162+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": [
+      {
+        "version": 1,
+        "video_id": "0kojGTB_wH4",
+        "url": "https://youtu.be/0kojGTB_wH4",
+        "studio_url": "https://studio.youtube.com/video/0kojGTB_wH4/edit",
+        "caption_id": null,
+        "playlist_id": null,
+        "playlist_item_id": null,
+        "privacyStatus": "unlisted",
+        "uploaded_at": "2026-12-27T12:27:41.460427+00:00",
+        "thumbnail_set": true,
+        "updated_at": "2026-12-27T12:27:44.489809+00:00",
+        "superseded_by": "ZgtCKQkibeA",
+        "superseded_at": "2026-12-27T13:58:11.050507+00:00",
+        "unlisted_confirmed": true,
+        "deleted": true,
+        "deleted_at": "2026-12-27T17:34:28.543207+00:00"
+      }
+    ]
+  },
+  "version": 2,
+  "privacyStatus": "public"
+}

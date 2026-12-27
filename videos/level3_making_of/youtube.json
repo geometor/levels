@@ -1,0 +1,59 @@
+{
+  "title": "Making Of GEOMETOR Level 3 \u2014 Exact Symbolic Discovery at Scale",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "tags": [
+    "GEOMETOR",
+    "golden ratio",
+    "SymPy",
+    "exact symbolic geometry",
+    "Euclidean construction",
+    "C99",
+    "Runpod",
+    "Joel David Hamkins",
+    "data visualization"
+  ],
+  "description": "Companion technical deep-dive concluding the GEOMETOR Level 3 Trilogy \u2014 walking through how 46,534,968 exact golden sections inside ~1.72 billion intersections were discovered with zero approximations.\n\nCompanion Films (GEOMETOR Levels Playlist):\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Part I \u2014 Level 3 Galaxy: https://youtu.be/ZgtCKQkibeA\n\u2022 Part II \u2014 Level 3: Hidden Gems: https://youtu.be/eXcjiFD0tf0\n\nChapters:\n0:00 The Spark \u2014 Hamkins's Hierarchy & Level 2 Goldens\n1:08 Why Naive Fails \u2014 2.37B Slots & 2 TB Radical Trees\n2:23 Symmetry & Speed \u2014 D2 Orbits, C99 Sweep & SymPy Proof\n3:59 Tier B Provenance \u2014 10.69M Exact Points in 148 MB\n4:55 Cloud & Storms \u2014 $10.25 Lesson, EPYC Trap & 4 Shards\n6:12 Six Lenses \u2014 How Hidden Gems Emerged From the Data\n9:05 Native Vision \u2014 Zero Matplotlib HDR & WebGL Cathedral\n10:08 Reproducibility Scorecard, Level 4 & The Vesica\n\nKey Metrics:\n\u2022 2 \u2192 6 \u2192 203 \u2192 ~1.72B intersections (following Joel David Hamkins's hierarchy)\n\u2022 Klein D2 folding: 17,562 lines \u2192 4,449 exact orbits (3.95\u00d7)\n\u2022 4-stage pipeline: NumPy (3.31 s) \u2192 C99 (36.08 s) \u2192 mp60 (47.06 s) \u2192 SymPy (108.19 s)\n\u2022 46,534,968 certified golden sections \u00b7 0 false positives \u00b7 240.73 CPU-hours\n\u2022 Tier B provenance: 10,694,683 unique golden points in 148 MB (.npz)\n\u2022 Native 2560\u00d71440 HDR rendering (C99 + NumPy + Pillow, zero Matplotlib)\n\nhttps://geometor.com",
+  "playlist_id": "PLfJeqyhODE3s",
+  "video_file": "level3_making_of_1440p.mp4",
+  "thumbnail_file": "level3_making_of_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "level3_making_of_1440p.mp4",
+    "thumbnail": "level3_making_of_thumb.png",
+    "thumbnail_16x9_png": "level3_making_of_thumb.png"
+  },
+  "duration_sec": 660.2333,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 The Spark \u2014 Hamkins's Hierarchy & Level 2 Goldens",
+    "1:08 Why Naive Fails \u2014 2.37B Slots & 2 TB Radical Trees",
+    "2:23 Symmetry & Speed \u2014 D2 Orbits, C99 Sweep & SymPy Proof",
+    "3:59 Tier B Provenance \u2014 10.69M Exact Points in 148 MB",
+    "4:55 Cloud & Storms \u2014 $10.25 Lesson, EPYC Trap & 4 Shards",
+    "6:12 Six Lenses \u2014 How Hidden Gems Emerged From the Data",
+    "9:05 Native Vision \u2014 Zero Matplotlib HDR & WebGL Cathedral",
+    "10:08 Reproducibility Scorecard, Level 4 & The Vesica"
+  ],
+  "uploads": {
+    "wide_1080p": {
+      "version": 1,
+      "video_id": "jJ5yW7wWYQY",
+      "url": "https://youtu.be/jJ5yW7wWYQY",
+      "studio_url": "https://studio.youtube.com/video/jJ5yW7wWYQY/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy4wMTcyMDhGQUE4NTIzM0Y5",
+      "privacyStatus": "public",
+      "published_at": "2026-12-27T19:40:53.188697+00:00",
+      "uploaded_at": "2026-12-27T19:40:53.188697+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-27T19:43:45.257162+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": []
+  },
+  "version": 1
+}

@@ -1,0 +1,101 @@
+title: GEOMETOR Level 3 — The Golden Galaxy
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== genesis ===
+[bell:proposition]
+[style:resonant]
+
+[screen: SEEDS]
+say: [sfx:point] Two points. <pause>
+
+[screen: VESICA]
+say: [sfx:circle] One rule: connect every pair with a line and two circles. <pause> Level one yields six points. <pause>
+
+[screen: LEVEL2]
+say: [sfx:intersect] Fifteen pairs later, Level two holds two hundred and three points. <pause>
+
+[screen: L2_GOLDENS]
+say: [sfx:equal] Without asking for it, fifty exact golden sections appear. <long pause>
+
+=== explosion ===
+[bell:construction]
+[style:resonant]
+
+[screen: WAVE_START]
+say: Apply the same rule once more. <pause>
+
+[screen: TOTALITY]
+say: [sfx:circle] Twenty thousand five hundred and three pairs unleash fifty thousand two hundred and eighty-one lines and circles. <pause> Over a billion intersections wake inside the plane. <long pause>
+
+=== discernment ===
+[bell:insight]
+[style:resonant]
+
+[screen: D2_FOLD]
+say: [sfx:equal] Exact symmetry folds seventeen thousand five hundred sixty-two lines into four thousand four hundred forty-nine orbits. <pause>
+
+[screen: SCAN_LINE]
+say: [sfx:point] One line at a time, we sweep sixty-seven thousand points with exact arithmetic. <pause>
+
+[screen: EXACT_LOCK]
+say: [sfx:intersect] Every candidate is proven symbolically. Zero false positives. <long pause>
+
+=== golden_galaxy ===
+[bell:insight]
+[style:resonant]
+
+[screen: GALAXY_OPEN]
+say: Forty-six and a half million golden sections. Ten point seven million points. <pause>
+
+[screen: POINT_REVEAL]
+say: [sfx:point] Zoom deeper. <pause> What looked like mist breaks into individual exact points, suspended in space. <long pause>
+
+[screen: HALO_ORBIT]
+say: Not concentrated at the center, but gathered in a luminous halo. <pause>
+
+[screen: TWISTED_STAR]
+say: [sfx:ratio] Along the hexagonal axes, twenty percent align. And beside them hides a twelve-fold star tilted at seven point seven six degrees. <pause> Root three, scaled by powers of phi. <long pause>
+
+=== range_sweep ===
+[bell:construction]
+[style:resonant]
+
+[screen: RANGE_INTRO]
+say: Now ask a sharper question: where do golden ratios continue in one direction? <pause>
+
+[screen: RANGE_MIST]
+say: Five point six million progressive ladders. <pause> Raise the length, and the mist dissolves. <pause>
+
+[screen: RANGE_13]
+say: [sfx:equal] At thirteen segments, only thirty-two remain. <pause>
+
+[screen: RANGE_14]
+say: [sfx:qed] At fourteen, two mirror wings stand alone. <long pause>
+
+=== pencils_and_lucas29 ===
+[bell:proposition]
+[style:resonant]
+
+[screen: ANCESTORS]
+say: [sfx:circle] Watch how a fourteen-step golden ladder is built, one exact ancestor line at a time. <pause> Every point along this line comes from just twenty-four points of Level two. <pause>
+
+[screen: D_PENCIL]
+say: [sfx:segment] Starting at the smallest opening steps, each ray crosses to lock the next point in place. <pause> Four rays from D set four consecutive steps in a row, handing off to J, M, and B three. <pause>
+
+[screen: PULL_AND_PAN]
+say: [sfx:ratio] Pull back in the plane as the segments unfold along one side — five hundred twenty-one times from smallest step to largest, spanning twenty-nine, the seventh Lucas number. <long pause>
+
+[screen: LIFT_3D]
+say: [sfx:qed] Now lift these golden sections off the plane into three dimensions — to reveal that this ladder is not alone. <long pause>
+
+=== coda ===
+[bell:context]
+[style:resonant]
+
+[screen: RETREAT]
+say: Outward, stray golden sections reach past two million units. <pause>
+
+[screen: RETURN_SEEDS]
+say: All of it was sleeping inside two points. <long pause>

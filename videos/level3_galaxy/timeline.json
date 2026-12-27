@@ -1,0 +1,210 @@
+{
+  "fps": 30,
+  "total_frames": 7380,
+  "total_duration_sec": 246.0,
+  "sample_rate": 48000,
+  "acts": [
+    {
+      "id": "genesis",
+      "mp4": "act_01_genesis.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 24.2667,
+      "n_frames": 728,
+      "lead_in_sec": 1.5,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 1.5,
+          "local_end": 2.99
+        },
+        {
+          "action": "",
+          "local_start": 2.99,
+          "local_end": 10.87
+        },
+        {
+          "action": "",
+          "local_start": 10.87,
+          "local_end": 16.14
+        },
+        {
+          "action": "",
+          "local_start": 16.14,
+          "local_end": 21.78
+        }
+      ]
+    },
+    {
+      "id": "explosion",
+      "mp4": "act_02_explosion.mp4",
+      "start_sec": 24.2667,
+      "duration_sec": 19.1333,
+      "n_frames": 574,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 3.0,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 3.13
+        },
+        {
+          "action": "",
+          "local_start": 3.13,
+          "local_end": 16.15
+        }
+      ]
+    },
+    {
+      "id": "discernment",
+      "mp4": "act_03_discernment.mp4",
+      "start_sec": 43.4,
+      "duration_sec": 25.6667,
+      "n_frames": 770,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 10.7
+        },
+        {
+          "action": "",
+          "local_start": 10.7,
+          "local_end": 17.28
+        },
+        {
+          "action": "",
+          "local_start": 17.28,
+          "local_end": 23.16
+        }
+      ]
+    },
+    {
+      "id": "golden_galaxy",
+      "mp4": "act_04_golden_galaxy.mp4",
+      "start_sec": 69.0667,
+      "duration_sec": 40.1333,
+      "n_frames": 1204,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 5.5,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 6.97
+        },
+        {
+          "action": "",
+          "local_start": 6.97,
+          "local_end": 14.94
+        },
+        {
+          "action": "",
+          "local_start": 14.94,
+          "local_end": 19.72
+        },
+        {
+          "action": "",
+          "local_start": 19.72,
+          "local_end": 34.64
+        }
+      ]
+    },
+    {
+      "id": "range_sweep",
+      "mp4": "act_05_range_sweep.mp4",
+      "start_sec": 109.2,
+      "duration_sec": 25.5333,
+      "n_frames": 766,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 6.61
+        },
+        {
+          "action": "",
+          "local_start": 6.61,
+          "local_end": 13.58
+        },
+        {
+          "action": "",
+          "local_start": 13.58,
+          "local_end": 17.57
+        },
+        {
+          "action": "",
+          "local_start": 17.57,
+          "local_end": 22.04
+        }
+      ]
+    },
+    {
+      "id": "pencils_and_lucas29",
+      "mp4": "act_06_pencils_lucas29.mp4",
+      "start_sec": 134.7333,
+      "duration_sec": 58.0333,
+      "n_frames": 1741,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 6.5,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 13.66
+        },
+        {
+          "action": "",
+          "local_start": 13.66,
+          "local_end": 28.96
+        },
+        {
+          "action": "",
+          "local_start": 28.96,
+          "local_end": 42.53
+        },
+        {
+          "action": "",
+          "local_start": 42.53,
+          "local_end": 51.53
+        }
+      ]
+    },
+    {
+      "id": "cathedral_3d",
+      "mp4": "act_06b_cathedral_3d.mp4",
+      "start_sec": 192.7667,
+      "duration_sec": 40.0,
+      "n_frames": 1200,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 0.0,
+      "cues": []
+    },
+    {
+      "id": "coda",
+      "mp4": "act_07_coda.mp4",
+      "start_sec": 232.7667,
+      "duration_sec": 13.2333,
+      "n_frames": 397,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 4.0,
+      "cues": [
+        {
+          "action": "",
+          "local_start": 0.0,
+          "local_end": 5.11
+        },
+        {
+          "action": "",
+          "local_start": 5.11,
+          "local_end": 9.23
+        }
+      ]
+    }
+  ]
+}

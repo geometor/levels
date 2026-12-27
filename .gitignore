@@ -35,3 +35,15 @@ resources/**/scans/*.tif
 scratch/
 runs/
 docsrc/_static/social/*.png.sha
+
+# PHOTON Studio Tier 2 / Tier 3 video media (no symlinks; archive via rclone)
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/frames/
+videos/**/test_frames/
+videos/**/segments/
+videos/**/samples/
+videos/**/.tts_cache/
+videos/**/stage.html
+videos/**/*_concat.txt
+videos/**/vendor/

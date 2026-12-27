@@ -1,0 +1,276 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/level3_galaxy/level3_galaxy.wav",
+  "total_duration_sec": 178.91,
+  "segments": [
+    {
+      "index": 0,
+      "bell": "bell:proposition",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Two points. One rule: connect every pair with a line and two circles. Level one yields six points. Fifteen pairs later, Level two holds two hundred and three points. Without asking for it, fifty exact golden sections appear. <long pause>",
+      "start_sec": 0.0,
+      "end_sec": 20.28,
+      "duration_sec": 20.28,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Two points.",
+          "start_sec": 0.0,
+          "end_sec": 1.49,
+          "duration_sec": 1.49
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "One rule: connect every pair with a line and two circles. Level one yields six points.",
+          "start_sec": 1.49,
+          "end_sec": 9.37,
+          "duration_sec": 7.88
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Fifteen pairs later, Level two holds two hundred and three points.",
+          "start_sec": 9.37,
+          "end_sec": 14.64,
+          "duration_sec": 5.27
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Without asking for it, fifty exact golden sections appear. <long pause>",
+          "start_sec": 14.64,
+          "end_sec": 20.28,
+          "duration_sec": 5.64
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:construction",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Apply the same rule once more. Twenty thousand five hundred and three pairs unleash fifty thousand two hundred and eighty-one lines and circles. Over a billion intersections wake inside the plane. <long pause>",
+      "start_sec": 20.28,
+      "end_sec": 36.43,
+      "duration_sec": 16.15,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Apply the same rule once more.",
+          "start_sec": 20.28,
+          "end_sec": 23.41,
+          "duration_sec": 3.13
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Twenty thousand five hundred and three pairs unleash fifty thousand two hundred and eighty-one lines and circles. Over a billion intersections wake inside the plane. <long pause>",
+          "start_sec": 23.41,
+          "end_sec": 36.43,
+          "duration_sec": 13.02
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:insight",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Exact symmetry folds seventeen thousand five hundred sixty-two lines into four thousand four hundred forty-nine orbits. One line at a time, we sweep sixty-seven thousand points with exact arithmetic. Every candidate is proven symbolically. Zero false positives. <long pause>",
+      "start_sec": 36.43,
+      "end_sec": 59.59,
+      "duration_sec": 23.16,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Exact symmetry folds seventeen thousand five hundred sixty-two lines into four thousand four hundred forty-nine orbits.",
+          "start_sec": 36.43,
+          "end_sec": 47.13,
+          "duration_sec": 10.7
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "One line at a time, we sweep sixty-seven thousand points with exact arithmetic.",
+          "start_sec": 47.13,
+          "end_sec": 53.71,
+          "duration_sec": 6.58
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Every candidate is proven symbolically. Zero false positives. <long pause>",
+          "start_sec": 53.71,
+          "end_sec": 59.59,
+          "duration_sec": 5.88
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:insight",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Forty-six and a half million golden sections. Ten point seven million points. Zoom deeper. What looked like mist breaks into individual exact points, suspended in space. <long pause> Not concentrated at the center, but gathered in a luminous halo. Along the hexagonal axes, twenty percent align. And beside them hides a twelve-fold star tilted at seven point seven six degrees. Root three, scaled by powers of phi. <long pause>",
+      "start_sec": 59.59,
+      "end_sec": 94.23,
+      "duration_sec": 34.64,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Forty-six and a half million golden sections. Ten point seven million points.",
+          "start_sec": 59.59,
+          "end_sec": 66.56,
+          "duration_sec": 6.97
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Zoom deeper. What looked like mist breaks into individual exact points, suspended in space. <long pause>",
+          "start_sec": 66.56,
+          "end_sec": 74.53,
+          "duration_sec": 7.97
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Not concentrated at the center, but gathered in a luminous halo.",
+          "start_sec": 74.53,
+          "end_sec": 79.31,
+          "duration_sec": 4.78
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Along the hexagonal axes, twenty percent align. And beside them hides a twelve-fold star tilted at seven point seven six degrees. Root three, scaled by powers of phi. <long pause>",
+          "start_sec": 79.31,
+          "end_sec": 94.23,
+          "duration_sec": 14.92
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:construction",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Now ask a sharper question: where do golden ratios continue in one direction? Five point six million progressive ladders. Raise the length, and the mist dissolves. At thirteen segments, only thirty-two remain. At fourteen, two mirror wings stand alone. <long pause>",
+      "start_sec": 94.23,
+      "end_sec": 116.27,
+      "duration_sec": 22.04,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now ask a sharper question: where do golden ratios continue in one direction?",
+          "start_sec": 94.23,
+          "end_sec": 100.84,
+          "duration_sec": 6.61
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Five point six million progressive ladders. Raise the length, and the mist dissolves.",
+          "start_sec": 100.84,
+          "end_sec": 107.81,
+          "duration_sec": 6.97
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At thirteen segments, only thirty-two remain.",
+          "start_sec": 107.81,
+          "end_sec": 111.8,
+          "duration_sec": 3.99
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At fourteen, two mirror wings stand alone. <long pause>",
+          "start_sec": 111.8,
+          "end_sec": 116.27,
+          "duration_sec": 4.47
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "bell": "bell:proposition",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Behind a long ladder sits a pencil of rays through a single earlier point. All fifteen vertices come from just twenty-four points of Level two. Four rays from D lock four consecutive steps in place. Elsewhere, B projects seven rays; V and W project five each. Slow down, and look closely at the beginning. The smallest segments open gently, one golden step at a time. <long pause> Pull back and drift outward along all fourteen arches. Five hundred twenty-one times from smallest step to largest. <long pause> And across the axis, the exact mirror wing unfolds in symmetry. Both wings span twenty-nine, the seventh Lucas number. <long pause>",
+      "start_sec": 116.27,
+      "end_sec": 169.68,
+      "duration_sec": 53.41,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Behind a long ladder sits a pencil of rays through a single earlier point. All fifteen vertices come from just twenty-four points of Level two.",
+          "start_sec": 116.27,
+          "end_sec": 127.31,
+          "duration_sec": 11.04
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Four rays from D lock four consecutive steps in place. Elsewhere, B projects seven rays; V and W project five each.",
+          "start_sec": 127.31,
+          "end_sec": 139.41,
+          "duration_sec": 12.1
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Slow down, and look closely at the beginning. The smallest segments open gently, one golden step at a time. <long pause>",
+          "start_sec": 139.41,
+          "end_sec": 148.55,
+          "duration_sec": 9.14
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Pull back and drift outward along all fourteen arches. Five hundred twenty-one times from smallest step to largest. <long pause>",
+          "start_sec": 148.55,
+          "end_sec": 158.56,
+          "duration_sec": 10.01
+        },
+        {
+          "index": 4,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "And across the axis, the exact mirror wing unfolds in symmetry. Both wings span twenty-nine, the seventh Lucas number. <long pause>",
+          "start_sec": 158.56,
+          "end_sec": 169.68,
+          "duration_sec": 11.12
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "bell": "bell:context",
+      "style": "speaking with a warm, composed, slightly measured cadence",
+      "text": "Outward, stray golden sections reach past two million units. All of it was sleeping inside two points. <long pause>",
+      "start_sec": 169.68,
+      "end_sec": 178.91,
+      "duration_sec": 9.23,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Outward, stray golden sections reach past two million units.",
+          "start_sec": 169.68,
+          "end_sec": 174.79,
+          "duration_sec": 5.11
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "All of it was sleeping inside two points. <long pause>",
+          "start_sec": 174.79,
+          "end_sec": 178.91,
+          "duration_sec": 4.12
+        }
+      ]
+    }
+  ]
+}

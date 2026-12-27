@@ -22,7 +22,7 @@ Levels
 What Are Levels?
 ================
 
-In classical Euclidean geometry, every straightedge-and-compass construction begins from two seed points separated by unit distance:
+In classical Euclidean geometry, every straightedge-and-compass construction begins from two seed points separated by unit distance (following the iterative constructive hierarchy introduced by **Joel David Hamkins**):
 
 .. math::
 
@@ -83,7 +83,13 @@ Because the number of point pairs grows quadratically as :math:`\binom{|L_n|}{2}
      - —
      - 17,562
      - 32,719
-     - —
+     - **46,534,968** *(5,647,366 ranges)*
+
+Maximum monotonic progressive golden range sequence across levels:
+
+.. math::
+
+   k_{\max}(0) = 0, \qquad k_{\max}(1) = 0, \qquad k_{\max}(2) = 3 \; (k=2:\;14,\; k=3:\;10), \qquad k_{\max}(3) = 14.
 
 Recursive Ancestors
 ===================

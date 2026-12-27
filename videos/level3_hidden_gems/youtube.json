@@ -1,0 +1,58 @@
+{
+  "title": "GEOMETOR Level 3: Hidden Gems (Tangent Rooflines, Polygons, Descartes Kisses)",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "video_file": "level3_hidden_gems_1440p.mp4",
+  "thumbnail_file": "level3_hidden_gems_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "level3_hidden_gems_1440p.mp4",
+    "thumbnail": "level3_hidden_gems_thumb.png",
+    "thumbnail_16x9_png": "level3_hidden_gems_thumb.png"
+  },
+  "duration_sec": 461.9667,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 Dead-On 1:1 Elevation \u2014 Single Range \u2192 16,012 on One Line \u2192 All 5.65M",
+    "1:10 Golden Tangent Rooflines (\u03b1 = 13.655\u00b0) & Vanishing-Apex Cones",
+    "2:04 3D Fly-In Orbit \u2014 Diving Into the 5.65M Tangent Starburst Core",
+    "2:32 Radical Scale Families \u2014 Color by Algebraic Scale",
+    "3:12 Rational Spread Stars & 10-Point Golden Super-Pencil Ring",
+    "4:04 Pentagons & Decagons Awaken \u2014 Seed A (C26) Ancestor DAG",
+    "4:47 Iconic Host Circles \u2014 C0 (24-gon), C13 (15-gon), C26 (10-gon)",
+    "5:31 Exact Descartes 4-Circle Kisses & Soddy Circles",
+    "6:14 All-3-Circle Miracles \u2014 \u221a15 Bullseye & Integer {2, 2, 8}",
+    "6:46 Beyond Phi Proportional Spectrum & Closing Vesica Coda"
+  ],
+  "description": "Narrated draft QHD anthology of hidden exact symbolic discoveries inside GEOMETOR Level 3 (following the iterative constructive levels hierarchy introduced by Joel David Hamkins).\n\nHighlights: Dead-on 1:1 orthographic elevation progression (single k=14 range + 20\u00d7 inset \u2192 16,012 lines on orbit 3265 \u2192 all 5,647,366 rays \u2192 South/East turntable), universal 13.655\u00b0 golden tangent rooflines (sin \u03b1 = \u03c6\u207b\u00b3, spread s = \u03c6\u207b\u2076 = 9 \u2212 4\u221a5) and vanishing-apex cones, 6 radical scale families, 5 D6 rational spread stars carrying 47.27% of all 46,534,968 golden sections on 4.84% of lines, the 10-point golden super-pencil ring and 8 emergent L3 hubs, 96 exact axial pentagons and 4 decagons, iconic host circles C0/C13/C26 (including Euclid IV.16's 15-gon), 8 exact Descartes 4-circle kisses, all-3-circle miracles, and the L2\u2192L3 proportional spectrum.\n\nChapters:\n0:00 Dead-On 1:1 Elevation \u2014 Single Range \u2192 16,012 on One Line \u2192 All 5.65M\n1:10 Golden Tangent Rooflines (\u03b1 = 13.655\u00b0) & Vanishing-Apex Cones\n2:04 3D Fly-In Orbit \u2014 Diving Into the 5.65M Tangent Starburst Core\n2:32 Radical Scale Families \u2014 Color by Algebraic Scale\n3:12 Rational Spread Stars & 10-Point Golden Super-Pencil Ring\n4:04 Pentagons & Decagons Awaken \u2014 Seed A (C26) Ancestor DAG\n4:47 Iconic Host Circles \u2014 C0 (24-gon), C13 (15-gon), C26 (10-gon)\n5:31 Exact Descartes 4-Circle Kisses & Soddy Circles\n6:14 All-3-Circle Miracles \u2014 \u221a15 Bullseye & Integer {2, 2, 8}\n6:46 Beyond Phi Proportional Spectrum & Closing Vesica Coda",
+  "tags": [
+    "GEOMETOR",
+    "golden ratio",
+    "Euclidean geometry",
+    "Descartes circle theorem",
+    "rational trigonometry",
+    "regular polygons",
+    "SymPy",
+    "mathematical visualization"
+  ],
+  "uploads": {
+    "wide_1080p": {
+      "version": 1,
+      "video_id": "eXcjiFD0tf0",
+      "url": "https://youtu.be/eXcjiFD0tf0",
+      "studio_url": "https://studio.youtube.com/video/eXcjiFD0tf0/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy4yODlGNEE0NkRGMEEzMEQy",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-27T17:22:03.980457+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-27T17:34:28.543207+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": []
+  },
+  "version": 1,
+  "privacyStatus": "public"
+}

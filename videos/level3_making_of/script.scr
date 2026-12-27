@@ -1,0 +1,111 @@
+title: Making Of GEOMETOR Level 3 — Exact Symbolic Discovery at Scale
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== the_spark ===
+[bell:proposition]
+[style:resonant]
+
+[screen: HAMKINS_LECTURE]
+say: [sfx:circle] In his Oxford lecture on iterative Euclidean constructions, Joel David Hamkins laid out a deceptively simple hierarchy. <pause> Start with two points, A and B. <pause> Draw their line and two unit circles, and you get six points at level one. <pause> Connect every pair again, and level two jumps to two hundred three. <pause> One more step, and level three explodes to roughly one point seven two billion intersections. <pause>
+
+[screen: L0_TO_L2_GOLDENS]
+say: [sfx:ratio] Building levels zero, one, and two inside GEOMETOR using exact symbolic algebra reveals fifty exact golden sections hiding at level two — thirty-four explicit, with a longest progressive monotonic range of three steps. <pause>
+
+[screen: THE_QUESTION]
+say: [sfx:insight] That spark led to one relentless question. <pause> How do we step across the cliff into level three — over one point seven billion points — without giving up exact symbolic proof? <long pause>
+
+=== why_naive_fails ===
+[bell:construction]
+[style:resonant]
+
+[screen: COMBINATORIAL_CLIFF]
+say: [sfx:segment] Two hundred three points form twenty thousand five hundred three unordered pairs. <pause> Deduplicated in one hundred eleven seconds through a three-dimensional spatial grid, they generate seventeen thousand five hundred sixty-two unique lines and thirty-two thousand seven hundred nineteen unique circles — fifty thousand two hundred eighty-one structures in all. <pause> Cross them pairwise, and you face two point three seven billion intersection slots — one point one eight billion incidences on lines alone, averaging sixty-seven thousand points per line. <pause>
+
+[screen: NAIVE_SYMPY_BLOWUP]
+say: [sfx:point] Materializing every two-dimensional SymPy point with deeply nested square roots would burn roughly eight thousand one hundred eighty CPU hours and fill two terabytes of memory with swollen radical trees. <pause>
+
+[screen: DECOUPLED_INSIGHT]
+say: [sfx:insight] The pivot was realizing that golden sections live strictly on one-dimensional lines. <pause> If we decouple structure generation from intersection scanning, we can sweep one carrier line at a time, throw away ninety-nine percent of the clutter, and prove only what matters. <long pause>
+
+=== symmetry_and_speed ===
+[bell:construction]
+[style:resonant]
+
+[screen: D2_FOLDING]
+say: [sfx:circle] First comes exact symmetry. <pause> The Vesica of A and B possesses exact Klein D two reflection symmetry, folding seventeen thousand five hundred sixty-two lines into four thousand four hundred forty-nine bijective orbits — nearly a fourfold reduction with zero approximation. <pause>
+
+[screen: NUMPY_AND_MP60]
+say: [sfx:segment] Stage one and two of our fast scanner use vectorized NumPy to intersect every circle and line against one orbit carrier in just three point three seconds per orbit. <pause> Any near-tangency or tight point cluster gets escalated immediately to sixty-digit mpmath arithmetic so nothing slips through floating-point cracks. <pause>
+
+[screen: C99_TWO_POINTER]
+say: [sfx:ratio] Stage three hands the sorted one-dimensional coordinate array to a compiled C ninety-nine monotonic two-pointer kernel. <pause> In thirty-six seconds per orbit, it slides across every pair of points, searching a tight window around the golden ratio target in quadratic time. <pause>
+
+[screen: SYMPY_CERTIFICATION]
+say: [sfx:qed] Stage four filters candidates through sixty-digit mpmath at forty-seven seconds per orbit, then certifies every survivor with an exact one-dimensional SymPy zero test at one hundred eight seconds per orbit. <pause> Across all four thousand four hundred forty-nine orbits, that pipeline produced forty-six million five hundred thirty-four thousand nine hundred sixty-eight exact golden sections — and zero false positives. <long pause>
+
+=== tier_b_provenance ===
+[bell:proposition]
+[style:resonant]
+
+[screen: NPZ_SCHEMA]
+say: [sfx:point] Saving two terabytes of expanded symbolic points was impossible, so we invented Tier B provenance. <pause> Across four thousand four hundred forty-nine compressed archive files, ten point six nine million unique golden points — zero point six two percent of level three — take just one hundred forty-eight megabytes on disk. <pause> That is a thirteen thousand five hundred times compression, storing each point purely as an integer triple: structure kind, structure ID, and intersection branch. <pause>
+
+[screen: LAZY_RECONSTRUCTION]
+say: [sfx:qed] Nothing is lost. <pause> Whenever we want to inspect a point, a single lazy reconstruction call resolves those integers back into closed-form SymPy radicals and traces its complete recursive ancestor graph all the way home to seeds A and B, verified to exact zero error. <long pause>
+
+=== cloud_and_storms ===
+[bell:construction]
+[style:resonant]
+
+[screen: EPHEMERAL_LESSON]
+say: [sfx:segment] Taking this computation to the cloud came with hard-won lessons. <pause> Early on, an overnight job ended at its billing cap on an ephemeral container disk — wiping ten dollars and twenty-five cents of progress. <pause> From that night forward, every multi-hour run writes to persistent storage: a data-center-agnostic Runpod Global Volume with shard-isolated directories. <pause>
+
+[screen: EPYC_AFFINITY]
+say: [sfx:ratio] Next, we caught a subtle hardware trap. <pause> On AMD EPYC hosts, Python's CPU count reported all one hundred twenty-eight host threads inside an eight-vCPU container. <pause> Reading the Linux scheduling affinity mask fixed worker sizing instantly so our pods never thrashed. <pause>
+
+[screen: STORM_PROOF_SHARDS]
+say: [sfx:insight] With four eight-vCPU shards running in parallel — thirty-two cores total — each pod flushed checkpoints continuously and terminated itself automatically when done. <pause> Even as severe Pacific Northwest winter storms knocked out power at home, the cloud fleet finished cleanly in about eight hours wall time and two hundred forty point seven CPU hours — with twenty-one dollars of credit still remaining and zero idle spend. <long pause>
+
+=== six_lenses ===
+[bell:proposition]
+[style:resonant]
+
+[screen: LENS_DIRECTIONALITY]
+say: [sfx:point] Collecting forty-six million exact sections is only half the story. <pause> To find hidden structure inside that sea of data, we looked through six distinct analytical lenses. <pause> First, directionality: stripping out alternating zigzags dissolved eighteen point six four quadrillion tangled paths into five point six five million unbranched monotonic ladders — instantly exposing the twin fourteen-step Lucas twenty-nine wings on orbit three thousand two hundred sixty-five. <pause>
+
+[screen: LENS_SPREADS_STARS]
+say: [sfx:ratio] Second, slope and rational spread. <pause> Binning carrier lines by exact angle uncovered a razor spike at plus and minus seven point seven six one degrees — the one hundred fifty line twelve-fold twisted star carrying nearly sixteen percent of all sections on less than one percent of the lines. <pause> Grouping by rational spread revealed five hexagonal stars holding forty-seven percent of level three on under five percent of its lines. <pause>
+
+[screen: LENS_SCALES_PENCILS]
+say: [sfx:equal] Third and fourth, algebraic scale cosets and provenance filtering. <pause> Factoring base lengths modulo powers of phi separated six radical scale families, with hexagonal root three dominating. <pause> Golden-weighted incidence exposed the ten-point super-pencil ring led by hubs V and W, while filtering strictly for three-circle intersections isolated the concentric root fifteen bullseye and the integer two-two-eight lock. <pause>
+
+[screen: LENS_SIGNATURES_NULL]
+say: [sfx:insight] Fifth, vectorized signatures and null controls. <pause> Scanning one point two megabytes of structure signatures found ninety-six pentagons, four decagons, Euclid's fifteen-gon on circle thirteen, and eight exact Descartes four-circle kisses. <pause> On the horizontal axis, three impossible null controls — the plastic constant, supergold, and pi over two — stayed flat at two to six accidental hits, proving fifty-three exact Gauss seventeen-gon ratios stand ten times above noise while ruling out near-miss heptagons and pi. <pause>
+
+[screen: LENS_3D_ELEVATION]
+say: [sfx:qed] Sixth, lifting into three dimensions. <pause> Raising semicircular arches perpendicularly above each ladder revealed a universal straight tangent roofline climbing at thirteen point six five five degrees — exact arcsine of phi to the minus three. <pause> Distilling all five point six five million ladders into twenty-four megabytes of rays exposed the sixteen thousand twelve line diamond truss, dead-on orthographic elevations, and cone hubs concentrating over two thousand five hundred rays at V and W. <long pause>
+
+=== native_vision ===
+[bell:construction]
+[style:resonant]
+
+[screen: ZERO_MATPLOTLIB_HDR]
+say: [sfx:circle] To see structures this dense without distortion, we left Matplotlib behind. <pause> Compiled C kernels accumulate millions of lines and ten point six nine million points straight into linear floating-point HDR buffers, mapped smoothly with logarithmic luminance at native two thousand five hundred sixty by one thousand four hundred forty resolution. <pause>
+
+[screen: DOMINANT_HUE_FIX]
+say: [sfx:equal] Where millions of colored rays overlap, naive additive RGB bleaches straight to white. <pause> Switching to dominant-hue max-luminance compositing preserves vivid radical scale and depth chroma right through the blazing galactic core. <pause>
+
+[screen: ORTHO_AND_WEBGL]
+say: [sfx:insight] True one-to-one orthographic elevations lock geometry to exact architectural scale, while our interactive WebGL cathedral file — under one point five megabytes — lets anyone orbit, slice, and inspect the tangent skeleton directly in a browser. <long pause>
+
+=== epilogue_reproducibility ===
+[bell:qed]
+[style:resonant]
+
+[screen: SCORECARD_METHOD]
+say: [sfx:equal] That is the full recipe behind level three. <pause> Forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections. <pause> Zero false positives. <pause> One hundred forty-eight megabytes of exact symbolic provenance. <pause> Two hundred forty point seven CPU hours. <pause> Every figure reproducible, traceable, and grounded in exact proof. <pause>
+
+[screen: LEVEL4_AND_VESICA]
+say: [sfx:qed] Ahead lies level four — roughly ten to the eighteenth intersections, an astronomical horizon waiting for new algebra. <pause> Yet every star, pentagon, diamond truss, and cathedral we saw in level three grew from just two starting points and two circles: the Vesica of A and B. <long pause>

@@ -1,0 +1,221 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 19807,
+  "total_duration_sec": 660.2333,
+  "acts": [
+    {
+      "id": "the_spark",
+      "mp4": "act_01_the_spark.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 68.4333,
+      "n_frames": 2053,
+      "lead_in_sec": 1.2,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "HAMKINS_LECTURE",
+          "local_start": 1.2,
+          "local_end": 31.82
+        },
+        {
+          "action": "L0_TO_L2_GOLDENS",
+          "local_start": 31.82,
+          "local_end": 51.0
+        },
+        {
+          "action": "THE_QUESTION",
+          "local_start": 51.0,
+          "local_end": 65.93
+        }
+      ]
+    },
+    {
+      "id": "why_naive_fails",
+      "mp4": "act_02_why_naive_fails.mp4",
+      "start_sec": 68.4333,
+      "duration_sec": 75.0333,
+      "n_frames": 2251,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "COMBINATORIAL_CLIFF",
+          "local_start": 0.6,
+          "local_end": 37.64
+        },
+        {
+          "action": "NAIVE_SYMPY_BLOWUP",
+          "local_start": 37.64,
+          "local_end": 52.59
+        },
+        {
+          "action": "DECOUPLED_INSIGHT",
+          "local_start": 52.59,
+          "local_end": 72.54
+        }
+      ]
+    },
+    {
+      "id": "symmetry_and_speed",
+      "mp4": "act_03_symmetry_and_speed.mp4",
+      "start_sec": 143.4667,
+      "duration_sec": 95.4667,
+      "n_frames": 2864,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 2.8,
+      "cues": [
+        {
+          "action": "D2_FOLDING",
+          "local_start": 0.6,
+          "local_end": 21.72
+        },
+        {
+          "action": "NUMPY_AND_MP60",
+          "local_start": 21.72,
+          "local_end": 43.99
+        },
+        {
+          "action": "C99_TWO_POINTER",
+          "local_start": 43.99,
+          "local_end": 61.65
+        },
+        {
+          "action": "SYMPY_CERTIFICATION",
+          "local_start": 61.65,
+          "local_end": 92.66
+        }
+      ]
+    },
+    {
+      "id": "tier_b_provenance",
+      "mp4": "act_04_tier_b_provenance.mp4",
+      "start_sec": 238.9333,
+      "duration_sec": 56.1667,
+      "n_frames": 1685,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "NPZ_SCHEMA",
+          "local_start": 0.6,
+          "local_end": 34.26
+        },
+        {
+          "action": "LAZY_RECONSTRUCTION",
+          "local_start": 34.26,
+          "local_end": 53.67
+        }
+      ]
+    },
+    {
+      "id": "cloud_and_storms",
+      "mp4": "act_05_cloud_and_storms.mp4",
+      "start_sec": 295.1,
+      "duration_sec": 76.8333,
+      "n_frames": 2305,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "EPHEMERAL_LESSON",
+          "local_start": 0.6,
+          "local_end": 24.1
+        },
+        {
+          "action": "EPYC_AFFINITY",
+          "local_start": 24.1,
+          "local_end": 45.33
+        },
+        {
+          "action": "STORM_PROOF_SHARDS",
+          "local_start": 45.33,
+          "local_end": 74.34
+        }
+      ]
+    },
+    {
+      "id": "six_lenses",
+      "mp4": "act_06_six_lenses.mp4",
+      "start_sec": 371.9333,
+      "duration_sec": 172.6333,
+      "n_frames": 5179,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 3.0,
+      "cues": [
+        {
+          "action": "LENS_DIRECTIONALITY",
+          "local_start": 0.6,
+          "local_end": 36.35
+        },
+        {
+          "action": "LENS_SPREADS_STARS",
+          "local_start": 36.35,
+          "local_end": 68.02
+        },
+        {
+          "action": "LENS_SCALES_PENCILS",
+          "local_start": 68.02,
+          "local_end": 97.83
+        },
+        {
+          "action": "LENS_SIGNATURES_NULL",
+          "local_start": 97.83,
+          "local_end": 136.03
+        },
+        {
+          "action": "LENS_3D_ELEVATION",
+          "local_start": 136.03,
+          "local_end": 169.62
+        }
+      ]
+    },
+    {
+      "id": "native_vision",
+      "mp4": "act_07_native_vision.mp4",
+      "start_sec": 544.5667,
+      "duration_sec": 63.7,
+      "n_frames": 1911,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "ZERO_MATPLOTLIB_HDR",
+          "local_start": 0.6,
+          "local_end": 24.59
+        },
+        {
+          "action": "DOMINANT_HUE_FIX",
+          "local_start": 24.59,
+          "local_end": 43.01
+        },
+        {
+          "action": "ORTHO_AND_WEBGL",
+          "local_start": 43.01,
+          "local_end": 61.21
+        }
+      ]
+    },
+    {
+      "id": "epilogue_reproducibility",
+      "mp4": "act_08_epilogue.mp4",
+      "start_sec": 608.2667,
+      "duration_sec": 51.9667,
+      "n_frames": 1559,
+      "lead_in_sec": 0.6,
+      "tail_pad_sec": 4.2,
+      "cues": [
+        {
+          "action": "SCORECARD_METHOD",
+          "local_start": 0.6,
+          "local_end": 25.51
+        },
+        {
+          "action": "LEVEL4_AND_VESICA",
+          "local_start": 25.51,
+          "local_end": 47.78
+        }
+      ]
+    }
+  ]
+}

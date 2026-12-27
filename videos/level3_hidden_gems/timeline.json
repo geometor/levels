@@ -1,0 +1,277 @@
+{
+  "fps": 30,
+  "total_frames": 13859,
+  "total_duration_sec": 461.9667,
+  "sample_rate": 48000,
+  "acts": [
+    {
+      "id": "elevation_proof",
+      "mp4": "act_00_elevation_proof.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 70.3333,
+      "n_frames": 2110,
+      "lead_in_sec": 1.2,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "SINGLE_RANGE",
+          "local_start": 1.2,
+          "local_end": 16.85
+        },
+        {
+          "action": "TANGENT_PROOF",
+          "local_start": 16.85,
+          "local_end": 33.56
+        },
+        {
+          "action": "SINGLE_LINE_16012",
+          "local_start": 33.56,
+          "local_end": 49.78
+        },
+        {
+          "action": "ALL_565M_ELEVATION",
+          "local_start": 49.78,
+          "local_end": 66.84
+        }
+      ]
+    },
+    {
+      "id": "tangent_rooflines",
+      "mp4": "act_01_tangent_rooflines.mp4",
+      "start_sec": 70.3333,
+      "duration_sec": 53.9333,
+      "n_frames": 1618,
+      "lead_in_sec": 1.5,
+      "tail_pad_sec": 3.8667,
+      "cues": [
+        {
+          "action": "ROOFLINES_OPEN",
+          "local_start": 1.5,
+          "local_end": 9.27
+        },
+        {
+          "action": "V_GABLE_RAY",
+          "local_start": 9.27,
+          "local_end": 34.97
+        },
+        {
+          "action": "APEX_CONES",
+          "local_start": 34.97,
+          "local_end": 43.22
+        },
+        {
+          "action": "PURE_SKELETON",
+          "local_start": 43.22,
+          "local_end": 50.06
+        }
+      ]
+    },
+    {
+      "id": "rooflines_flyin",
+      "mp4": "act_01b_rooflines_flyin.mp4",
+      "start_sec": 124.2667,
+      "duration_sec": 28.0,
+      "n_frames": 840,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 0.0,
+      "cues": []
+    },
+    {
+      "id": "scale_families",
+      "mp4": "act_02_scale_families.mp4",
+      "start_sec": 152.2667,
+      "duration_sec": 39.3667,
+      "n_frames": 1181,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 3.0,
+      "cues": [
+        {
+          "action": "SCALE_INTRO",
+          "local_start": 0.0,
+          "local_end": 8.97
+        },
+        {
+          "action": "HEX_ROOT3",
+          "local_start": 8.97,
+          "local_end": 15.03
+        },
+        {
+          "action": "RADICAL_SWEEP",
+          "local_start": 15.03,
+          "local_end": 28.3
+        },
+        {
+          "action": "CHROMATIC_ATLAS",
+          "local_start": 28.3,
+          "local_end": 36.37
+        }
+      ]
+    },
+    {
+      "id": "spreads_pencils",
+      "mp4": "act_03_spreads_pencils.mp4",
+      "start_sec": 191.6333,
+      "duration_sec": 52.3333,
+      "n_frames": 1570,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "SPREAD_STARS",
+          "local_start": 0.0,
+          "local_end": 18.85
+        },
+        {
+          "action": "TWISTED_AND_SPLIT",
+          "local_start": 18.85,
+          "local_end": 35.67
+        },
+        {
+          "action": "PENCIL_RING",
+          "local_start": 35.67,
+          "local_end": 43.77
+        },
+        {
+          "action": "EMERGENT_HUBS",
+          "local_start": 43.77,
+          "local_end": 48.83
+        }
+      ]
+    },
+    {
+      "id": "pentagons",
+      "mp4": "act_04_pentagons.mp4",
+      "start_sec": 243.9667,
+      "duration_sec": 43.3,
+      "n_frames": 1299,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "L2_CEILING",
+          "local_start": 0.0,
+          "local_end": 10.58
+        },
+        {
+          "action": "NINETY_SIX_BLOOM",
+          "local_start": 10.58,
+          "local_end": 20.97
+        },
+        {
+          "action": "SEED_A_DAG",
+          "local_start": 20.97,
+          "local_end": 36.24
+        },
+        {
+          "action": "PENTAGRAM_LOCK",
+          "local_start": 36.24,
+          "local_end": 40.8
+        }
+      ]
+    },
+    {
+      "id": "iconic_circles",
+      "mp4": "act_05_iconic_circles.mp4",
+      "start_sec": 287.2667,
+      "duration_sec": 44.0667,
+      "n_frames": 1322,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "HOST_C0_24",
+          "local_start": 0.0,
+          "local_end": 17.38
+        },
+        {
+          "action": "HOST_C13_15",
+          "local_start": 17.38,
+          "local_end": 31.39
+        },
+        {
+          "action": "HOST_C26_10",
+          "local_start": 31.39,
+          "local_end": 41.55
+        }
+      ]
+    },
+    {
+      "id": "descartes_soddy",
+      "mp4": "act_06_descartes_soddy.mp4",
+      "start_sec": 331.3333,
+      "duration_sec": 42.5333,
+      "n_frames": 1276,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "KISS_ZERO",
+          "local_start": 0.0,
+          "local_end": 5.75
+        },
+        {
+          "action": "EIGHT_QUADS",
+          "local_start": 5.75,
+          "local_end": 21.57
+        },
+        {
+          "action": "SEED_B_DAG",
+          "local_start": 21.57,
+          "local_end": 30.98
+        },
+        {
+          "action": "DESCARTES_LAW",
+          "local_start": 30.98,
+          "local_end": 40.05
+        }
+      ]
+    },
+    {
+      "id": "mystery_circles",
+      "mp4": "act_07_mystery_circles.mp4",
+      "start_sec": 373.8667,
+      "duration_sec": 32.3667,
+      "n_frames": 971,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 2.5,
+      "cues": [
+        {
+          "action": "BULLSEYE_15",
+          "local_start": 0.0,
+          "local_end": 18.9
+        },
+        {
+          "action": "INTEGER_LOCK",
+          "local_start": 18.9,
+          "local_end": 29.87
+        }
+      ]
+    },
+    {
+      "id": "beyond_phi_coda",
+      "mp4": "act_08_beyond_phi_coda.mp4",
+      "start_sec": 406.2333,
+      "duration_sec": 55.7333,
+      "n_frames": 1672,
+      "lead_in_sec": 0.0,
+      "tail_pad_sec": 4.5,
+      "cues": [
+        {
+          "action": "SPECTRUM_BARS",
+          "local_start": 0.0,
+          "local_end": 17.56
+        },
+        {
+          "action": "GAUSS_17_AND_NEARMISS",
+          "local_start": 17.56,
+          "local_end": 37.28
+        },
+        {
+          "action": "PHI_REIGNS_CODA",
+          "local_start": 37.28,
+          "local_end": 51.22
+        }
+      ]
+    }
+  ]
+}
