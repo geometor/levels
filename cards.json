@@ -710,6 +710,275 @@
         ]
       }
     },
+    "log/26.362-010000/index": {
+      "id": "log/26.362-010000/index",
+      "docname": "log/26.362-010000/index",
+      "type": "log",
+      "title": "Topic 1 — Level 3 Derivative Sieve & Minimal Golden Basis (φ-Free Births)",
+      "url": "https://geometor.github.io/levels/log/26.362-010000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Built and executed demos/analyze_l3_derivative_sieve.py across all 4,449 D_2 orbits (46,534,968 exact golden sections) and cached results in runs/runpod_l3_waves/l3_derivative_sieve_summary.json (13.83 s).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_derivative_sieve_primitives.svg",
+      "image_alt": "6-layer golden section derivative sieve waterfall and SymPy-certified minimal primitives",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-010000",
+        "tags": [
+          "derivative-sieve",
+          "golden-basis",
+          "phi-free",
+          "thales-strips",
+          "pencils",
+          "sympy"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-020000/index": {
+      "id": "log/26.362-020000/index",
+      "docname": "log/26.362-020000/index",
+      "type": "log",
+      "title": "Topic 2 — Square-Free Prime Awakening Zoo (√p Census) & Exact Gauss 17-gon Proof",
+      "url": "https://geometor.github.io/levels/log/26.362-020000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_l3_prime_zoo_17gon.py (32.85 s) across L0, L1, L2 and all 50,281 Level 3 structures, caching results in runs/runpod_l3_waves/l3_prime_zoo_17gon_summary.json.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_prime_zoo_17gon.svg",
+      "image_alt": "Prime awakening census across L0 to L3 and sqrt(17) circle constellation",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-020000",
+        "tags": [
+          "prime-zoo",
+          "square-free",
+          "gauss-17gon",
+          "sqrt17",
+          "sympy"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-030000/index": {
+      "id": "log/26.362-030000/index",
+      "docname": "log/26.362-030000/index",
+      "type": "log",
+      "title": "Topic 3 — Exact Proofs: 12-Fold Twisted Star (±7.761°) & k_max(3) = 14 Seal (QED)",
+      "url": "https://geometor.github.io/levels/log/26.362-030000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/prove_l3_twisted_star_and_k14.py (1.66 s) to establish exact generator signatures for the 12-Fold Twisted Golden Star and a complete boundary obstruction proof sealing k_max(3) = 14 on orbit 3265 (cached in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_twisted_star_k14_proofs.svg",
+      "image_alt": "Exact algebraic proof summary for 12-Fold Twisted Star generators and orbit 3265 boundary obstruction",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-030000",
+        "tags": [
+          "twisted-star",
+          "lucas-29",
+          "k14",
+          "boundary-obstruction",
+          "sympy"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "proof"
+        ]
+      }
+    },
+    "log/26.362-040000/index": {
+      "id": "log/26.362-040000/index",
+      "docname": "log/26.362-040000/index",
+      "type": "log",
+      "title": "Topic 4 — Exact Tangency Networks: Apollonian K₄ & Steiner/Pappus Chains (38,049)",
+      "url": "https://geometor.github.io/levels/log/26.362-040000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_l3_tangency_networks.py (50.32 s) across all 32,719 Level 3 circles (535.2M pairwise circle checks, exact tolerance 1e-9), caching results in runs/runpod_l3_waves/l3_tangency_networks_summary.json.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_tangency_networks.svg",
+      "image_alt": "Level 3 circle tangency graph, Apollonian K4 clique, and richest annulus chain",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-040000",
+        "tags": [
+          "tangency-networks",
+          "descartes",
+          "apollonian",
+          "steiner-chains",
+          "pappus-chains"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-050000/index": {
+      "id": "log/26.362-050000/index",
+      "docname": "log/26.362-050000/index",
+      "type": "log",
+      "title": "Topic 5 — 3D Aerial Intersections of the Golden Tangent Rooflines (z > 0)",
+      "url": "https://geometor.github.io/levels/log/26.362-050000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_l3_3d_aerial_nodes.py (5.40 s) over the D_2-expanded elite tangent rooflines from all_tangent_rays.npz (k ≥ 11: 798 rays; k ≥ 9: 11,666 rays), testing exact 3D skew crossings strictly above the plane (d_skew < 1e-5…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_3d_aerial_nodes.svg",
+      "image_alt": "Plan and South Elevation views of floating 3D aerial ray-ray intersections above z = 0",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-050000",
+        "tags": [
+          "aerial-intersections",
+          "3d",
+          "tangent-rooflines",
+          "crystal-nodes"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-060000/index": {
+      "id": "log/26.362-060000/index",
+      "docname": "log/26.362-060000/index",
+      "type": "log",
+      "title": "Topic 6 — Conic Envelopes & Projective Polar Duality of All 17,562 L3 Lines",
+      "url": "https://geometor.github.io/levels/log/26.362-060000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_l3_envelopes_and_duality.py (1.50 s), applying the exact unit-circle polar duality ax + by + c = 0 \\mapsto P^ = (-a/c, -b/c) to all non-origin Level 3 lines (|c| > 1e-9) and rendering a native 2000×2000…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_polar_dual_hdr.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_polar_dual_hdr_thumb_98332070ba.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_polar_dual_hdr_hero_dce14b7067.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
+      "image_alt": "2000x2000 golden-weighted HDR unit-circle polar dual of all 17,562 Level 3 lines",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-060000",
+        "tags": [
+          "polar-duality",
+          "conic-envelopes",
+          "hdr",
+          "unit-circle",
+          "ellipses"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-070000/index": {
+      "id": "log/26.362-070000/index",
+      "docname": "log/26.362-070000/index",
+      "type": "log",
+      "title": "Topic 7 — Exact Harmonic Bundles ((A,C;B,D) = −1) & Concentric Polygon Towers",
+      "url": "https://geometor.github.io/levels/log/26.362-070000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_l3_harmonics_and_towers.py (4.87 s), pairing a cross-ratio -1 harmonic quadruple scan across all 10 Level-2 lines and Level-3 axial cores with Concentric Regular Polygon Towers aggregated from Topic 8’s cached…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_harmonics_towers.svg",
+      "image_alt": "Exact harmonic bundle counts and top concentric regular polygon towers",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-070000",
+        "tags": [
+          "harmonic-bundles",
+          "cross-ratio",
+          "concentric-towers",
+          "regular-polygons",
+          "sympy"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-080000/index": {
+      "id": "log/26.362-080000/index",
+      "docname": "log/26.362-080000/index",
+      "type": "log",
+      "title": "Topic 8 — Complete Regular Polygons Census: Levels 0, 1, 2 & 3 (Free + Inscribed)",
+      "url": "https://geometor.github.io/levels/log/26.362-080000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_regular_polygons_all_levels.py (71.90 s) — running an exhaustive point-set enumeration (both free-standing and circle-inscribed) on L0 (2 pts), L1 (6 pts), and L2 (203 pts), plus an inscribed host-circle scan across…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l2_regular_polygons_showcase.svg",
+      "image_alt": "Visual showcase of all 4 equilateral triangles in Level 1 and complete Level 2 regular polygons",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-080000",
+        "tags": [
+          "regular-polygons",
+          "level-1",
+          "level-2",
+          "level-3",
+          "equilateral",
+          "pentagon",
+          "pentadecagon"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
+    "log/26.362-090000/index": {
+      "id": "log/26.362-090000/index",
+      "docname": "log/26.362-090000/index",
+      "type": "log",
+      "title": "Topic 9 — Right Triangles & Triple Relations Across Levels 1, 2 & 3",
+      "url": "https://geometor.github.io/levels/log/26.362-090000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Executed demos/analyze_right_triangles_triples.py (1.25 s) to ask which exact right triangles and classic Pythagorean/Kepler triples appear in Levels 1, 2, and 3 (classified by exact rational spread s = \\min(Q_1, Q_2)/Q_3).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/right_triangles_triples_atlas.svg",
+      "image_alt": "Exhaustive L1 and L2 right-triangle census and Level 3 spread awakening table",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.362-090000",
+        "tags": [
+          "right-triangles",
+          "pythagorean-triples",
+          "kepler",
+          "spreads",
+          "thales"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "analysis"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",

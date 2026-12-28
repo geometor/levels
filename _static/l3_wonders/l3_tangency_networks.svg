@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 900" width="1480" height="900" font-family="DejaVu Sans, sans-serif">
+<rect width="1480" height="900" fill="#070b14"/>
+<text x="44" y="48" fill="#f8f9fa" font-size="26" font-weight="bold">Level 3 Exact Tangency Networks: Descartes, Apollonian &amp; Steiner/Pappus Chains</text>
+<text x="44" y="76" fill="#94a3b8" font-size="14">Full pairwise scan of 32,719 circles (535.2M pairs) for exact external and internal mutual tangencies</text>
+<line x1="44" y1="92" x2="1436" y2="92" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="44" y="114" width="600" height="742" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="68" y="146" fill="#4cc9f0" font-size="15" font-weight="bold">I. EXACT TANGENCY GRAPH CENSUS  (32,719 CIRCLES)</text>
+<text x="68" y="196" fill="#cbd5e1" font-size="13">External kiss edges (d = r₁+r₂)</text>
+<text x="580" y="196" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">11,211</text>
+<text x="68" y="234" fill="#cbd5e1" font-size="13">Internal kiss edges (d = |r₁−r₂|)</text>
+<text x="580" y="234" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">26,838</text>
+<text x="68" y="272" fill="#cbd5e1" font-size="13">Total tangency edges</text>
+<text x="580" y="272" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">38,049</text>
+<text x="68" y="310" fill="#cbd5e1" font-size="13">Circles with ≥1 exact kiss</text>
+<text x="580" y="310" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">7,877</text>
+<text x="68" y="348" fill="#cbd5e1" font-size="13">External-only Descartes K₄</text>
+<text x="580" y="348" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">8</text>
+<text x="68" y="386" fill="#cbd5e1" font-size="13">Apollonian mixed K₄ (1 encloses 3)</text>
+<text x="580" y="386" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">36</text>
+<text x="68" y="424" fill="#cbd5e1" font-size="13">Nested pairs with ≥3 tangent beads</text>
+<text x="580" y="424" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">60</text>
+<text x="68" y="462" fill="#cbd5e1" font-size="13">Closed Steiner/Pappus rings found</text>
+<text x="580" y="462" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">0</text>
+<text x="68" y="500" fill="#cbd5e1" font-size="13">Max tangent beads in one annulus</text>
+<text x="580" y="500" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">4</text>
+<text x="68" y="538" fill="#cbd5e1" font-size="13">SymPy zero_test on hero kiss</text>
+<text x="580" y="538" text-anchor="end" fill="#ffd166" font-size="14" font-weight="bold">EXACT PASS</text>
+<text x="68" y="582" fill="#00f5d4" font-size="14" font-weight="bold">TOP KISS-DEGREE HUB CIRCLES</text>
+<text x="68" y="626" fill="#e2e8f0" font-size="12">C6  (r=1.000, ext=65, int=99)</text>
+<text x="580" y="626" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">164 kisses</text>
+<text x="68" y="654" fill="#e2e8f0" font-size="12">C5  (r=1.000, ext=65, int=99)</text>
+<text x="580" y="654" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">164 kisses</text>
+<text x="68" y="682" fill="#e2e8f0" font-size="12">C9  (r=1.000, ext=74, int=86)</text>
+<text x="580" y="682" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">160 kisses</text>
+<text x="68" y="710" fill="#e2e8f0" font-size="12">C2  (r=1.000, ext=74, int=86)</text>
+<text x="580" y="710" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">160 kisses</text>
+<text x="68" y="738" fill="#e2e8f0" font-size="12">C14  (r=1.732, ext=38, int=116)</text>
+<text x="580" y="738" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">154 kisses</text>
+<text x="68" y="766" fill="#e2e8f0" font-size="12">C13  (r=1.732, ext=38, int=116)</text>
+<text x="580" y="766" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">154 kisses</text>
+<text x="68" y="794" fill="#e2e8f0" font-size="12">C8  (r=2.000, ext=34, int=96)</text>
+<text x="580" y="794" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">130 kisses</text>
+<text x="68" y="822" fill="#e2e8f0" font-size="12">C4  (r=2.000, ext=34, int=96)</text>
+<text x="580" y="822" text-anchor="end" fill="#00f5d4" font-size="12" font-weight="bold">130 kisses</text>
+<rect x="668" y="114" width="768" height="360" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="690" y="144" fill="#ffd166" font-size="14" font-weight="bold">II. HERO APOLLONIAN / DESCARTES K₄  [4347, 14, 1000, 1090]</text>
+<clipPath id="apoll_clip"><rect x="686" y="158" width="732" height="298"/></clipPath>
+<g clip-path="url(#apoll_clip)">
+<rect x="686" y="158" width="732" height="298" fill="#060911" rx="6"/>
+<circle cx="1052.00" cy="307.00" r="129.57" fill="none" stroke="#ff4dff" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1017.28" cy="246.87" r="60.13" fill="none" stroke="#ffd166" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1121.43" cy="307.00" r="60.13" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1017.28" cy="367.13" r="60.13" fill="none" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.9"/>
+</g>
+<rect x="668" y="496" width="768" height="360" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="690" y="526" fill="#ffd166" font-size="14" font-weight="bold">III. ANNULUS (C1931 / C1929) — 4 TANGENT BEADS</text>
+<clipPath id="chain_clip"><rect x="686" y="540" width="732" height="298"/></clipPath>
+<g clip-path="url(#chain_clip)">
+<rect x="686" y="540" width="732" height="298" fill="#060911" rx="6"/>
+<circle cx="1052.00" cy="689.00" r="129.57" fill="none" stroke="#ff4dff" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="991.87" cy="793.15" r="9.30" fill="none" stroke="#ffd166" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1010.95" cy="800.19" r="11.03" fill="none" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1067.64" cy="702.00" r="109.23" fill="none" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="991.87" cy="723.72" r="60.13" fill="none" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.9"/>
+<circle cx="1052.00" cy="758.43" r="60.13" fill="none" stroke="#00f5d4" stroke-width="2" stroke-opacity="0.9"/>
+</g>
+</svg>

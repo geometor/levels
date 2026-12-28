@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 760" width="1480" height="760" font-family="DejaVu Sans, sans-serif">
+<rect width="1480" height="760" fill="#070b14"/>
+<text x="44" y="48" fill="#f8f9fa" font-size="26" font-weight="bold">Conic Envelopes &amp; Projective Polar Duality (Level 3)</text>
+<text x="44" y="76" fill="#94a3b8" font-size="14">Mapping ax + by + c = 0 ↦ P* = (−a/c, −b/c) turns concurrent pencils into straight lines and tangent caustics into smooth dual curves</text>
+<line x1="44" y1="92" x2="1436" y2="92" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="44" y="114" width="690" height="606" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="68" y="146" fill="#00f5d4" font-size="15" font-weight="bold">I. TOP CIRCULAR ENVELOPES  (x² + y² = R², TANGENT LINES)</text>
+<text x="68" y="198" fill="#e2e8f0" font-size="13">R = 0.433013  (emergent)</text>
+<rect x="330" y="184" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="184" width="320.0" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="198" fill="#ffd166" font-size="12" font-weight="bold">18</text>
+<text x="68" y="240" fill="#e2e8f0" font-size="13">R = 0.494650  (emergent)</text>
+<rect x="330" y="226" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="226" width="284.4" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="240" fill="#ffd166" font-size="12" font-weight="bold">16</text>
+<text x="68" y="282" fill="#e2e8f0" font-size="13">R = 0.072949  (emergent)</text>
+<rect x="330" y="268" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="268" width="284.4" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="282" fill="#ffd166" font-size="12" font-weight="bold">16</text>
+<text x="68" y="324" fill="#e2e8f0" font-size="13">R = 0.750000  (emergent)</text>
+<rect x="330" y="310" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="310" width="248.9" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="324" fill="#ffd166" font-size="12" font-weight="bold">14</text>
+<text x="68" y="366" fill="#e2e8f0" font-size="13">R = 0.250000  (emergent)</text>
+<rect x="330" y="352" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="352" width="248.9" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="366" fill="#ffd166" font-size="12" font-weight="bold">14</text>
+<text x="68" y="408" fill="#e2e8f0" font-size="13">R = 1.561249  (emergent)</text>
+<rect x="330" y="394" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="394" width="248.9" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="408" fill="#ffd166" font-size="12" font-weight="bold">14</text>
+<text x="68" y="450" fill="#e2e8f0" font-size="13">R = 1.299038  (emergent)</text>
+<rect x="330" y="436" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="436" width="213.3" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="450" fill="#ffd166" font-size="12" font-weight="bold">12</text>
+<text x="68" y="492" fill="#e2e8f0" font-size="13">R = 0.836516  (emergent)</text>
+<rect x="330" y="478" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="478" width="213.3" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="492" fill="#ffd166" font-size="12" font-weight="bold">12</text>
+<text x="68" y="534" fill="#e2e8f0" font-size="13">R = 0.224144  (emergent)</text>
+<rect x="330" y="520" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="520" width="213.3" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="534" fill="#ffd166" font-size="12" font-weight="bold">12</text>
+<text x="68" y="576" fill="#e2e8f0" font-size="13">R = 0.710860  (emergent)</text>
+<rect x="330" y="562" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="562" width="213.3" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="576" fill="#ffd166" font-size="12" font-weight="bold">12</text>
+<text x="68" y="618" fill="#e2e8f0" font-size="13">R = 0.862947  (emergent)</text>
+<rect x="330" y="604" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="604" width="213.3" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="618" fill="#ffd166" font-size="12" font-weight="bold">12</text>
+<text x="68" y="660" fill="#e2e8f0" font-size="13">R = 0.957427  (emergent)</text>
+<rect x="330" y="646" width="320" height="18" rx="4" fill="#162033"/>
+<rect x="330" y="646" width="177.8" height="18" rx="4" fill="#00f5d4"/>
+<text x="664" y="660" fill="#ffd166" font-size="12" font-weight="bold">10</text>
+<rect x="756" y="114" width="680" height="606" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="780" y="146" fill="#ffd166" font-size="15" font-weight="bold">II. DUAL CONSTELLATION &amp; PRIMAL PENCIL MAP</text>
+<text x="780" y="204" fill="#cbd5e1" font-size="13">Non-origin lines dualized (|c| &gt; 1e-9)</text>
+<text x="1406" y="204" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">17,474</text>
+<text x="780" y="250" fill="#cbd5e1" font-size="13">Lines through origin (dual at ∞)</text>
+<text x="1406" y="250" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">88</text>
+<text x="780" y="296" fill="#cbd5e1" font-size="13">Unique concentric tangent radii R</text>
+<text x="1406" y="296" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">4,278</text>
+<text x="780" y="342" fill="#cbd5e1" font-size="13">Radii with ≥24 tangent lines</text>
+<text x="1406" y="342" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">0</text>
+<text x="780" y="388" fill="#cbd5e1" font-size="13">Dual lines of L2 pencils (V, W)</text>
+<text x="1406" y="388" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">exact dual line y* = ∓1/√(15/4)</text>
+<text x="780" y="434" fill="#cbd5e1" font-size="13">Dual points inside unit circle (R &gt; 1)</text>
+<text x="1406" y="434" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">6,510</text>
+<text x="780" y="480" fill="#cbd5e1" font-size="13">Dual points outside unit circle (R &lt; 1)</text>
+<text x="1406" y="480" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">10,960</text>
+<text x="780" y="526" fill="#cbd5e1" font-size="13">Dual points on unit circle (R = 1)</text>
+<text x="1406" y="526" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">4</text>
+<text x="780" y="572" fill="#cbd5e1" font-size="13">Axis-aligned ellipse envelopes (≥12 lines)</text>
+<text x="1406" y="572" text-anchor="end" fill="#4cc9f0" font-size="13" font-weight="bold">3</text>
+</svg>

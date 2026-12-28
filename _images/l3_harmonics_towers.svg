@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 820" width="1480" height="820" font-family="DejaVu Sans, sans-serif">
+<rect width="1480" height="820" fill="#070b14"/>
+<text x="44" y="48" fill="#f8f9fa" font-size="26" font-weight="bold">Exact Harmonic Bundles ((A,C;B,D) = −1) &amp; Concentric Polygon Towers</text>
+<text x="44" y="76" fill="#94a3b8" font-size="14">Projective cross-ratio −1 quadruples on L2/L3 carrier lines &amp; multi-polygon concentric centers from L3 regular n-gon hosts</text>
+<line x1="44" y1="92" x2="1436" y2="92" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="44" y="114" width="660" height="666" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="68" y="146" fill="#4cc9f0" font-size="15" font-weight="bold">I. EXACT HARMONIC BUNDLES  (A, C; B, D) = −1</text>
+<rect x="68" y="186" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="208" fill="#e2e8f0" font-size="13" font-weight="bold">L3 x = 0 (y-axis core 360)</text>
+<text x="430" y="208" fill="#94a3b8" font-size="12">320 pts</text>
+<text x="662" y="208" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">26</text>
+<rect x="68" y="230" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="252" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 0 ([ A B ])</text>
+<text x="430" y="252" fill="#94a3b8" font-size="12">15 pts</text>
+<text x="662" y="252" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">22</text>
+<rect x="68" y="274" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="296" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 5 ([ C E ])</text>
+<text x="430" y="296" fill="#94a3b8" font-size="12">18 pts</text>
+<text x="662" y="296" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">10</text>
+<rect x="68" y="318" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="340" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 6 ([ C F ])</text>
+<text x="430" y="340" fill="#94a3b8" font-size="12">18 pts</text>
+<text x="662" y="340" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">10</text>
+<rect x="68" y="362" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="384" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 7 ([ D E ])</text>
+<text x="430" y="384" fill="#94a3b8" font-size="12">18 pts</text>
+<text x="662" y="384" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">10</text>
+<rect x="68" y="406" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="428" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 8 ([ D F ])</text>
+<text x="430" y="428" fill="#94a3b8" font-size="12">18 pts</text>
+<text x="662" y="428" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">10</text>
+<rect x="68" y="450" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="472" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 1 ([ A E ])</text>
+<text x="430" y="472" fill="#94a3b8" font-size="12">16 pts</text>
+<text x="662" y="472" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">5</text>
+<rect x="68" y="494" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="516" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 2 ([ A F ])</text>
+<text x="430" y="516" fill="#94a3b8" font-size="12">16 pts</text>
+<text x="662" y="516" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">5</text>
+<rect x="68" y="538" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="560" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 3 ([ B E ])</text>
+<text x="430" y="560" fill="#94a3b8" font-size="12">16 pts</text>
+<text x="662" y="560" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">5</text>
+<rect x="68" y="582" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="604" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 4 ([ B F ])</text>
+<text x="430" y="604" fill="#94a3b8" font-size="12">16 pts</text>
+<text x="662" y="604" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">5</text>
+<rect x="68" y="626" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="648" fill="#e2e8f0" font-size="13" font-weight="bold">L3 y = 0 (x-axis core 360)</text>
+<text x="430" y="648" fill="#94a3b8" font-size="12">320 pts</text>
+<text x="662" y="648" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">5</text>
+<rect x="68" y="670" width="612" height="34" rx="6" fill="#111a2e"/>
+<text x="84" y="692" fill="#e2e8f0" font-size="13" font-weight="bold">L2 line 9 ([ E F ])</text>
+<text x="430" y="692" fill="#94a3b8" font-size="12">13 pts</text>
+<text x="662" y="692" text-anchor="end" fill="#ffd166" font-size="13" font-weight="bold">2</text>
+<text x="68" y="746" fill="#00f5d4" font-size="12">L2 total harmonic quadruples across all 10 lines: 84  (SymPy verified: True)</text>
+<rect x="726" y="114" width="710" height="666" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="750" y="146" fill="#ffd166" font-size="15" font-weight="bold">II. RICHEST CONCENTRIC REGULAR POLYGON TOWERS (L3)</text>
+<rect x="750" y="186" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="206" fill="#00f5d4" font-size="13" font-weight="bold">Center (-0.5000, 0.0000)  ·  37 host circles</text>
+<text x="766" y="223" fill="#ffd166" font-size="12">Union (8 n-gons):  {3, 4, 5, 6, 8, 12, 15, 24}</text>
+<rect x="750" y="240" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="260" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.5000, 0.0000)  ·  37 host circles</text>
+<text x="766" y="277" fill="#ffd166" font-size="12">Union (8 n-gons):  {3, 4, 5, 6, 8, 12, 15, 24}</text>
+<rect x="750" y="294" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="314" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.0000, -0.8660)  ·  33 host circles</text>
+<text x="766" y="331" fill="#ffd166" font-size="12">Union (8 n-gons):  {3, 4, 5, 6, 8, 12, 15, 24}</text>
+<rect x="750" y="348" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="368" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.0000, 0.8660)  ·  33 host circles</text>
+<text x="766" y="385" fill="#ffd166" font-size="12">Union (7 n-gons):  {3, 4, 5, 6, 8, 15, 24}</text>
+<rect x="750" y="402" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="422" fill="#00f5d4" font-size="13" font-weight="bold">Center (-1.5000, 0.0000)  ·  25 host circles</text>
+<text x="766" y="439" fill="#ffd166" font-size="12">Union (6 n-gons):  {3, 4, 5, 6, 8, 15}</text>
+<rect x="750" y="456" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="476" fill="#00f5d4" font-size="13" font-weight="bold">Center (1.5000, 0.0000)  ·  25 host circles</text>
+<text x="766" y="493" fill="#ffd166" font-size="12">Union (6 n-gons):  {3, 4, 5, 6, 8, 15}</text>
+<rect x="750" y="510" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="530" fill="#00f5d4" font-size="13" font-weight="bold">Center (-0.2321, 0.0000)  ·  8 host circles</text>
+<text x="766" y="547" fill="#ffd166" font-size="12">Union (6 n-gons):  {3, 4, 5, 6, 8, 24}</text>
+<rect x="750" y="564" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="584" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.2321, 0.0000)  ·  8 host circles</text>
+<text x="766" y="601" fill="#ffd166" font-size="12">Union (5 n-gons):  {3, 4, 5, 8, 24}</text>
+<rect x="750" y="618" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="638" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.0000, 0.1340)  ·  8 host circles</text>
+<text x="766" y="655" fill="#ffd166" font-size="12">Union (4 n-gons):  {3, 4, 6, 8}</text>
+<rect x="750" y="672" width="662" height="44" rx="6" fill="#111a2e" stroke="#475569" stroke-width="1"/>
+<text x="766" y="692" fill="#00f5d4" font-size="13" font-weight="bold">Center (0.0000, -0.1340)  ·  8 host circles</text>
+<text x="766" y="709" fill="#ffd166" font-size="12">Union (3 n-gons):  {3, 4, 8}</text>
+</svg>

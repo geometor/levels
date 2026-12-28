@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 900" width="1480" height="900" font-family="DejaVu Sans, sans-serif">
+<rect width="1480" height="900" fill="#070b14"/>
+<text x="44" y="48" fill="#f8f9fa" font-size="26" font-weight="bold">Level 3 Square-Free Prime Awakening Zoo &amp; Exact Gauss 17-gon</text>
+<text x="44" y="76" fill="#94a3b8" font-size="14">Every prime p appearing inside √d across L0 → L3 (50,281 structures) &amp; exact SymPy certification of (1+√17)/2 on the x-axis</text>
+<line x1="44" y1="92" x2="1436" y2="92" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="44" y="114" width="760" height="742" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="68" y="146" fill="#4cc9f0" font-size="15" font-weight="bold">I. TOP PRIMES IN √d ACROSS 50,281 L3 STRUCTURES  (COLOR = FIRST LEVEL)</text>
+<text x="68" y="190" fill="#f8f9fa" font-size="13" font-weight="bold">√3  (L1)</text>
+<rect x="172" y="177" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="177" width="470.0" height="18" rx="4" fill="#ff4dff"/>
+<text x="654" y="190" fill="#ff4dff" font-size="12" font-weight="bold">49,135</text>
+<text x="68" y="223" fill="#f8f9fa" font-size="13" font-weight="bold">√11  (L2)</text>
+<rect x="172" y="210" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="210" width="425.4" height="18" rx="4" fill="#ffd166"/>
+<text x="654" y="223" fill="#ffd166" font-size="12" font-weight="bold">17,627</text>
+<text x="68" y="256" fill="#f8f9fa" font-size="13" font-weight="bold">√5  (L2)</text>
+<rect x="172" y="243" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="243" width="413.1" height="18" rx="4" fill="#ffd166"/>
+<text x="654" y="256" fill="#ffd166" font-size="12" font-weight="bold">13,274</text>
+<text x="68" y="289" fill="#f8f9fa" font-size="13" font-weight="bold">√2  (L2)</text>
+<rect x="172" y="276" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="276" width="404.4" height="18" rx="4" fill="#ffd166"/>
+<text x="654" y="289" fill="#ffd166" font-size="12" font-weight="bold">10,887</text>
+<text x="68" y="322" fill="#f8f9fa" font-size="13" font-weight="bold">√13  (L2)</text>
+<rect x="172" y="309" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="309" width="401.9" height="18" rx="4" fill="#ffd166"/>
+<text x="654" y="322" fill="#ffd166" font-size="12" font-weight="bold">10,262</text>
+<text x="68" y="355" fill="#f8f9fa" font-size="13" font-weight="bold">√7  (L2)</text>
+<rect x="172" y="342" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="342" width="398.9" height="18" rx="4" fill="#ffd166"/>
+<text x="654" y="355" fill="#ffd166" font-size="12" font-weight="bold">9,589</text>
+<text x="68" y="388" fill="#f8f9fa" font-size="13" font-weight="bold">√19  (L3)</text>
+<rect x="172" y="375" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="375" width="205.7" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="388" fill="#00f5d4" font-size="12" font-weight="bold">113</text>
+<text x="68" y="421" fill="#f8f9fa" font-size="13" font-weight="bold">√17  (L3)</text>
+<rect x="172" y="408" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="408" width="165.6" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="421" fill="#00f5d4" font-size="12" font-weight="bold">45</text>
+<text x="68" y="454" fill="#f8f9fa" font-size="13" font-weight="bold">√31  (L3)</text>
+<rect x="172" y="441" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="441" width="153.4" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="454" fill="#00f5d4" font-size="12" font-weight="bold">34</text>
+<text x="68" y="487" fill="#f8f9fa" font-size="13" font-weight="bold">√23  (L3)</text>
+<rect x="172" y="474" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="474" width="148.0" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="487" fill="#00f5d4" font-size="12" font-weight="bold">30</text>
+<text x="68" y="520" fill="#f8f9fa" font-size="13" font-weight="bold">√37  (L3)</text>
+<rect x="172" y="507" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="507" width="125.8" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="520" fill="#00f5d4" font-size="12" font-weight="bold">18</text>
+<text x="68" y="553" fill="#f8f9fa" font-size="13" font-weight="bold">√47  (L3)</text>
+<rect x="172" y="540" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="540" width="125.8" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="553" fill="#00f5d4" font-size="12" font-weight="bold">18</text>
+<text x="68" y="586" fill="#f8f9fa" font-size="13" font-weight="bold">√43  (L3)</text>
+<rect x="172" y="573" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="573" width="108.1" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="586" fill="#00f5d4" font-size="12" font-weight="bold">12</text>
+<text x="68" y="619" fill="#f8f9fa" font-size="13" font-weight="bold">√73  (L3)</text>
+<rect x="172" y="606" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="606" width="108.1" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="619" fill="#00f5d4" font-size="12" font-weight="bold">12</text>
+<text x="68" y="652" fill="#f8f9fa" font-size="13" font-weight="bold">√29  (L3)</text>
+<rect x="172" y="639" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="639" width="78.0" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="652" fill="#00f5d4" font-size="12" font-weight="bold">6</text>
+<text x="68" y="685" fill="#f8f9fa" font-size="13" font-weight="bold">√41  (L3)</text>
+<rect x="172" y="672" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="672" width="78.0" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="685" fill="#00f5d4" font-size="12" font-weight="bold">6</text>
+<text x="68" y="718" fill="#f8f9fa" font-size="13" font-weight="bold">√67  (L3)</text>
+<rect x="172" y="705" width="470" height="18" rx="4" fill="#162033"/>
+<rect x="172" y="705" width="78.0" height="18" rx="4" fill="#00f5d4"/>
+<text x="654" y="718" fill="#00f5d4" font-size="12" font-weight="bold">6</text>
+<rect x="68" y="794" width="14" height="14" rx="3" fill="#ff4dff"/>
+<text x="90" y="806" fill="#cbd5e1" font-size="12">L1 Vesica</text>
+<rect x="218" y="794" width="14" height="14" rx="3" fill="#ffd166"/>
+<text x="240" y="806" fill="#cbd5e1" font-size="12">L2 Awakening</text>
+<rect x="368" y="794" width="14" height="14" rx="3" fill="#00f5d4"/>
+<text x="390" y="806" fill="#cbd5e1" font-size="12">NEW in L3</text>
+<text x="68" y="836" fill="#94a3b8" font-size="12">Total distinct primes in L3 √d atoms: 17  ·  Awakening in L3: 11</text>
+<rect x="826" y="114" width="610" height="452" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="850" y="146" fill="#00f5d4" font-size="15" font-weight="bold">II. EXACT √17 CIRCLE CONSTELLATION  (45 CIRCLES)</text>
+<clipPath id="c17clip"><rect x="850" y="162" width="562" height="384"/></clipPath>
+<g clip-path="url(#c17clip)">
+<rect x="850" y="162" width="562" height="384" fill="#060911" rx="6"/>
+<line x1="850" y1="354.0" x2="1412" y2="354.0" stroke="#334155" stroke-width="1"/>
+<line x1="1131.0" y1="162" x2="1131.0" y2="546" stroke="#334155" stroke-width="1"/>
+<circle cx="1117.0" cy="354.0" r="28.0" fill="none" stroke="#ff4dff" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1145.0" cy="354.0" r="28.0" fill="none" stroke="#ff4dff" stroke-width="1.5" stroke-opacity="0.7"/>
+<circle cx="1089.0" cy="354.0" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1166.0" cy="381.1" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1166.0" cy="326.9" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1173.0" cy="354.0" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1096.0" cy="381.1" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1096.0" cy="326.9" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1061.0" cy="354.0" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1138.0" cy="381.1" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1138.0" cy="326.9" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1229.0" cy="354.0" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1168.3" cy="381.6" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1168.3" cy="326.4" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1124.0" cy="381.1" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1201.0" cy="354.0" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1131.0" cy="299.8" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1124.0" cy="326.9" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1131.0" cy="408.2" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1103.0" cy="299.8" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1096.0" cy="381.1" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1257.0" cy="354.0" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1103.0" cy="408.2" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1096.0" cy="326.9" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1159.0" cy="408.2" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1159.0" cy="408.2" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1005.0" cy="354.0" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1159.0" cy="299.8" r="81.6" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1159.0" cy="299.8" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1033.0" cy="354.0" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1093.7" cy="381.6" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1093.7" cy="326.4" r="66.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1103.0" cy="408.2" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1103.0" cy="299.8" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1166.0" cy="381.1" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1166.0" cy="326.9" r="163.3" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1005.0" cy="354.0" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1107.7" cy="406.8" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1107.7" cy="301.2" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1154.3" cy="406.8" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1257.0" cy="354.0" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1154.3" cy="406.8" r="57.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1131.0" cy="354.0" r="57.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1154.3" cy="301.2" r="115.4" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1154.3" cy="301.2" r="57.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1107.7" cy="406.8" r="57.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+<circle cx="1107.7" cy="301.2" r="57.7" fill="none" stroke="#00f5d4" stroke-width="1.2" stroke-opacity="0.68"/>
+</g>
+<rect x="826" y="588" width="610" height="268" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="850" y="620" fill="#ffd166" font-size="15" font-weight="bold">III. EXACT SYMPY GAUSS 17-GON CERTIFICATION</text>
+<text x="850" y="656" fill="#e2e8f0" font-size="13">• L3 structures containing √17:  0 lines, 45 circles</text>
+<text x="850" y="686" fill="#e2e8f0" font-size="13">• x-axis points tested (L0):  20,771</text>
+<text x="850" y="716" fill="#e2e8f0" font-size="13">• Float (1+√17)/2 candidates (tol=1e-12):  54</text>
+<text x="850" y="746" fill="#e2e8f0" font-size="13">• Exact SymPy zero_test certified:  52</text>
+<text x="850" y="776" fill="#e2e8f0" font-size="13">• Exact cos(2π/17) / nested √(34±2√17) chords:  0</text>
+<text x="850" y="806" fill="#e2e8f0" font-size="13">• Simplest √17 circle radius:  sqrt(34)</text>
+</svg>
