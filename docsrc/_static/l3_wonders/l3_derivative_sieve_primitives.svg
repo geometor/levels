@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 960" width="1480" height="960" font-family="DejaVu Sans, sans-serif">
+<rect width="1480" height="960" fill="#070b14"/>
+<text x="44" y="48" fill="#f8f9fa" font-size="26" font-weight="bold">Level 3 Golden Section Derivative Sieve &amp; φ-Free First Births</text>
+<text x="44" y="76" fill="#94a3b8" font-size="14">Separating Thales parallel strips, concurrent 3-ray pencils, and √5-inheriting clones from irreducible Level 3 constructions</text>
+<line x1="44" y1="92" x2="1436" y2="92" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="44" y="114" width="760" height="470" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="68" y="146" fill="#4cc9f0" font-size="15" font-weight="bold">I. DERIVATIVE SIEVE WATERFALL  (D₂-EXPANDED EXACT COUNTS, LOG₁₀ SCALE)</text>
+<text x="68" y="190" fill="#e2e8f0" font-size="13">All Certified Level 3 Sections</text>
+<rect x="336" y="176" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="176" width="336.0" height="20" rx="4" fill="#ffd166"/>
+<text x="684" y="190" fill="#ffd166" font-size="12" font-weight="bold">46,534,968 (100.00%)</text>
+<text x="68" y="228" fill="#e2e8f0" font-size="13">LLL (0 circles · 3 lines)</text>
+<rect x="336" y="214" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="214" width="328.2" height="20" rx="4" fill="#f77f00"/>
+<text x="684" y="228" fill="#f77f00" font-size="12" font-weight="bold">30,819,408 (66.23%)</text>
+<text x="68" y="266" fill="#e2e8f0" font-size="13">  ↳ 3-Parallel (Thales strips)</text>
+<rect x="336" y="252" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="252" width="295.4" height="20" rx="4" fill="#ff6b6b"/>
+<text x="684" y="266" fill="#ff6b6b" font-size="12" font-weight="bold">5,519,106 (11.86%)</text>
+<text x="68" y="304" fill="#e2e8f0" font-size="13">  ↳ 2-Parallel + 1 oblique</text>
+<rect x="336" y="290" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="290" width="290.5" height="20" rx="4" fill="#fb923c"/>
+<text x="684" y="304" fill="#fb923c" font-size="12" font-weight="bold">4,268,312 (9.17%)</text>
+<text x="68" y="342" fill="#e2e8f0" font-size="13">  ↳ 3-Ray Concurrent Pencil</text>
+<rect x="336" y="328" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="328" width="290.5" height="20" rx="4" fill="#c084fc"/>
+<text x="684" y="342" fill="#c084fc" font-size="12" font-weight="bold">4,270,511 (9.18%)</text>
+<text x="68" y="380" fill="#e2e8f0" font-size="13">  ↳ General Non-Concurrent LLL</text>
+<rect x="336" y="366" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="366" width="316.6" height="20" rx="4" fill="#a78bfa"/>
+<text x="684" y="380" fill="#a78bfa" font-size="12" font-weight="bold">16,761,479 (36.02%)</text>
+<text x="68" y="418" fill="#e2e8f0" font-size="13">LLC / LCC / CCC (≥1 circle)</text>
+<rect x="336" y="404" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="404" width="315.3" height="20" rx="4" fill="#4cc9f0"/>
+<text x="684" y="418" fill="#4cc9f0" font-size="12" font-weight="bold">15,715,560 (33.77%)</text>
+<text x="68" y="456" fill="#e2e8f0" font-size="13">Same-Circle Internal Chord (0–2)</text>
+<rect x="336" y="442" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="442" width="186.1" height="20" rx="4" fill="#00f5d4"/>
+<text x="684" y="456" fill="#00f5d4" font-size="12" font-weight="bold">17,674 (0.04%)</text>
+<text x="68" y="494" fill="#e2e8f0" font-size="13">All 3 Cutters in L1/L2 Only</text>
+<rect x="336" y="480" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="480" width="157.7" height="20" rx="4" fill="#38bdf8"/>
+<text x="684" y="494" fill="#38bdf8" font-size="12" font-weight="bold">3,974 (0.01%)</text>
+<text x="68" y="532" fill="#e2e8f0" font-size="13">φ-Free Ancestors (0 √5 in all 4!)</text>
+<rect x="336" y="518" width="336" height="20" rx="4" fill="#162033"/>
+<rect x="336" y="518" width="252.4" height="20" rx="4" fill="#ff4dff"/>
+<text x="684" y="532" fill="#ff4dff" font-size="12" font-weight="bold">576,830 (1.24%)</text>
+<rect x="826" y="114" width="610" height="470" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="850" y="146" fill="#ff4dff" font-size="15" font-weight="bold">II. φ-FREE FIRST BIRTHS (ZERO √5 IN CARRIER &amp; CUTTERS)</text>
+<rect x="850" y="178" width="562" height="44" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1"/>
+<text x="868" y="205" fill="#e2e8f0" font-size="13" font-weight="bold">LLL (rational/√3 lines only)</text>
+<text x="1152" y="205" fill="#ffd166" font-size="14" font-weight="bold">0</text>
+<text x="1250" y="205" fill="#94a3b8" font-size="12">Sanity check = 0!</text>
+<rect x="850" y="232" width="562" height="44" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1"/>
+<text x="868" y="259" fill="#e2e8f0" font-size="13" font-weight="bold">LLC (1 circle, 2 lines)</text>
+<text x="1152" y="259" fill="#ffd166" font-size="14" font-weight="bold">111,926</text>
+<text x="1250" y="259" fill="#94a3b8" font-size="12">Pure √3/√2 circle birth</text>
+<rect x="850" y="286" width="562" height="44" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1"/>
+<text x="868" y="313" fill="#e2e8f0" font-size="13" font-weight="bold">LCC (2 circles, 1 line)</text>
+<text x="1152" y="313" fill="#ffd166" font-size="14" font-weight="bold">183,480</text>
+<text x="1250" y="313" fill="#94a3b8" font-size="12">Two-circle golden birth</text>
+<rect x="850" y="340" width="562" height="44" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1"/>
+<text x="868" y="367" fill="#e2e8f0" font-size="13" font-weight="bold">CCC (3 circles, 0 lines)</text>
+<text x="1152" y="367" fill="#ffd166" font-size="14" font-weight="bold">281,424</text>
+<text x="1250" y="367" fill="#94a3b8" font-size="12">Pure circle triplet</text>
+<text x="850" y="424" fill="#00f5d4" font-size="15" font-weight="bold">III. SCALE-INVARIANT BLUEPRINT COUNTS</text>
+<text x="854" y="456" fill="#cbd5e1" font-size="13">• Unique 3-parallel LLL strips (D₂-orbit):  352</text>
+<text x="854" y="481" fill="#cbd5e1" font-size="13">• φ-free blueprint classes (4-sig tol 1e-4):  30,552</text>
+<text x="854" y="506" fill="#cbd5e1" font-size="13">• 3-L2-cutter blueprint classes:  38</text>
+<text x="854" y="531" fill="#cbd5e1" font-size="13">• Same-circle internal chord classes:  325</text>
+<text x="854" y="556" fill="#cbd5e1" font-size="13">• √5-free L3 lines / circles:  12,974 / 24,033</text>
+<text x="44" y="618" fill="#ffd166" font-size="15" font-weight="bold">IV. REPRESENTATIVE SYMPY-CERTIFIED MINIMAL PRIMITIVES (EXACT ZERO_TEST)</text>
+<rect x="44" y="632" width="452" height="296" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="656" fill="#4cc9f0" font-size="13" font-weight="bold">φ-Free First Birth  (CCC)</text>
+<text x="60" y="676" fill="#94a3b8" font-size="11">orbit 0 / L0  ·  cutters: C24670 · C1114 · C1114</text>
+<clipPath id="clip_ex_0"><rect x="62" y="688" width="416" height="214"/></clipPath>
+<g clip-path="url(#clip_ex_0)">
+<rect x="62" y="688" width="416" height="214" fill="#060911" rx="6"/>
+<circle cx="291.51" cy="795.00" r="77.83" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<circle cx="291.51" cy="795.00" r="34.81" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<circle cx="291.51" cy="795.00" r="34.81" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<line x1="-0.32" y1="795.00" x2="540.32" y2="795.00" stroke="#4cc9f0" stroke-width="1.2" stroke-opacity="0.5"/>
+<line x1="213.68" y1="795.00" x2="256.71" y2="795.00" stroke="#ffd166" stroke-width="3.2"/>
+<line x1="256.71" y1="795.00" x2="326.32" y2="795.00" stroke="#00f5d4" stroke-width="3.2"/>
+<circle cx="213.68" cy="795.00" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+<circle cx="256.71" cy="795.00" r="4.5" fill="#ffd166" stroke="#060911" stroke-width="1"/>
+<circle cx="326.32" cy="795.00" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+</g>
+<text x="60" y="918" fill="#00f5d4" font-size="11">SymPy zero_test: EXACT PASS (err=0)</text>
+<rect x="514" y="632" width="452" height="296" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="530" y="656" fill="#4cc9f0" font-size="13" font-weight="bold">Internal Chord Cut (0–2)  (LCC)</text>
+<text x="530" y="676" fill="#94a3b8" font-size="11">orbit 32 / L59  ·  cutters: C12 · L13444 · C12</text>
+<clipPath id="clip_ex_1"><rect x="532" y="688" width="416" height="214"/></clipPath>
+<g clip-path="url(#clip_ex_1)">
+<rect x="532" y="688" width="416" height="214" fill="#060911" rx="6"/>
+<circle cx="714.81" cy="769.81" r="87.24" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<circle cx="714.81" cy="769.81" r="87.24" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<line x1="532.36" y1="1002.64" x2="947.64" y2="587.36" stroke="#4cc9f0" stroke-width="1.2" stroke-opacity="0.5"/>
+<line x1="683.68" y1="851.32" x2="753.29" y2="781.71" stroke="#ffd166" stroke-width="3.2"/>
+<line x1="753.29" y1="781.71" x2="796.32" y2="738.68" stroke="#00f5d4" stroke-width="3.2"/>
+<circle cx="683.68" cy="851.32" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+<circle cx="753.29" cy="781.71" r="4.5" fill="#ffd166" stroke="#060911" stroke-width="1"/>
+<circle cx="796.32" cy="738.68" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+</g>
+<text x="530" y="918" fill="#00f5d4" font-size="11">SymPy zero_test: EXACT PASS (err=0)</text>
+<rect x="984" y="632" width="452" height="296" rx="10" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="1000" y="656" fill="#4cc9f0" font-size="13" font-weight="bold">All 3 Cutters in L1/L2  (LCC)</text>
+<text x="1000" y="676" fill="#94a3b8" font-size="11">orbit 125 / L366  ·  cutters: L0 · C4 · C4</text>
+<clipPath id="clip_ex_2"><rect x="1002" y="688" width="416" height="214"/></clipPath>
+<g clip-path="url(#clip_ex_2)">
+<rect x="1002" y="688" width="416" height="214" fill="#060911" rx="6"/>
+<circle cx="1265.75" cy="757.64" r="74.71" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<circle cx="1265.75" cy="757.64" r="74.71" fill="none" stroke="#8b5cf6" stroke-width="1.6" stroke-opacity="0.85"/>
+<line x1="975.35" y1="639.35" x2="1444.65" y2="950.65" stroke="#4cc9f0" stroke-width="1.2" stroke-opacity="0.5"/>
+<line x1="1153.68" y1="757.64" x2="1196.71" y2="786.18" stroke="#ffd166" stroke-width="3.2"/>
+<line x1="1196.71" y1="786.18" x2="1266.32" y2="832.36" stroke="#00f5d4" stroke-width="3.2"/>
+<circle cx="1153.68" cy="757.64" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+<circle cx="1196.71" cy="786.18" r="4.5" fill="#ffd166" stroke="#060911" stroke-width="1"/>
+<circle cx="1266.32" cy="832.36" r="4.5" fill="#f8f9fa" stroke="#060911" stroke-width="1"/>
+</g>
+<text x="1000" y="918" fill="#00f5d4" font-size="11">SymPy zero_test: EXACT PASS (err=0)</text>
+</svg>
