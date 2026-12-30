@@ -1,0 +1,61 @@
+title: GEOMETOR — Episode 2: The Golden Galaxy
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_and_l2_orientation ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: KF01_W_385X_ZERO_TEXT | lead: 2.5s | dwell: 1.8s]
+say: Nearly three hundred thousand exact crossings crowd a tiny patch around one hub. Only a tiny fraction light up in gold.
+
+[screen: KF02_L2_GOLDENS | dwell: 2.6s]
+say: Begin one level down, in Level two. Two hundred three points, ten lines, and sixteen circles already hold fifty exact golden sections — thirty-four along the ten drawn lines, reaching chains of three.
+
+[screen: KF03_L2_LINES_ONLY | dwell: 2.8s]
+say: Now hide every circle and leave only the ten hexagonal lines. Not a single golden section survives. At Level two, gold cannot appear without a circle.
+
+=== act2_bijection_at_w ===
+[bell:insight]
+
+[screen: KF04_W_385X_BIJECTION | dwell: 2.8s]
+say: Return to the upper hub W in Level three, magnified three hundred eighty-five times. Out of two hundred ninety-one thousand five hundred sixty-one crossings, exactly three thousand six hundred seventy-five belong to golden sections — one point two six percent.
+
+[screen: KF05_W_2250X_MICROSCOPE | dwell: 3.0s]
+say: Zoom deeper to two thousand two hundred fifty times. Two hundred twelve lines and three hundred nine circles weave twenty-nine thousand two hundred ninety-two sharp intersections, including six thousand four hundred thirty multi-curve hubs — and three hundred thirteen golden points, just over one percent.
+
+=== act3_galaxy_and_scale_families ===
+[bell:construction]
+
+[screen: KF06_GOLDEN_GALAXY_FULL | dwell: 3.0s]
+say: Pull back across the entire Level-three plane. Forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections illuminate ten million six hundred ninety-four thousand six hundred eighty-three unique points, with zero false positives.
+
+[screen: KF07_GOLDEN_GALAXY_122X | dwell: 2.6s]
+say: Dive one hundred twenty-two times into the field. Every glowing star resolves into exact golden intervals lined cleanly along straight carrier lines.
+
+[screen: KF08_PROVENANCE_SCALES | dwell: 3.6s]
+say: Two thirds of those sections — over thirty million — are cut by three straight lines. The rest involve one, two, or three circles. Coloring progressive ranges by their smallest segment separates six radical scale families, led by root three.
+
+=== act4_peeling_derivative_clones ===
+[bell:insight]
+
+[screen: KF09_THALES_PARALLEL_STRIP | dwell: 3.0s]
+say: Why are there so many three-line sections? A single strip of three exact parallel lines stamps the same golden ratio onto every transversal that crosses it. Three hundred fifty-two strips alone account for over five and a half million sections.
+
+[screen: KF10_CONCURRENT_PENCIL | dwell: 3.2s]
+say: A concurrent three-ray pencil does the same job from a shared vertex, multiplying another four point two seven million sections. Together, parallel strips and concurrent pencils peel away nine million seven hundred eighty-nine thousand six hundred seventeen derivative copies — twenty-one percent of the galaxy.
+
+=== act5_lll_zero_first_births ===
+[bell:proposition]
+
+[screen: KF11_RAD5_FREE_POOL | dwell: 3.4s]
+say: Now strip away every curve that inherits root five from Level two. Twelve thousand nine hundred seventy-four lines and twenty-four thousand thirty-three circles remain. Lines alone give zero golden sections. Every single one of the five hundred seventy-six thousand eight hundred thirty first births requires at least one circle.
+
+[screen: KF12_FIRST_BIRTH_CCC | dwell: 3.0s]
+say: Here is a pure three-circle birth along the main horizontal axis. Two root-five-free circles slice the axis into an exact golden interval, stretching in alternating gold and amber.
+
+[screen: KF13_FIRST_BIRTH_CHORD | dwell: 3.2s]
+say: Here a single root-five-free line slices an internal chord of a Level-two circle in exact golden ratio — one of seventeen thousand six hundred seventy-four internal chord births hidden across Level three.
+
+[screen: KF14_FIRST_BIRTH_L2_ONLY | dwell: 3.8s]
+say: And even three older curves — one Level-one axis and a single Level-two circle — give birth to exact golden sections on a brand-new Level-three line. Every true first birth of phi begins with a circle. Next, we lift these golden intervals into three dimensions: the Golden Cathedral.

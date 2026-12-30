@@ -1,0 +1,61 @@
+title: GEOMETOR — Episode 5: The Circles
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_and_orientation ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: HOOK_X4_SODDY_6100X | lead: 2.5s | dwell: 1.8s]
+say: Six thousand times closer than the eye can see, two compass circles meet at a single mathematical point — amidst more than nine thousand crossings.
+
+[screen: L1_VESICA_TWO_SEVENTH | dwell: 2.2s]
+say: Pull all the way back to Level one. Two unit circles form the Vesica Piscis — just two of the seven circles in the classical Seed of Life.
+
+[screen: L2_SEED_FIVE_SEVENTH | dwell: 2.6s]
+say: At Level two, sixteen circles appear. Six have unit radius, filling five of seven slots around each seed — missing the corners at I, H, R, and P. Eighteen pairs touch cleanly, yet not a single triple or four-circle kiss exists.
+
+=== act2_flower_of_life ===
+[bell:construction]
+
+[screen: L3_FLOWER_OF_LIFE_17_19 | dwell: 2.8s]
+say: Step to Level three, and thirty unit circles lock onto the hexagonal lattice — out of one hundred sixty-seven unit circles in all. They complete the full seven-of-seven Seed of Life around both A and B, forming a ten-circle Double Seed, and reach seventeen of nineteen circles in the Flower of Life.
+
+[screen: L3_MISSING_TWO_PETALS | dwell: 2.8s]
+say: Why stop two short around each seed? Only two outer petals at minus two and plus two are absent from Level two — and four outer lattice corners at M eight, L seven, K six, and V four have no neighbor at distance one in Level two, leaving them without a unit circle.
+
+[screen: L3_DUAL_FLOWER_SQRT3 | dwell: 2.6s]
+say: Rotate thirty degrees and scale by root three. Twenty lattice circles — out of one hundred fifty-seven — center on the Vesica peaks E and F, reaching sixteen of nineteen petals in a dual Flower of Life.
+
+=== act3_rosette_law ===
+[bell:insight]
+
+[screen: ROSETTE_F_600X | dwell: 3.0s]
+say: Now magnify Vesica peak F six hundred times. Two hundred two Level-three circles converge exactly on this single point. Check every one of all two hundred three Level-two points, and the count never changes: minimum two hundred two, maximum two hundred two. Only the lines vary with collinearity — eighty-seven at the origin, up to one hundred eighty-six at L two.
+
+=== act4_coaxial_and_origin ===
+[bell:proposition]
+
+[screen: COAXIAL_WEAVE_66_ARCHES | dwell: 2.8s]
+say: Filter Level three to circles centered directly on the two principal axes. Twelve hundred seventy-seven ride the horizontal axis in cyan, eleven hundred sixty-three ride the vertical in magenta — laced by sixty-six golden arches tangent to the axes themselves.
+
+[screen: Q8_HORN_ANGLES_123X | dwell: 2.6s]
+say: Dive to the origin Q eight. Twelve horizontal-tangent circles and fourteen vertical-tangent circles form balanced butterfly wings, met head-on by matching coaxial bundles. Inside three ten-thousandths of a unit, zero stray circles enter.
+
+[screen: Q8_INNER_DIAMOND_18000X | dwell: 3.0s]
+say: Push to eighteen thousand times magnification. No circles pass through the void around the origin — only straight lines carve the innermost diamond, framed by four exact rays cutting the axes near one point three five and three point five seven ten-thousandths.
+
+=== act5_tangencies_and_descartes ===
+[bell:insight]
+
+[screen: TANGENCY_HUBS_NETWORK | dwell: 2.8s]
+say: Across all thirty-two thousand seven hundred nineteen circles, exact tangency binds seven thousand eight hundred seventy-seven into a web of thirty-eight thousand forty-nine kisses. Top hubs C five and C six each touch one hundred sixty-four neighbors; C two and C nine reach one hundred sixty. Sixty nested pairs hold chains of beads — yet zero closed Steiner rings appear.
+
+[screen: DESCARTES_8_EXT_36_MIXED | dwell: 3.0s]
+say: Where mutual tangency tightens, eight external Descartes four-circle clusters lock around the Vesica — each with three root-three circles cradling a Soddy core of radius two minus root three, centered on seeds A and B and hubs I, R, H, and P — joined by thirty-six mixed enclosing quadruples.
+
+[screen: SEED_B_QUAD_DAG | dwell: 3.4s]
+say: Trace Seed B's quadruple back through its exact ancestry to A and B. Three outer circles centered at C, W two, and B three kiss the inner Soddy circle C four hundred four at six exact points — satisfying Descartes's curvature law with zero residual.
+
+[screen: CORRIDOR_X4_TO_B_73X | dwell: 3.6s]
+say: Pull back along the horizontal wave corridor linking that exact kiss at X four to Seed B — where we began, and where Level three hides its sharpest compass encounters.

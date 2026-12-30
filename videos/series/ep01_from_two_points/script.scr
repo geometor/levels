@@ -1,0 +1,88 @@
+title: GEOMETOR — Episode 1: From Two Points to Level 3
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_overture_unbuild ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: OVERTURE_KF01_ARCHIPELAGO | lead: 2.5s | dwell: 1.8s]
+say: You are looking inside an alien landscape made of nothing but straight lines and circles.
+
+[screen: OVERTURE_KF02_CAVERNS | dwell: 1.8s]
+say: Millions of exact intersections gather along interference ridges — every crossing mathematically exact.
+
+[screen: OVERTURE_KF03_CROWN | dwell: 1.8s]
+say: Even with zero randomness, Level three builds cathedrals of symmetry.
+
+[screen: OVERTURE_KF04_SODDY_B | dwell: 1.8s]
+say: Hidden in the noise are exact kissing circles — two triplets cradling a single Soddy core.
+
+[screen: OVERTURE_KF05_CROWN_8 | dwell: 1.8s]
+say: Pull back, and eight mutual kissing clusters lock into a symmetric crown.
+
+[screen: OVERTURE_KF06_POLYGONS_15_24 | dwell: 1.8s]
+say: Other lines slice out Euclid's fifteen-gon, golden pentagrams, and nested twenty-four-gons.
+
+[screen: OVERTURE_KF07_96_PENTAGONS | dwell: 1.8s]
+say: Ninety-six pentagons and four giant decagons emerge from pure straightedge and compass.
+
+[screen: OVERTURE_KF08_GALAXY | dwell: 2.0s]
+say: Fifty thousand two hundred eighty-one curves. Over one point seven billion crossings.
+
+[screen: OVERTURE_KF09_COLLAPSE_AB | dwell: 2.6s]
+say: Peel it all away — and every bit of it comes from just two points: A and B.
+
+=== act2_l0_to_l1 ===
+[bell:construction]
+
+[screen: L1_PAIR_FIRST | dwell: 1.5s]
+say: At each level, we first count the point pairs to traverse. With two points, there is just one pair.
+
+[screen: L1_VESICA_BUILD | dwell: 2.8s]
+say: The rule never changes: draw the line through both points, and the two circles centered on each passing through the other. Every crossing becomes a new point — six points, the Vesica Piscis.
+
+=== act3_l1_to_l2 ===
+[bell:construction]
+
+[screen: L2_PAIRS_FIRST | dwell: 2.2s]
+say: Move to Level two. Six points form fifteen pairs to traverse.
+
+[screen: L2_CASCADE_BUILD | dwell: 3.0s]
+say: Apply the same rule across all fifteen pairs — and six points jump to two hundred three.
+
+=== act4_symbolic_model ===
+[bell:insight]
+
+[screen: L2_DEDUP | dwell: 1.8s]
+say: Collinear points share the same curve. Exact deduplication collapses fifteen pairs down to ten unique lines and sixteen unique circles.
+
+[screen: INSPECT_POINTS_CE | dwell: 2.0s]
+say: Because the model is symbolic, every point holds exact coordinates — C at minus three halves, zero, and E at zero, minus root three over two.
+
+[screen: INSPECT_LINE_CE | dwell: 2.0s]
+say: Their line C E stays free of rounding error, with eighteen points strictly along it.
+
+[screen: INSPECT_CIRCLE_EC | dwell: 2.2s]
+say: The circle centered at E through C has exact radius root three, with twenty-one points on its rim.
+
+[screen: L2_COMPLEX_PTS | dwell: 2.4s]
+say: Deeper in Level two, square roots already combine — five and fifteen at L four, eleven and thirty-three at D five.
+
+[screen: L3_NESTED_RADICALS | dwell: 3.0s]
+say: Cross one Level-three line with one Level-three circle, and radicals nest inside radicals — making exact verification intensely demanding across more than a billion crossings.
+
+=== act5_l2_to_l3 ===
+[bell:proposition]
+
+[screen: L3_PAIRS_FIRST | dwell: 3.2s]
+say: Now step to Level three. Two hundred three points form twenty thousand five hundred three pairs to traverse.
+
+[screen: L3_SYMMETRIC_BANG | dwell: 3.8s]
+say: Run the rule across every pair. Lines and circles erupt with their reflections — forming fifty thousand two hundred eighty-one unique curves.
+
+=== act6_bounds_reach ===
+[bell:insight]
+
+[screen: BOUNDS_AND_REACH | dwell: 4.0s]
+say: Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Yet two nearly parallel lines cross over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.

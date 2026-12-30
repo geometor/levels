@@ -1,0 +1,55 @@
+title: GEOMETOR — Episode 9: The Engine
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_and_scale ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: HOOK_CARRIER_SWEEP | lead: 2.5s | dwell: 1.8s]
+say: Every crossing along a single line can be tested in exact arithmetic — one by one, without guessing.
+
+[screen: L2_SOLVES_DIRECTLY | dwell: 2.4s]
+say: At Level two, the entire construction still fits in one breath. Fifteen pairs of points produce ten lines and sixteen circles — twenty-six curves, two hundred three points, solved directly in under two seconds.
+
+[screen: L3_NAIVE_WALL | dwell: 3.2s]
+say: One step further, the floor drops out. Two hundred three points form twenty thousand five hundred three pairs and fifty thousand two hundred eighty-one curves. Together they create over two point three seven billion intersection slots. Materializing every nested radical by brute force would take roughly eight thousand one hundred eighty processor hours and two terabytes of disk.
+
+=== act2_symmetry_folding ===
+[bell:insight]
+
+[screen: D2_FOUR_LINE_ORBIT | dwell: 2.4s]
+say: The first shortcut is geometry itself. Because seeds A and B sit symmetrically across the origin, every curve carries mirror twins across the horizontal and vertical axes. Here is one real Level-three line with all three of its reflections.
+
+[screen: D2_FOLD_REDUCTION | dwell: 2.8s]
+say: Solving one representative automatically certifies the other three. Across the whole plane, seventeen thousand five hundred sixty-two lines fold down to just four thousand four hundred forty-nine unique orbits — nearly four times less work before a single crossing is tested.
+
+=== act3_carrier_line_pivot ===
+[bell:construction]
+
+[screen: PIVOT_ONE_CARRIER_LINE | dwell: 2.6s]
+say: The second shortcut collapses two dimensions into one. Fix a single horizontal Level-three line — here at root three over two phi — and sweep every other curve across it.
+
+[screen: PIVOT_SORTED_SECTIONS | dwell: 3.0s]
+say: Instead of building a giant tangled web of symbolic points in the plane, sixty-seven thousand nine hundred one crossings sort along one coordinate axis. On this line alone, a single sweep uncovers one hundred thirty-nine thousand eight hundred fourteen golden sections.
+
+=== act4_fast_to_exact ===
+[bell:proposition]
+
+[screen: VERIFY_ONE_TRIPLE_PARENTS | dwell: 2.8s]
+say: Every candidate follows a strict three-stage ladder. Watch one real golden triple born where two circles and a line meet our carrier axis. A fast floating-point sweep flags the spacing, then a sixty-digit check narrows the ratio to ten decimal places and far beyond.
+
+[screen: VERIFY_EXACT_ZERO_TEST | dwell: 3.6s]
+say: Only then does an exact symbolic zero test inspect the nested radicals themselves. Here the difference cancels identically to zero. Across the entire search — forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections — zero false positives survived, in two hundred forty point seven processor hours.
+
+=== act5_archive_and_cliff ===
+[bell:insight]
+
+[screen: ARCHIVE_LIVE_RECONSTRUCT | dwell: 3.0s]
+say: We never needed to store those two terabytes of formulas. Each golden point reduces to a compact parent recipe: two parent curves and which branch of their crossing to take. Ten point seven million unique golden points compress into one hundred forty-eight megabytes — thirteen thousand five hundred times smaller — and rebuild back to their exact parents on demand.
+
+[screen: OORT_PULLBACK_L3_BOUND | dwell: 3.0s]
+say: Pull back from the Level-three circle boundary at thirteen point five units. Far outside every compass arc, nearly parallel lines keep crossing across an immense outer cloud of over one point one eight million intersections.
+
+[screen: LEVEL4_CLIFF_FRONTIER | dwell: 4.0s]
+say: At the farthest corners — thirty point three six million units from the origin — four stars mark the edge of Level three. Take one more step to Level four, and the numbers leap to roughly ten to the eighteenth crossings, with circles wider than ninety-one million units. The engine opened Level three. Its geometry still holds uncharted worlds.

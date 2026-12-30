@@ -1,0 +1,58 @@
+title: GEOMETOR — Episode 4: The Regulars
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_orientation ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: HOOK_ARCHIMEDES_PENTAGRAM | lead: 2.5s | dwell: 1.8s]
+say: Nested circles, tangent cages, and golden stars — all carved cleanly out of straight lines and compass arcs.
+
+[screen: L1_FOUR_EQUILATERALS | dwell: 2.2s]
+say: Every regular polygon begins at Level one. Just two circles around A and B give four equilateral triangles — two of side one, and two of side root three.
+
+[screen: L2_HEX_CEILING | dwell: 2.8s]
+say: Level two climbs as high as the dodecagon: thirty-six circles host triangles, sixteen host squares, fourteen host hexagons, and two host twelve-gons. Yet there are zero pentagons, zero decagons, and zero circumscribed regular polygons of any order.
+
+=== act2_inscribed_awakening ===
+[bell:construction]
+
+[screen: L3_PENTAGONS_DECAGONS | dwell: 2.6s]
+say: Level three breaks right past that hexagonal ceiling. Along horizontal and vertical axes alone, ninety-six exact pentagons and four giant radius-three decagons awaken around the Vesica.
+
+[screen: C26_PENTAGON_DAG | dwell: 2.6s]
+say: Zoom in on circle C twenty-six, centered at seed A with radius root three. Just six Level-two points and three minimal Level-three cutting lines trace back to A and B — carving a perfect pentagon and inscribed pentagram.
+
+[screen: C13_PENTADECAGON | dwell: 2.6s]
+say: Move down to E and circle C thirteen. Eight cutting lines and twelve Level-two defining points construct Euclid's fifteen-gon, carrying an exact triangle and pentagon on the very same rim.
+
+[screen: C0_C239_24GONS | dwell: 2.6s]
+say: Return to seed A. Twelve exact diameters slice straight through both the original Vesica circle C zero and its tiny concentric Soddy core — forming two nested twenty-four-gons in lockstep.
+
+[screen: L3_DECAGON_OCTAGONS | dwell: 2.4s]
+say: Five cutting lines give C twenty-six its full decagon and pentagon. Across the plane, fifty-eight circles now host regular octagons, like this crisp eight-gon seated on circle C one.
+
+=== act3_lag_theorem ===
+[bell:insight]
+
+[screen: LAG_THEOREM_MATRIX | dwell: 3.2s]
+say: Now flip the question from inside to outside — and a quiet structural law appears. Inscribed vertices only need two curves crossing on a rim. Circumscribed tangents must link defining points from one level earlier. So Level three closes tangent cages strictly for triangles, squares, hexagons, and twelve-gons — while pentagons, octagons, decagons, fifteen-gons, and twenty-four-gons stay at zero.
+
+[screen: ORIGIN_ENVELOPES | dwell: 2.6s]
+say: Even unconstructed envelopes centered on the origin follow the exact same ceiling: five triangles, twenty-seven squares, and five hexagons — led by eighteen tangent lines kissing radius root three over four. Circumscribed pentagons have to wait for Level four.
+
+=== act4_archimedes_traps ===
+[bell:proposition]
+
+[screen: ARCHIMEDES_C12_C15 | dwell: 3.0s]
+say: Where the old orders overlap, Archimedes' classic inner-and-outer method locks shut. Around circle C twelve — and its twin C fifteen — thirty-six exact tangent lines cage the circle inside triangles, squares, hexagons, and twelve-gons at once.
+
+[screen: ARCHIMEDES_VESICA_C0 | dwell: 2.6s]
+say: Even the original Level-one Vesica circle C zero sits inside sixteen exact tangent lines — boxed cleanly by both inscribed and circumscribed triangles, squares, and hexagons.
+
+=== act5_concentric_towers ===
+[bell:insight]
+
+[screen: CONCENTRIC_TOWERS_AB | dwell: 3.8s]
+say: Step back to seeds A and B, and the whole hierarchy stacks into twin towers. Thirty-seven concentric circles around each seed together host all eight newly awakened orders — from the triangle all the way to the twenty-four-gon. Next, we leave the polygons behind and step into the circles themselves.

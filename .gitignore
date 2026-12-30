@@ -36,14 +36,31 @@ scratch/
 runs/
 docsrc/_static/social/*.png.sha
 
-# PHOTON Studio Tier 2 / Tier 3 video media (no symlinks; archive via rclone)
+# PHOTON Studio Tier 2 / Tier 3 video media & caches (no symlinks; archive via rclone / GV)
 videos/**/*.mp4
 videos/**/*.wav
+videos/**/*.m4a
 videos/**/frames/
 videos/**/test_frames/
 videos/**/segments/
 videos/**/samples/
+videos/**/raster_cache/
 videos/**/.tts_cache/
+videos/**/.c_cache/
+videos/**/.mathjax_cache/
+videos/**/cache_*.npz
+videos/**/storyboard/*.png
+videos/**/*_contact.png
+videos/**/*_contact.jpg
+videos/**/*_thumb.png
+videos/**/*_thumb.jpg
+videos/**/cinema_grammar_preview.png
+videos/**/style_preview.png
+videos/**/pilot_v2/
 videos/**/stage.html
 videos/**/*_concat.txt
 videos/**/vendor/
+
+# Local agent persona & heavy 4K generated raster plates
+EXPERT.md
+docsrc/_static/l3_fabric/*.png

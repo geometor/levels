@@ -1,0 +1,55 @@
+title: GEOMETOR — Episode 7: The Triads
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_orientation ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: THALES_CONSTELLATION_HOOK | lead: 2.5s | dwell: 1.8s]
+say: Every circle carries a silent promise. Connect the ends of any diameter to any other point on its rim, and the angle between them locks at ninety degrees.
+
+[screen: L1_FOUR_TRIADS | dwell: 2.4s]
+say: Start at Level one, with six points and the two unit circles of the Vesica Piscis. Exactly four right triangles appear — every one a thirty-sixty-ninety triad, with its hypotenuse forming a diameter. Here, E, A, and D meet at a right angle at E, with spread one fourth.
+
+[screen: L2_ORIENTATION_7332 | dwell: 2.8s]
+say: Step to Level two, and those two circles multiply to sixteen. Among two hundred three points, seven thousand three hundred thirty-two right triangles awaken across four hundred forty-eight distinct spreads. Twelve hundred forty-eight sit inscribed on circle diameters, while six thousand eighty-four float free across the lattice.
+
+=== act2_classical_families ===
+[bell:construction]
+
+[screen: CLASSICAL_30_15 | dwell: 2.6s]
+say: Classical shapes dominate immediately. Sharing seed A, triangle A, B, B two traces one of eight hundred sixty-eight thirty-sixty-ninety triads, framed by the circle on E through A. Beside it sits A, I four, J four — one of two hundred ninety-six fifteen-seventy-five-ninety triangles, inscribed on the circle centered at C.
+
+[screen: ISOSCELES_45_45_90 | dwell: 2.4s]
+say: Even without a square grid, Level two builds two hundred ninety-two exact forty-five-forty-five-ninety triangles. From A, equal legs reach I four and U eight, locking a right isosceles corner at spread one half.
+
+=== act3_radical_families ===
+[bell:insight]
+
+[screen: EISENSTEIN_3_4_7 | dwell: 2.4s]
+say: Beyond familiar angles live pure hexagonal ratios. Triangle A, D, B two rises root three above the baseline, spans two units along it, and closes at root seven — one of two hundred eighty Eisenstein right triangles at spread three sevenths.
+
+[screen: BRONZE_SQRT13_FAMILY | dwell: 2.8s]
+say: Root thirteen enters in two distinct free-standing shapes. Triangle A, P, Q four carries side ratios one to two root three to root thirteen — one hundred forty copies at spread one thirteenth. Beside it, C, B two, I six forms the exact two to three to root thirteen triangle, with forty copies at spread four thirteenths.
+
+[screen: TWISTED_HEX_CUBE_DIAG | dwell: 2.8s]
+say: Two more radical proportions share vertex C. Inscribed on the circle centered at B through C, triangle C, V, Y locks into root three, root five, and two root two — one hundred twelve copies at spread three eighths. Below it, E, C, N three echoes the cube diagonal, one to root two to root three, sixty-eight times at spread one third.
+
+=== act4_golden_pentagonal ===
+[bell:proposition]
+
+[screen: GOLDEN_CONSTRUCTOR | dwell: 2.8s]
+say: Deep inside the central Vesica sits the seed of the golden ratio itself. Triangle A, A seven, S eight holds exact legs one to two with hypotenuse root five, appearing seventy-two times at spread one fifth. Yet among Level three's straight lines, that exact slope never once appears.
+
+[screen: PENTAGON_HALF | dwell: 3.0s]
+say: Stranger still is triangle E, K four, V five. One leg stretches exactly phi times longer than the other — one to phi to root two plus phi — half of a regular pentagon, hiding twenty-four times in Level two long before pentagons awaken at Level three.
+
+=== act5_exact_zero_absences ===
+[bell:insight]
+
+[screen: PYTHAGOREAN_WALL_ZERO | dwell: 3.2s]
+say: Now search for the most famous right triangles in school geometry. Check all seven thousand three hundred thirty-two right triangles in Level two, and every single one of seventeen thousand five hundred sixty-two lines in Level three. Three-four-five. Five-twelve-thirteen. Seven-twenty-four-twenty-five. Eight-fifteen-seventeen. Every last one is zero.
+
+[screen: KEPLER_17GON_ZERO | dwell: 3.8s]
+say: The same quiet wall stops Gauss's seventeen-gon builder, one to four to root seventeen, and Kepler's golden triangle, one to root phi to phi, at spread one over phi squared. Both are exact zero across Level two and Level three lines. Pure straightedge and compass does not favor human favorites — it chooses its own algebraic harmony.

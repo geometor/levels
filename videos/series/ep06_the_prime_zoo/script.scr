@@ -1,0 +1,61 @@
+title: GEOMETOR — Episode 6: The Prime Zoo
+channel: @geometor
+resolution: 2560x1440
+fps: 30
+
+=== act1_hook_and_orientation ===
+[voice: voice_xdhacg1pn1cq | style: natural, calm, clear, and unhurried]
+
+[screen: HOOK_P11_VS_P5 | lead: 2.5s | dwell: 1.8s]
+say: Two families of prime square roots — root eleven in teal, and root five in gold — weave across the same plane of lines and circles.
+
+[screen: L0_L1_PRIME_3 | dwell: 2.2s]
+say: Where do those square roots begin? At Level zero, with only points A and B, no square roots exist at all. The very first crossing of the Vesica Piscis wakes up just one prime: root three.
+
+[screen: L2_SIX_PRIMES | dwell: 2.8s]
+say: Level two pushes to two hundred three points, and six primes appear: two, three, five, seven, eleven, and thirteen. Not a single prime seventeen or larger exists yet.
+
+=== act2_backbone_and_strata ===
+[bell:insight]
+
+[screen: Q_SQRT3_BACKBONE | dwell: 2.6s]
+say: At Level three, fifty thousand two hundred eighty-one curves fill the plane. Strip away every higher prime, and only six thousand nine — less than twelve percent — belong strictly to the hexagonal world of root three.
+
+[screen: P11_BEATS_P5 | dwell: 2.8s]
+say: You might expect the golden prime, root five, to dominate. Instead, root eleven outweighs it by more than four thousand curves — seventeen thousand six hundred twenty-seven to thirteen thousand two hundred seventy-four.
+
+=== act3_compass_only_and_collisions ===
+[bell:proposition]
+
+[screen: COMPASS_ONLY_300 | dwell: 3.4s]
+say: Now isolate the eleven primes brand new to Level three: seventeen, nineteen, twenty-three, twenty-nine, thirty-one, thirty-seven, forty-one, forty-three, forty-seven, sixty-seven, and seventy-three. Not one straight line carries them. All three hundred new-prime structures are circles.
+
+[screen: PURE_COMPASS_900X | dwell: 2.8s]
+say: Zoom nine hundred times into the x-axis at root six minus three halves. Thirty-six circles converge on a single pinpoint — with zero non-axis lines passing through it.
+
+[screen: Y_AXIS_TRIPLET_1260X | dwell: 2.8s]
+say: Along the y-axis, three distinct primes — eleven, three, and seven — crowd inside a gap barely thirteen thousandths wide, weaving fifty-one thousand six hundred two crossings and two hundred forty-six golden sections.
+
+[screen: ORION_BELT_0957 | dwell: 2.6s]
+say: On the x-axis near zero point nine five seven, three hubs form Orion's Belt. Here, the left pure-compass hub of root six commands thirty-six circles and dominates the trio.
+
+[screen: ORION_BELT_1957 | dwell: 3.0s]
+say: Shift right by exactly one unit, to one point nine five seven, and dominance flips completely. Now the right-hand hub at two root three minus three halves takes command, with thirty-nine curves passing through it.
+
+=== act4_gauss_17gon ===
+[bell:construction]
+
+[screen: GAUSS_45_CIRCLES | dwell: 2.8s]
+say: Among those three hundred new-prime circles, forty-five carry the exact square root of seventeen — opening the door halfway to Gauss's regular seventeen-gon.
+
+[screen: GAUSS_C5259_HALFWAY | dwell: 3.4s]
+say: The simplest is circle C five two five nine, centered at R three and passing through U, with exact radius root thirty-four. Across Level three, three hundred eighty-nine nested structures carry root seventeen, and fifty-two exact x-axis points hit one plus root seventeen over two — yet the full cosine of two pi over seventeen still waits for deeper nesting.
+
+=== act5_metallic_spectrum_and_nearmisses ===
+[bell:insight]
+
+[screen: METALLIC_SPECTRUM | dwell: 3.2s]
+say: Across exact ratios along the x-axis, root three leads the metallic family, and phi keeps the deepest ladders. Yet Bronze, root thirteen, beats Silver, root two, at both Level two and Level three — three thousand eight hundred sixteen to two thousand five hundred thirty-five — far above the null floor of cubic and transcendental controls.
+
+[screen: NEARMISS_HEPTAGON_PI | dwell: 3.8s]
+say: Impossible targets remain forever out of reach, yet Level three brushes extraordinarily close: line L eight eight two nine misses the regular heptagon angle by just six arcseconds, and circle C one nine four four five matches pi to within five thousandths of a percent. Next: the Triads.

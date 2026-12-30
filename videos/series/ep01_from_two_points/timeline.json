@@ -1,0 +1,232 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 A modal arc",
+  "peak_dbfs": -1.0,
+  "bed_rms_dbfs": -32.34,
+  "hiss_floor_db": -112.8,
+  "total_frames": 8911,
+  "total_duration_sec": 297.0333,
+  "acts": [
+    {
+      "id": "act1_overture_unbuild",
+      "mp4": "act_01_act1_overture_unbuild.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 90.3333,
+      "n_frames": 2710,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "OVERTURE_KF01_ARCHIPELAGO",
+          "local_start": 0.0,
+          "local_end": 11.5,
+          "speech_start": 2.9,
+          "speech_end": 9.7
+        },
+        {
+          "action": "OVERTURE_KF02_CAVERNS",
+          "local_start": 11.5,
+          "local_end": 22.61,
+          "speech_start": 11.5,
+          "speech_end": 20.81
+        },
+        {
+          "action": "OVERTURE_KF03_CROWN",
+          "local_start": 22.61,
+          "local_end": 30.34,
+          "speech_start": 22.61,
+          "speech_end": 28.54
+        },
+        {
+          "action": "OVERTURE_KF04_SODDY_B",
+          "local_start": 30.34,
+          "local_end": 41.22,
+          "speech_start": 30.34,
+          "speech_end": 39.42
+        },
+        {
+          "action": "OVERTURE_KF05_CROWN_8",
+          "local_start": 41.22,
+          "local_end": 50.16,
+          "speech_start": 41.22,
+          "speech_end": 48.36
+        },
+        {
+          "action": "OVERTURE_KF06_POLYGONS_15_24",
+          "local_start": 50.16,
+          "local_end": 60.07,
+          "speech_start": 50.16,
+          "speech_end": 58.27
+        },
+        {
+          "action": "OVERTURE_KF07_96_PENTAGONS",
+          "local_start": 60.07,
+          "local_end": 69.61,
+          "speech_start": 60.07,
+          "speech_end": 67.81
+        },
+        {
+          "action": "OVERTURE_KF08_GALAXY",
+          "local_start": 69.61,
+          "local_end": 78.74,
+          "speech_start": 69.61,
+          "speech_end": 76.74
+        },
+        {
+          "action": "OVERTURE_KF09_COLLAPSE_AB",
+          "local_start": 78.74,
+          "local_end": 90.333,
+          "speech_start": 78.74,
+          "speech_end": 86.13
+        }
+      ]
+    },
+    {
+      "id": "act2_l0_to_l1",
+      "mp4": "act_02_act2_l0_to_l1.mp4",
+      "start_sec": 90.3333,
+      "duration_sec": 30.0,
+      "n_frames": 900,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L1_PAIR_FIRST",
+          "local_start": 0.0,
+          "local_end": 10.1,
+          "speech_start": 0.8,
+          "speech_end": 8.6
+        },
+        {
+          "action": "L1_VESICA_BUILD",
+          "local_start": 10.1,
+          "local_end": 30.0,
+          "speech_start": 10.1,
+          "speech_end": 25.59
+        }
+      ]
+    },
+    {
+      "id": "act3_l1_to_l2",
+      "mp4": "act_03_act3_l1_to_l2.mp4",
+      "start_sec": 120.3333,
+      "duration_sec": 21.6333,
+      "n_frames": 649,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L2_PAIRS_FIRST",
+          "local_start": 0.0,
+          "local_end": 9.41,
+          "speech_start": 0.8,
+          "speech_end": 7.21
+        },
+        {
+          "action": "L2_CASCADE_BUILD",
+          "local_start": 9.41,
+          "local_end": 21.633,
+          "speech_start": 9.41,
+          "speech_end": 17.04
+        }
+      ]
+    },
+    {
+      "id": "act4_symbolic_model",
+      "mp4": "act_04_act4_symbolic_model.mp4",
+      "start_sec": 141.9667,
+      "duration_sec": 83.8333,
+      "n_frames": 2515,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L2_DEDUP",
+          "local_start": 0.0,
+          "local_end": 15.92,
+          "speech_start": 0.8,
+          "speech_end": 14.12
+        },
+        {
+          "action": "INSPECT_POINTS_CE",
+          "local_start": 15.92,
+          "local_end": 30.48,
+          "speech_start": 15.92,
+          "speech_end": 28.48
+        },
+        {
+          "action": "INSPECT_LINE_CE",
+          "local_start": 30.48,
+          "local_end": 39.83,
+          "speech_start": 30.48,
+          "speech_end": 37.83
+        },
+        {
+          "action": "INSPECT_CIRCLE_EC",
+          "local_start": 39.83,
+          "local_end": 50.46,
+          "speech_start": 39.83,
+          "speech_end": 48.26
+        },
+        {
+          "action": "L2_COMPLEX_PTS",
+          "local_start": 50.46,
+          "local_end": 64.04,
+          "speech_start": 50.46,
+          "speech_end": 61.64
+        },
+        {
+          "action": "L3_NESTED_RADICALS",
+          "local_start": 64.04,
+          "local_end": 83.833,
+          "speech_start": 64.04,
+          "speech_end": 79.23
+        }
+      ]
+    },
+    {
+      "id": "act5_l2_to_l3",
+      "mp4": "act_05_act5_l2_to_l3.mp4",
+      "start_sec": 225.8,
+      "duration_sec": 30.6333,
+      "n_frames": 919,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L3_PAIRS_FIRST",
+          "local_start": 0.0,
+          "local_end": 13.14,
+          "speech_start": 0.8,
+          "speech_end": 9.94
+        },
+        {
+          "action": "L3_SYMMETRIC_BANG",
+          "local_start": 13.14,
+          "local_end": 30.633,
+          "speech_start": 13.14,
+          "speech_end": 25.23
+        }
+      ]
+    },
+    {
+      "id": "act6_bounds_reach",
+      "mp4": "act_06_act6_bounds_reach.mp4",
+      "start_sec": 256.4333,
+      "duration_sec": 40.6,
+      "n_frames": 1218,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "BOUNDS_AND_REACH",
+          "local_start": 0.0,
+          "local_end": 40.6,
+          "speech_start": 0.8,
+          "speech_end": 33.09
+        }
+      ]
+    }
+  ]
+}
