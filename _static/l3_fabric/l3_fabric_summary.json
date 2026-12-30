@@ -1,0 +1,491 @@
+{
+  "resolution": [
+    3840,
+    2160
+  ],
+  "prime_strata": {
+    "total_lines": 17562,
+    "total_circles": 32719,
+    "q_sqrt3_backbone": {
+      "lines": 2244,
+      "circles": 3765,
+      "total": 6009
+    },
+    "new_l3_primes_compass_only": {
+      "lines": 0,
+      "circles": 300
+    },
+    "by_prime": {
+      "2": {
+        "lines": 3646,
+        "circles": 7241,
+        "total": 10887
+      },
+      "3": {
+        "lines": 17145,
+        "circles": 31990,
+        "total": 49135
+      },
+      "5": {
+        "lines": 4588,
+        "circles": 8686,
+        "total": 13274
+      },
+      "7": {
+        "lines": 3264,
+        "circles": 6325,
+        "total": 9589
+      },
+      "11": {
+        "lines": 6158,
+        "circles": 11469,
+        "total": 17627
+      },
+      "13": {
+        "lines": 3516,
+        "circles": 6746,
+        "total": 10262
+      },
+      "17": {
+        "lines": 0,
+        "circles": 45,
+        "total": 45
+      },
+      "19": {
+        "lines": 0,
+        "circles": 113,
+        "total": 113
+      },
+      "23": {
+        "lines": 0,
+        "circles": 30,
+        "total": 30
+      },
+      "29": {
+        "lines": 0,
+        "circles": 6,
+        "total": 6
+      },
+      "31": {
+        "lines": 0,
+        "circles": 34,
+        "total": 34
+      },
+      "37": {
+        "lines": 0,
+        "circles": 18,
+        "total": 18
+      },
+      "41": {
+        "lines": 0,
+        "circles": 6,
+        "total": 6
+      },
+      "43": {
+        "lines": 0,
+        "circles": 12,
+        "total": 12
+      },
+      "47": {
+        "lines": 0,
+        "circles": 18,
+        "total": 18
+      },
+      "67": {
+        "lines": 0,
+        "circles": 6,
+        "total": 6
+      },
+      "73": {
+        "lines": 0,
+        "circles": 12,
+        "total": 12
+      }
+    }
+  },
+  "axis_hubs": {
+    "l2_circle_incidence_min": 202,
+    "l2_circle_incidence_max": 202,
+    "l2_points_verified": 203,
+    "y_axis_top_hubs": [
+      {
+        "x": 0.0,
+        "y": 0.8660254,
+        "circles": 202,
+        "lines": 109,
+        "total": 311,
+        "l2_id": "F"
+      },
+      {
+        "x": 0.0,
+        "y": 1.9364917,
+        "circles": 202,
+        "lines": 181,
+        "total": 383,
+        "l2_id": "W"
+      },
+      {
+        "x": 0.0,
+        "y": 2.5980762,
+        "circles": 202,
+        "lines": 165,
+        "total": 367,
+        "l2_id": "H4"
+      },
+      {
+        "x": 0.0,
+        "y": 0.1339746,
+        "circles": 202,
+        "lines": 168,
+        "total": 370,
+        "l2_id": "S8"
+      },
+      {
+        "x": 0.0,
+        "y": 1.3228757,
+        "circles": 202,
+        "lines": 186,
+        "total": 388,
+        "l2_id": "L2"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 87,
+        "total": 289,
+        "l2_id": "Q8"
+      },
+      {
+        "x": 0.0,
+        "y": 1.8660254,
+        "circles": 202,
+        "lines": 168,
+        "total": 370,
+        "l2_id": "U8"
+      },
+      {
+        "x": 0.0,
+        "y": 4.330127,
+        "circles": 74,
+        "lines": 6,
+        "total": 80,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 2.8660254,
+        "circles": 62,
+        "lines": 6,
+        "total": 68,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 1.1339746,
+        "circles": 62,
+        "lines": 6,
+        "total": 68,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 3.5980762,
+        "circles": 59,
+        "lines": 8,
+        "total": 67,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 1.5980762,
+        "circles": 59,
+        "lines": 8,
+        "total": 67,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 1.7320508,
+        "circles": 54,
+        "lines": 7,
+        "total": 61,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 2.1339746,
+        "circles": 51,
+        "lines": 8,
+        "total": 59,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 0.5980762,
+        "circles": 51,
+        "lines": 10,
+        "total": 61,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 3.8660254,
+        "circles": 51,
+        "lines": 8,
+        "total": 59,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 4.5980762,
+        "circles": 51,
+        "lines": 10,
+        "total": 61,
+        "l2_id": null
+      },
+      {
+        "x": 0.0,
+        "y": 0.4019238,
+        "circles": 49,
+        "lines": 18,
+        "total": 67,
+        "l2_id": null
+      }
+    ],
+    "x_axis_top_hubs": [
+      {
+        "x": 3.2320508,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 167,
+        "total": 369,
+        "l2_id": "P7"
+      },
+      {
+        "x": 1.5,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 121,
+        "total": 323,
+        "l2_id": "D"
+      },
+      {
+        "x": 3.5,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 182,
+        "total": 384,
+        "l2_id": "J"
+      },
+      {
+        "x": 2.5,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 174,
+        "total": 376,
+        "l2_id": "S"
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 87,
+        "total": 289,
+        "l2_id": "Q8"
+      },
+      {
+        "x": 0.5,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 129,
+        "total": 331,
+        "l2_id": "B"
+      },
+      {
+        "x": 0.2320508,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 167,
+        "total": 369,
+        "l2_id": "X4"
+      },
+      {
+        "x": 4.5,
+        "y": 0.0,
+        "circles": 202,
+        "lines": 170,
+        "total": 372,
+        "l2_id": "R3"
+      },
+      {
+        "x": 2.8722813,
+        "y": 0.0,
+        "circles": 70,
+        "lines": 4,
+        "total": 74,
+        "l2_id": null
+      },
+      {
+        "x": 1.8027756,
+        "y": 0.0,
+        "circles": 67,
+        "lines": 4,
+        "total": 71,
+        "l2_id": null
+      },
+      {
+        "x": 2.8027756,
+        "y": 0.0,
+        "circles": 41,
+        "lines": 4,
+        "total": 45,
+        "l2_id": null
+      },
+      {
+        "x": 0.8027756,
+        "y": 0.0,
+        "circles": 41,
+        "lines": 4,
+        "total": 45,
+        "l2_id": null
+      },
+      {
+        "x": 2.2320508,
+        "y": 0.0,
+        "circles": 38,
+        "lines": 6,
+        "total": 44,
+        "l2_id": null
+      },
+      {
+        "x": 1.2320508,
+        "y": 0.0,
+        "circles": 38,
+        "lines": 6,
+        "total": 44,
+        "l2_id": null
+      },
+      {
+        "x": 0.9494897,
+        "y": 0.0,
+        "circles": 36,
+        "lines": 0,
+        "total": 36,
+        "l2_id": null
+      },
+      {
+        "x": 3.9494897,
+        "y": 0.0,
+        "circles": 36,
+        "lines": 0,
+        "total": 36,
+        "l2_id": null
+      },
+      {
+        "x": 1.9641016,
+        "y": 0.0,
+        "circles": 29,
+        "lines": 10,
+        "total": 39,
+        "l2_id": null
+      },
+      {
+        "x": 4.9641016,
+        "y": 0.0,
+        "circles": 29,
+        "lines": 10,
+        "total": 39,
+        "l2_id": null
+      }
+    ]
+  },
+  "set1_all_vs_golden": {
+    "set1_a": {
+      "half_x": 0.035,
+      "active_lines": 469,
+      "active_circles": 776,
+      "unique_ll": 26352,
+      "unique_cc": 127173,
+      "unique_all": 291561,
+      "golden_matched_exact": 3675,
+      "golden_cache_in_box": 3675,
+      "golden_pct": 1.26,
+      "elapsed_s": 4.12
+    },
+    "set1_bc": {
+      "half_x": 0.006,
+      "active_lines": 212,
+      "active_circles": 309,
+      "unique_all": 29292,
+      "unique_deg_ge3": 6430,
+      "golden_matched_exact": 313,
+      "golden_pct": 1.07,
+      "elapsed_s": 4.66
+    }
+  },
+  "set2_together_apart": {
+    "cx": 0.0,
+    "cy": 1.02,
+    "half_x": 0.38,
+    "elapsed_s": 9.52
+  },
+  "set3_axis_microscopes": {
+    "F_600x": {
+      "active_lines": 222,
+      "active_circles": 445,
+      "unique_all": 62290,
+      "elapsed_s": 2.46
+    },
+    "emergent_y_1134": {
+      "y": 1.1339746,
+      "incident_circles": 62,
+      "active_lines": 224,
+      "active_circles": 359,
+      "unique_all": 58103,
+      "golden_matched": 311,
+      "elapsed_s": 2.84
+    },
+    "pure_compass_x": {
+      "x": 0.94948974,
+      "exact_formula": "sqrt(6) - 3/2",
+      "incident_circles": 36,
+      "active_lines": 128,
+      "active_circles": 229,
+      "unique_all": 21831,
+      "golden_matched": 101,
+      "elapsed_s": 2.68
+    }
+  },
+  "set4_filtered_strata": {
+    "q_sqrt3": {
+      "lines": 2244,
+      "circles": 3765,
+      "elapsed_s": 3.23
+    },
+    "p11_vs_p5": {
+      "prime_11_total": 17627,
+      "prime_5_total": 13274,
+      "elapsed_s": 7.51
+    },
+    "new_prime_circles": {
+      "counts": {
+        "19": 113,
+        "31": 34,
+        "23": 30,
+        "47": 18,
+        "37": 18,
+        "43": 12,
+        "73": 12,
+        "29": 6,
+        "41": 6,
+        "67": 6,
+        "17": 45
+      },
+      "total_unique": 300,
+      "lines_with_new_primes": 0,
+      "elapsed_s": 1.87
+    }
+  },
+  "total_elapsed_s": 40.67
+}

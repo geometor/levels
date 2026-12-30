@@ -979,6 +979,241 @@
         ]
       }
     },
+    "log/26.363-010000/index": {
+      "id": "log/26.363-010000/index",
+      "docname": "log/26.363-010000/index",
+      "type": "log",
+      "title": "Fabric Exploration I — All L3 Intersections vs. Golden Points & 2,250× Microscope at W / V",
+      "url": "https://geometor.github.io/levels/log/26.363-010000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Created reusable microscope and filtered-strata library demos/l3_fabric_explorer.py and rendered Exploration Set I (three zero-blur native 3840×2160 4K plates) centered on the upper super-pencil hub W = (0, +√15/2 ≈ +1.9364917) (Klein D₂…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set1_a_V_all_vs_golden_385x_4k.png",
+      "image_alt": "Zero-blur 385x comparison of all 291,561 L3 intersections vs 3,675 golden points at W",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-010000",
+        "tags": [
+          "microscope",
+          "golden-points",
+          "zero-blur",
+          "twisted-star",
+          "fabric"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-020000/index": {
+      "id": "log/26.363-020000/index",
+      "docname": "log/26.363-020000/index",
+      "type": "log",
+      "title": "Fabric Exploration II — Lines & Circles Together and Apart on the Vesica Spine",
+      "url": "https://geometor.github.io/levels/log/26.363-020000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Rendered Exploration Set II: an exact 1:1 pixel-registered triplet at 3840×2160 across the upper Vesica spine (center (0.00, 1.02), half-width 0.38, ~35× zoom), framing Level-1 Vesica peak F = (0, √3/2), emergent L3 axis hub (0, 2 − √3/2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set2_a_vesica_spine_lines_only_4k.png",
+      "image_alt": "Upper Vesica spine showing only the 17,562 Level 3 lines",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-020000",
+        "tags": [
+          "lines-only",
+          "circles-only",
+          "vesica-spine",
+          "zero-blur",
+          "fabric"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-030000/index": {
+      "id": "log/26.363-030000/index",
+      "docname": "log/26.363-030000/index",
+      "type": "log",
+      "title": "Fabric Exploration III — Axis Convergence Hubs, the 202-Circle Rosette Law & Pure-Compass Centers",
+      "url": "https://geometor.github.io/levels/log/26.363-030000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Census and deep float64 vector microscopes (600×–900×) along the y-axis (x = 0) and x-axis (y = 0) inside the whispering gallery (demos/l3_fabric_explorer.py → docsrc/_static/l3_fabric/l3_fabric_summary.json).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set3_a_yaxis_F_202circle_rosette_600x_4k.png",
+      "image_alt": "600x float64 vector microscope of the 202-circle rosette at Vesica peak F",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-030000",
+        "tags": [
+          "axis-hubs",
+          "rosette-law",
+          "pure-compass",
+          "emergent-hubs",
+          "microscope"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-040000/index": {
+      "id": "log/26.363-040000/index",
+      "docname": "log/26.363-040000/index",
+      "type": "log",
+      "title": "Fabric Exploration IV — Algebraic Prime Strata, Prime-11 Dominance & 300 Compass-Only Prime Circles",
+      "url": "https://geometor.github.io/levels/log/26.363-040000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Classified all 50,281 symbolic Level-3 structures (17,562 lines + 32,719 circles) by square-free prime radical factors inside Pow(Integer(N), Rational(1, 2)) and rendered Exploration Set IV at native 3840×2160.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set4_a_filter_q_sqrt3_backbone_4k.png",
+      "image_alt": "Filtered Level 3 pure Q(sqrt(3)) backbone (6,009 structures)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-040000",
+        "tags": [
+          "prime-strata",
+          "prime-11",
+          "compass-only",
+          "gauss-17gon",
+          "filtered-sets"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-050000/index": {
+      "id": "log/26.363-050000/index",
+      "docname": "log/26.363-050000/index",
+      "type": "log",
+      "title": "Fabric Exploration V — Origin Q8 Horn-Angle Wings & 18,000× Inner Diamond",
+      "url": "https://geometor.github.io/levels/log/26.363-050000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Zoomed continuously into the Level-3 origin hub Q8 = (0, 0) across three zero-blur native 3840×2160 vector stages—from the 123× horn-angle butterfly through the 1,125× micro-lattice down to an 18,000× inner sanctum around (0, 0).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set5_a_origin_horn_angles_120x_4k.png",
+      "image_alt": "123x vector view of origin Q8 horn-angle tangent wings",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-050000",
+        "tags": [
+          "origin",
+          "Q8",
+          "horn-angles",
+          "18000x",
+          "microscope",
+          "vector-fabric"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-060000/index": {
+      "id": "log/26.363-060000/index",
+      "docname": "log/26.363-060000/index",
+      "type": "log",
+      "title": "Fabric Exploration VI — Three-Prime Radical Collisions Along Both Axes",
+      "url": "https://geometor.github.io/levels/log/26.363-060000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Rendered three 1,125×–1,260× zero-blur vector microscopes documenting places where three distinct square-free primes collide inside spans narrower than 0.015 along the y- and x-axes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set6_a_yaxis_prime_triplet_11_3_7_1260x_4k.png",
+      "image_alt": "1,260x microscope of the y-axis sqrt(11)-sqrt(3)-sqrt(7) triplet",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-060000",
+        "tags": [
+          "prime-triplets",
+          "orions-belt",
+          "sqrt11",
+          "sqrt7",
+          "sqrt6",
+          "microscope"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-070000/index": {
+      "id": "log/26.363-070000/index",
+      "docname": "log/26.363-070000/index",
+      "type": "log",
+      "title": "Fabric Exploration VII — Soddy Kiss X4 to Seed B & 15,000× Compass Graze",
+      "url": "https://geometor.github.io/levels/log/26.363-070000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Traced the x-axis corridor bridging Level-3’s exact Soddy tangency X4 = (√3 − 3/2, 0) and Seed B = (1/2, 0) across three scales: 73× corridor interferometer, 6,100× kiss microscope, and 15,000× Seed B compass graze.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set7_a_xaxis_corridor_X4_to_B_73x_4k.png",
+      "image_alt": "73x corridor interferometer linking Soddy kiss X4 and Seed B",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-070000",
+        "tags": [
+          "soddy-kiss",
+          "X4",
+          "seed-B",
+          "compass-graze",
+          "15000x",
+          "microscope"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
+    "log/26.363-080000/index": {
+      "id": "log/26.363-080000/index",
+      "docname": "log/26.363-080000/index",
+      "type": "log",
+      "title": "Fabric Exploration VIII — Orthogonal Axis-Centered & 66 Axis-Tangent Circles",
+      "url": "https://geometor.github.io/levels/log/26.363-080000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Isolated every Level-3 circle centered directly on either principal axis and every circle tangent to either axis, revealing the orthogonal coaxial skeleton underlying the Vesica field.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/set8_a_xaxis_centered_1277_circles_4k.png",
+      "image_alt": "All 1,277 Level 3 circles centered on the x-axis (cyan)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.363-080000",
+        "tags": [
+          "axis-centered",
+          "axis-tangent",
+          "coaxial-bundles",
+          "orthogonal-weave",
+          "circles"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "exploration"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",

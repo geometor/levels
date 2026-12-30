@@ -1,0 +1,98 @@
+{
+  "resolution": [
+    3840,
+    2160
+  ],
+  "set5_origin_sanctum": {
+    "horn_angles_123x": {
+      "tangent_x_circles": 12,
+      "tangent_y_circles": 14,
+      "orth_x_centered": 14,
+      "orth_y_centered": 12,
+      "elapsed_s": 2.0
+    },
+    "origin_1125x": {
+      "active_lines": 184,
+      "active_circles": 408,
+      "unique_all": 51333,
+      "golden_matched": 101,
+      "elapsed_s": 2.04
+    },
+    "origin_18000x": {
+      "half_x": 0.00075,
+      "active_lines": 100,
+      "active_circles": 210,
+      "unique_all": 3417,
+      "inner_x_lines": [
+        9104,
+        9266,
+        10509,
+        10658
+      ],
+      "inner_y_lines": [],
+      "golden_matched": 21,
+      "elapsed_s": 1.41
+    }
+  },
+  "set6_prime_triplets": {
+    "y_triplet_0402": {
+      "active_lines": 241,
+      "active_circles": 305,
+      "unique_all": 51602,
+      "golden_matched": 246,
+      "elapsed_s": 1.94
+    },
+    "x_belt_0957": {
+      "cx": 0.9568,
+      "active_lines": 106,
+      "active_circles": 189,
+      "unique_all": 15390,
+      "golden_matched": 71,
+      "elapsed_s": 1.46
+    },
+    "x_belt_1957": {
+      "cx": 1.9568,
+      "active_lines": 55,
+      "active_circles": 219,
+      "unique_all": 12842,
+      "golden_matched": 47,
+      "elapsed_s": 1.6
+    }
+  },
+  "set7_x4_to_b": {
+    "corridor_73x": {
+      "elapsed_s": 2.13
+    },
+    "soddy_X4_6100x": {
+      "x": 0.23205081,
+      "active_lines": 186,
+      "active_circles": 230,
+      "unique_all": 9112,
+      "golden_matched": 34,
+      "elapsed_s": 1.73
+    },
+    "seed_B_15000x": {
+      "half_x": 0.0009,
+      "graze_x": 0.49986267,
+      "graze_dist": 0.00013733,
+      "graze_circles": [
+        5394,
+        5674
+      ],
+      "active_lines": 130,
+      "active_circles": 212,
+      "unique_all": 1793,
+      "golden_matched": 3,
+      "elapsed_s": 1.41
+    }
+  },
+  "set8_orthogonal_axes": {
+    "x_centered_circles": 1277,
+    "y_centered_circles": 1163,
+    "tangent_to_x_axis": 28,
+    "tangent_to_y_axis": 38,
+    "tangent_union": 66,
+    "elapsed_s": 1.76
+  },
+  "total_elapsed_s": 22.07
+}
