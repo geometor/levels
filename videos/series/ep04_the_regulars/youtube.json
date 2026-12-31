@@ -34,5 +34,24 @@
   ],
   "description": "Level 3 breaks cleanly past the hexagonal ceiling of Levels 1 and 2 \u2014 awakening 96 exact axial pentagons, 4 giant r=3 decagons, 58 octagon hosts, Euclid's IV.16 15-gon, and concentric 24-gons \u2014 while proving the Circumscribed One-Level Lag Theorem: tangent cages always trail inscribed orders by one full construction level, locking Archimedes' exact {3,4,6,12} traps on C12/C15 (36 tangents each) and Vesica C0 (16 tangents).\n\nGEOMETOR Levels \u2014 Master Series (Episode 4 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 06. Regular Polygons & Circumscribed One-Level Lag: https://geometor.github.io/levels/observations/06-regular-polygons-and-circumscribed-lag/\n\nChapters:\n0:00 Zero-Text Hook & Level-1 / Level-2 Orientation\n1:00 Inscribed Awakening: 96 Pentagons, Decagons, 15- & 24-gons\n2:43 The Circumscribed One-Level Lag Theorem\n3:48 Archimedes Inner & Outer Traps (C12, C15, Vesica C0)\n4:35 37-Circle Concentric Polygon Towers on Seeds A & B\n\nhttps://geometor.com",
   "playlist_id": "PLfJeqyhODE3s",
-  "status": "master_ready"
+  "status": "master_ready",
+  "uploads": {
+    "wide_1080p": {
+      "version": 1,
+      "video_id": "0rfzup4RsGQ",
+      "url": "https://youtu.be/0rfzup4RsGQ",
+      "studio_url": "https://studio.youtube.com/video/0rfzup4RsGQ/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy5EQUE1NTFDRjcwMDg0NEMz",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-31T08:13:45.260479+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-31T08:13:50.881486+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": []
+  },
+  "version": 1
 }

@@ -127,10 +127,10 @@ Every frame obeys the following hard rendering contract:
 | :---: | :--- | :--- | :--- | :--- |
 | **1** | `ep01_from_two_points/OUTLINE.md` | **From Two Points to Level 3** | Universal Orientation · `1.747B` Split · `30.36M` Sky-Map | **PUBLIC** · https://youtu.be/tMXXV2Hq9a0 (`v5`, `316.02 MB`) |
 | **2** | [`ep02_the_golden_galaxy/OUTLINE.md`](ep02_the_golden_galaxy/OUTLINE.md) | **The Golden Galaxy** | **Strictly 2D (ZERO arches)** · Sieve · `LLL = 0` | **PUBLIC** · https://youtu.be/GdfwT0Qh2Fk (`v1`, `374.67 MB`) |
-| **3** | [`ep03_the_golden_cathedral/OUTLINE.md`](ep03_the_golden_cathedral/OUTLINE.md) | **The Golden Cathedral** | `D₂` Mandalas · **Unfilled 3D Arches** · Aerial Nodes | **Master on GV (`335.80 MB`)** · queued for public upload |
-| **4** | [`ep04_the_regulars/OUTLINE.md`](ep04_the_regulars/OUTLINE.md) | **The Regulars** | Inscribed vs. **Circumscribed One-Level Lag** | **Master on GV (`260.87 MB`)** · queued for public upload |
-| **5** | [`ep05_the_circles/OUTLINE.md`](ep05_the_circles/OUTLINE.md) | **The Circles** | **Flower of Life `17/19` & `16/19`** · Descartes `K₄` | **Master on GV (`495.01 MB`)** · queued for public upload |
-| **6** | [`ep06_the_prime_zoo/OUTLINE.md`](ep06_the_prime_zoo/OUTLINE.md) | **The Prime Zoo** | Compass-Only Primes (`300c, 0l`) · Gauss `17`-gon | **Master on GV (`468.23 MB`)** · queued for public upload |
-| **7** | [`ep07_the_triads/OUTLINE.md`](ep07_the_triads/OUTLINE.md) | **The Triads** | Right Triangles · `448` Spreads · Exact Zeros | **Master on GV (`219.21 MB`)** · queued for public upload |
+| **3** | [`ep03_the_golden_cathedral/OUTLINE.md`](ep03_the_golden_cathedral/OUTLINE.md) | **The Golden Cathedral** | `D₂` Mandalas · **Unfilled 3D Arches** · Aerial Nodes | **PUBLIC** · https://youtu.be/8qdNG-fvBXA (`v1`, `335.80 MB`) |
+| **4** | [`ep04_the_regulars/OUTLINE.md`](ep04_the_regulars/OUTLINE.md) | **The Regulars** | Inscribed vs. **Circumscribed One-Level Lag** | **PUBLIC** · https://youtu.be/0rfzup4RsGQ (`v1`, `260.87 MB`) |
+| **5** | [`ep05_the_circles/OUTLINE.md`](ep05_the_circles/OUTLINE.md) | **The Circles** | **Flower of Life `17/19` & `16/19`** · Descartes `K₄` | **PUBLIC** · https://youtu.be/c5aJBbPZwvY (`v1`, `495.01 MB`) |
+| **6** | [`ep06_the_prime_zoo/OUTLINE.md`](ep06_the_prime_zoo/OUTLINE.md) | **The Prime Zoo** | Compass-Only Primes (`300c, 0l`) · Gauss `17`-gon | **PUBLIC** · https://youtu.be/San5XPFwtxU (`v1`, `468.23 MB`) |
+| **7** | [`ep07_the_triads/OUTLINE.md`](ep07_the_triads/OUTLINE.md) | **The Triads** | Right Triangles · `448` Spreads · Exact Zeros | **PUBLIC** · https://youtu.be/wQHhMbAvK1I (`v1`, `219.21 MB`) |
 | **8** | [`ep08_the_dual/OUTLINE.md`](ep08_the_dual/OUTLINE.md) | **The Dual** | Twisted Star · Polar Dual · Living Morphology | **Master on GV (`432.89 MB`)** · queued for public upload |
 | **9** | [`ep09_the_engine/OUTLINE.md`](ep09_the_engine/OUTLINE.md) | **The Engine** | Exact Symbolic Discovery · Level-4 Cliff | **Master on GV (`356.86 MB`)** · queued for public upload |

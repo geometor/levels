@@ -34,5 +34,24 @@
   ],
   "description": "Every right triangle and rational spread hiding directly inside Levels 1 and 2: 4 Thales 30\u00b0-60\u00b0-90\u00b0 triads in L1, exploding to 7,332 right triangles (1,248 Thales-inscribed, 6,084 free-standing) across 448 distinct spreads in L2 \u2014 including Eisenstein \u221a3:2:\u221a7 (s=3/7), twin \u221a13 shapes (A-P-Q4 1:2\u221a3:\u221a13, s=1/13 and C-B2-I6 2:3:\u221a13, s=4/13), Twisted-Hex \u221a3:\u221a5:2\u221a2 (s=3/8), Golden 1:2:\u221a5 (s=1/5), and Pentagon-half 1:\u03c6:\u221a(2+\u03c6). Then prove exact zero occurrences of (3,4,5), (5,12,13), (7,24,25), (8,15,17), 17-gon (1:4:\u221a17), and Kepler (1:\u221a\u03c6:\u03c6, s=1/\u03c6\u00b2=2\u2212\u03c6) across L2 right triangles and all 17,562 L3 line spreads.\n\nGEOMETOR Levels \u2014 Master Series (Episode 7 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 11. Rational Spread Triads & Classic Zero Wall: https://geometor.github.io/levels/observations/11-rational-spread-triads-and-zero-wall/\n\nChapters:\n0:00 Zero-Text Thales Constellation & L1/L2 Orientation\n1:13 Classical Families: 30-60-90, 15-75-90 & 45-45-90\n2:08 Radical Families: Eisenstein \u221a7, Twin \u221a13, Twisted-Hex & Cube-Diag\n3:36 Golden (1:2:\u221a5) & Pentagon-Half (1:\u03c6:\u221a(2+\u03c6)) Triads\n4:33 Exact Zero Absences: Pythagorean Wall, 17-gon & Kepler\n\nhttps://geometor.com",
   "playlist_id": "PLfJeqyhODE3s",
-  "status": "master_ready"
+  "status": "master_ready",
+  "uploads": {
+    "wide_1080p": {
+      "version": 1,
+      "video_id": "wQHhMbAvK1I",
+      "url": "https://youtu.be/wQHhMbAvK1I",
+      "studio_url": "https://studio.youtube.com/video/wQHhMbAvK1I/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy45RTgxNDRBMzUwRjQ0MDhC",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-31T08:20:01.645144+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-31T08:20:07.164889+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": []
+  },
+  "version": 1
 }
