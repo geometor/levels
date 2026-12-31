@@ -132,5 +132,5 @@ Every frame obeys the following hard rendering contract:
 | **5** | [`ep05_the_circles/OUTLINE.md`](ep05_the_circles/OUTLINE.md) | **The Circles** | **Flower of Life `17/19` & `16/19`** · Descartes `K₄` | **PUBLIC** · https://youtu.be/c5aJBbPZwvY (`v1`, `495.01 MB`) |
 | **6** | [`ep06_the_prime_zoo/OUTLINE.md`](ep06_the_prime_zoo/OUTLINE.md) | **The Prime Zoo** | Compass-Only Primes (`300c, 0l`) · Gauss `17`-gon | **PUBLIC** · https://youtu.be/San5XPFwtxU (`v1`, `468.23 MB`) |
 | **7** | [`ep07_the_triads/OUTLINE.md`](ep07_the_triads/OUTLINE.md) | **The Triads** | Right Triangles · `448` Spreads · Exact Zeros | **PUBLIC** · https://youtu.be/wQHhMbAvK1I (`v1`, `219.21 MB`) |
-| **8** | [`ep08_the_dual/OUTLINE.md`](ep08_the_dual/OUTLINE.md) | **The Dual** | Twisted Star · Polar Dual · Living Morphology | **Master on GV (`432.89 MB`)** · queued for public upload |
-| **9** | [`ep09_the_engine/OUTLINE.md`](ep09_the_engine/OUTLINE.md) | **The Engine** | Exact Symbolic Discovery · Level-4 Cliff | **Master on GV (`356.86 MB`)** · queued for public upload |
+| **8** | [`ep08_the_dual/OUTLINE.md`](ep08_the_dual/OUTLINE.md) | **The Dual** | Twisted Star · Polar Dual · Living Morphology | **PUBLIC** · https://youtu.be/2zP2lveorYk (`v1`, `432.89 MB`) |
+| **9** | [`ep09_the_engine/OUTLINE.md`](ep09_the_engine/OUTLINE.md) | **The Engine** | Exact Symbolic Discovery · Level-4 Cliff | **PUBLIC** · https://youtu.be/eB-FiSEueWs (`v1`, `356.86 MB`) |
