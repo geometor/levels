@@ -2405,7 +2405,7 @@ def _promote_ep06(tl: dict[str, object], fc: FabricContext) -> None:
         f"{_fmt_mmss(float(acts_by_id['act4_gauss_17gon']['start_sec']))}"
         " Gauss 17-gon Halfway Awakening (C5259)",
         f"{_fmt_mmss(float(acts_by_id['act5_metallic_spectrum_and_nearmisses']['start_sec']))}"
-        " Bronze > Silver & Classical Near-Misses",
+        " Bronze Over Silver & Classical Near-Misses",
     ]
     thumb = _build_ep06_thumbnail(fc)
     promote_series_package(
@@ -2419,7 +2419,7 @@ def _promote_ep06(tl: dict[str, object], fc: FabricContext) -> None:
             "11 new Level-3 primes, ZERO straight lines carry them — all 300 new-prime "
             "structures are circles, including 45 exact √17 circles led by C5259 (r = √34). "
             "Plus √11 vs √5 (102.5M vs 57.7M crossings), pure-compass √6 − 3/2 (36 circles, "
-            "0 lines), Orion's Belt +1 flip, Bronze > Silver, and 6.04″ heptagon & 0.0048% π "
+            "0 lines), Orion's Belt +1 flip, Bronze over Silver, and 6.04″ heptagon & 0.0048% π "
             "near-misses."
         ),
         chapters=chapters,

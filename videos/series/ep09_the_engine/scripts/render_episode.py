@@ -2401,7 +2401,7 @@ def _promote_ep09(
             "folding 17,562 lines down to 4,449 symmetry orbits, pivoting onto one 1D "
             "carrier line, compressing 10,694,683 golden points into a 148 MB parent "
             "recipe archive (13,500× smaller than 2 TB), and mapping the 30.36M-unit "
-            "outer cloud facing Level 4's ~10¹⁸ crossings and >91M-unit circles."
+            "outer cloud facing Level 4's ~10¹⁸ crossings and over 91M-unit circles."
         ),
         chapters=chapters,
         tags=[
