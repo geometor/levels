@@ -3,10 +3,10 @@
   "sample_rate": 48000,
   "audio_profile": "Crystal Bowls \u00b7 A modal arc",
   "peak_dbfs": -1.0,
-  "bed_rms_dbfs": -32.34,
+  "bed_rms_dbfs": -32.37,
   "hiss_floor_db": -112.8,
-  "total_frames": 8911,
-  "total_duration_sec": 297.0333,
+  "total_frames": 9785,
+  "total_duration_sec": 326.1667,
   "acts": [
     {
       "id": "act1_overture_unbuild",
@@ -189,8 +189,8 @@
       "id": "act5_l2_to_l3",
       "mp4": "act_05_act5_l2_to_l3.mp4",
       "start_sec": 225.8,
-      "duration_sec": 30.6333,
-      "n_frames": 919,
+      "duration_sec": 54.1667,
+      "n_frames": 1625,
       "lead_in_sec": 0.8,
       "tail_pad_sec": 1.6,
       "cues": [
@@ -204,27 +204,34 @@
         {
           "action": "L3_SYMMETRIC_BANG",
           "local_start": 13.14,
-          "local_end": 30.633,
+          "local_end": 29.03,
           "speech_start": 13.14,
           "speech_end": 25.23
+        },
+        {
+          "action": "L3_ELEMENTAL_SPLIT",
+          "local_start": 29.03,
+          "local_end": 54.167,
+          "speech_start": 29.03,
+          "speech_end": 49.76
         }
       ]
     },
     {
       "id": "act6_bounds_reach",
       "mp4": "act_06_act6_bounds_reach.mp4",
-      "start_sec": 256.4333,
-      "duration_sec": 40.6,
-      "n_frames": 1218,
+      "start_sec": 279.9667,
+      "duration_sec": 46.2,
+      "n_frames": 1386,
       "lead_in_sec": 0.8,
       "tail_pad_sec": 3.5,
       "cues": [
         {
           "action": "BOUNDS_AND_REACH",
           "local_start": 0.0,
-          "local_end": 40.6,
+          "local_end": 46.2,
           "speech_start": 0.8,
-          "speech_end": 33.09
+          "speech_end": 38.7
         }
       ]
     }

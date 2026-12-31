@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 A sus2 home (The Engine)",
+  "peak_dbfs": -1.0,
+  "bed_rms_dbfs": -33.05,
+  "hiss_floor_db": -113.1,
+  "total_frames": 9279,
+  "total_duration_sec": 309.3,
+  "acts": [
+    {
+      "id": "act1_hook_and_scale",
+      "mp4": "act_01_act1_hook_and_scale.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 66.9333,
+      "n_frames": 2008,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_CARRIER_SWEEP",
+          "local_start": 0.0,
+          "local_end": 14.0,
+          "speech_start": 2.9,
+          "speech_end": 12.2
+        },
+        {
+          "action": "L2_SOLVES_DIRECTLY",
+          "local_start": 14.0,
+          "local_end": 34.15,
+          "speech_start": 14.0,
+          "speech_end": 31.75
+        },
+        {
+          "action": "L3_NAIVE_WALL",
+          "local_start": 34.15,
+          "local_end": 66.933,
+          "speech_start": 34.15,
+          "speech_end": 62.15
+        }
+      ]
+    },
+    {
+      "id": "act2_symmetry_folding",
+      "mp4": "act_02_act2_symmetry_folding.mp4",
+      "start_sec": 66.9333,
+      "duration_sec": 47.9333,
+      "n_frames": 1438,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "D2_FOUR_LINE_ORBIT",
+          "local_start": 0.0,
+          "local_end": 22.66,
+          "speech_start": 0.8,
+          "speech_end": 20.26
+        },
+        {
+          "action": "D2_FOLD_REDUCTION",
+          "local_start": 22.66,
+          "local_end": 47.933,
+          "speech_start": 22.66,
+          "speech_end": 43.54
+        }
+      ]
+    },
+    {
+      "id": "act3_carrier_line_pivot",
+      "mp4": "act_03_act3_carrier_line_pivot.mp4",
+      "start_sec": 114.8667,
+      "duration_sec": 45.8667,
+      "n_frames": 1376,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "PIVOT_ONE_CARRIER_LINE",
+          "local_start": 0.0,
+          "local_end": 19.1,
+          "speech_start": 0.8,
+          "speech_end": 16.5
+        },
+        {
+          "action": "PIVOT_SORTED_SECTIONS",
+          "local_start": 19.1,
+          "local_end": 45.867,
+          "speech_start": 19.1,
+          "speech_end": 41.26
+        }
+      ]
+    },
+    {
+      "id": "act4_fast_to_exact",
+      "mp4": "act_04_act4_fast_to_exact.mp4",
+      "start_sec": 160.7333,
+      "duration_sec": 59.1,
+      "n_frames": 1773,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "VERIFY_ONE_TRIPLE_PARENTS",
+          "local_start": 0.0,
+          "local_end": 25.51,
+          "speech_start": 0.8,
+          "speech_end": 22.71
+        },
+        {
+          "action": "VERIFY_EXACT_ZERO_TEST",
+          "local_start": 25.51,
+          "local_end": 59.1,
+          "speech_start": 25.51,
+          "speech_end": 53.91
+        }
+      ]
+    },
+    {
+      "id": "act5_archive_and_cliff",
+      "mp4": "act_05_act5_archive_and_cliff.mp4",
+      "start_sec": 219.8333,
+      "duration_sec": 89.4667,
+      "n_frames": 2684,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "ARCHIVE_LIVE_RECONSTRUCT",
+          "local_start": 0.0,
+          "local_end": 32.25,
+          "speech_start": 0.8,
+          "speech_end": 29.25
+        },
+        {
+          "action": "OORT_PULLBACK_L3_BOUND",
+          "local_start": 32.25,
+          "local_end": 53.42,
+          "speech_start": 32.25,
+          "speech_end": 50.42
+        },
+        {
+          "action": "LEVEL4_CLIFF_FRONTIER",
+          "local_start": 53.42,
+          "local_end": 89.467,
+          "speech_start": 53.42,
+          "speech_end": 81.97
+        }
+      ]
+    }
+  ]
+}

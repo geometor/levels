@@ -2,7 +2,7 @@
   "title": "GEOMETOR Levels \u2014 Ep 1: From Two Points to Level 3",
   "channel": "@geometor",
   "categoryId": "27",
-  "privacyStatus": "unlisted",
+  "privacyStatus": "public",
   "episode": 1,
   "video_file": "ep01_from_two_points_1440p.mp4",
   "thumbnail_file": "ep01_from_two_points_thumb.png",
@@ -11,7 +11,7 @@
     "thumbnail": "ep01_from_two_points_thumb.png",
     "thumbnail_16x9_png": "ep01_from_two_points_thumb.png"
   },
-  "duration_sec": 297.033,
+  "duration_sec": 326.167,
   "resolution": "2560x1440",
   "fps": 30,
   "chapters": [
@@ -21,7 +21,7 @@
     "2:00 Level 2 \u2014 15 Pairs & 203 Points",
     "2:22 Exact Symbolic Model & Nested Radicals",
     "3:46 Level 3 \u2014 20,503 Pairs & Symmetric Big Bang",
-    "4:16 Bounds (13.5) & Total Reach (30.36M)"
+    "4:40 Bounds (13.5) & Total Reach (30.36M)"
   ],
   "tags": [
     "GEOMETOR",
@@ -32,22 +32,22 @@
     "symbolic geometry",
     "straightedge and compass"
   ],
-  "description": "Start with two green seed points, A and B. Apply one unchanging rule \u2014 the line and two circles on every unordered pair of points \u2014 and watch 2 points become 6, then 203, then 50,281 curves weaving over 1.72 billion exact crossings, with all 32,719 circles bounded inside 13.5 while nearly-parallel lines reach past 30.36 million units.\n\nGEOMETOR Levels \u2014 Master Series (Episode 1 of 9)\n\nChapters:\n0:00 Inside Level 3 \u2014 50,281 Curves & 1.72B Crossings\n1:19 Level 0 \u2014 It Starts With Two Points\n1:30 Level 1 \u2014 One Pair & The Vesica Piscis\n2:00 Level 2 \u2014 15 Pairs & 203 Points\n2:22 Exact Symbolic Model & Nested Radicals\n3:46 Level 3 \u2014 20,503 Pairs & Symmetric Big Bang\n4:16 Bounds (13.5) & Total Reach (30.36M)\n\nhttps://geometor.com",
+  "description": "Start with two green seed points, A and B. Apply one unchanging rule \u2014 the line and two circles on every unordered pair of points \u2014 and watch 2 points become 6, then 203, then 50,281 curves weaving over 1.72 billion exact crossings, with all 32,719 circles bounded inside 13.5 while nearly-parallel lines reach past 30.36 million units.\n\nGEOMETOR Levels \u2014 Master Series (Episode 1 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 01. Combinatorial Explosion & Oort-Cloud Reach: https://geometor.github.io/levels/observations/01-combinatorial-explosion-and-oort-reach/\n\u2022 08. 202-Circle Rosette Law & Coaxial Skeleton: https://geometor.github.io/levels/observations/08-rosette-law-and-coaxial-skeleton/\n\nChapters:\n0:00 Inside Level 3 \u2014 50,281 Curves & 1.72B Crossings\n1:19 Level 0 \u2014 It Starts With Two Points\n1:30 Level 1 \u2014 One Pair & The Vesica Piscis\n2:00 Level 2 \u2014 15 Pairs & 203 Points\n2:22 Exact Symbolic Model & Nested Radicals\n3:46 Level 3 \u2014 20,503 Pairs & Symmetric Big Bang\n4:40 Bounds (13.5) & Total Reach (30.36M)\n\nhttps://geometor.com",
   "playlist_id": "PLfJeqyhODE3s",
   "status": "master_ready",
   "uploads": {
     "wide_1080p": {
-      "version": 4,
-      "video_id": "658e9jUle1I",
-      "url": "https://youtu.be/658e9jUle1I",
-      "studio_url": "https://studio.youtube.com/video/658e9jUle1I/edit",
+      "version": 5,
+      "video_id": "tMXXV2Hq9a0",
+      "url": "https://youtu.be/tMXXV2Hq9a0",
+      "studio_url": "https://studio.youtube.com/video/tMXXV2Hq9a0/edit",
       "caption_id": null,
       "playlist_id": "PLfJeqyhODE3s",
-      "playlist_item_id": "UExmSmVxeWhPREUzcy5EMEEwRUY5M0RDRTU3NDJC",
-      "privacyStatus": "unlisted",
-      "uploaded_at": "2026-12-30T19:28:38.575307+00:00",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy45ODRDNTg0QjA4NkFBNkQy",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-31T02:28:13.241220+00:00",
       "thumbnail_set": true,
-      "updated_at": "2026-12-30T19:28:44.920589+00:00"
+      "updated_at": "2026-12-31T02:47:14.967315+00:00"
     }
   },
   "history": {
@@ -103,8 +103,25 @@
         "superseded_at": "2026-12-30T19:28:38.575307+00:00",
         "playlist_removed": true,
         "unlisted_confirmed": true
+      },
+      {
+        "version": 4,
+        "video_id": "658e9jUle1I",
+        "url": "https://youtu.be/658e9jUle1I",
+        "studio_url": "https://studio.youtube.com/video/658e9jUle1I/edit",
+        "caption_id": null,
+        "playlist_id": "PLfJeqyhODE3s",
+        "playlist_item_id": "UExmSmVxeWhPREUzcy5EMEEwRUY5M0RDRTU3NDJC",
+        "privacyStatus": "unlisted",
+        "uploaded_at": "2026-12-30T19:28:38.575307+00:00",
+        "thumbnail_set": true,
+        "updated_at": "2026-12-30T19:28:44.920589+00:00",
+        "superseded_by": "tMXXV2Hq9a0",
+        "superseded_at": "2026-12-31T02:28:13.241220+00:00",
+        "playlist_removed": true,
+        "unlisted_confirmed": true
       }
     ]
   },
-  "version": 4
+  "version": 5
 }

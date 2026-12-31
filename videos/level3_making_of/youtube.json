@@ -2,7 +2,7 @@
   "title": "Making Of GEOMETOR Level 3 \u2014 Exact Symbolic Discovery at Scale",
   "channel": "@geometor",
   "categoryId": "27",
-  "privacyStatus": "public",
+  "privacyStatus": "unlisted",
   "tags": [
     "GEOMETOR",
     "golden ratio",
@@ -45,11 +45,13 @@
       "caption_id": null,
       "playlist_id": "PLfJeqyhODE3s",
       "playlist_item_id": "UExmSmVxeWhPREUzcy4wMTcyMDhGQUE4NTIzM0Y5",
-      "privacyStatus": "public",
+      "privacyStatus": "unlisted",
       "published_at": "2026-12-27T19:40:53.188697+00:00",
       "uploaded_at": "2026-12-27T19:40:53.188697+00:00",
       "thumbnail_set": true,
-      "updated_at": "2026-12-27T19:43:45.257162+00:00"
+      "updated_at": "2026-12-31T02:47:14.967315+00:00",
+      "playlist_removed": true,
+      "unlisted_confirmed": true
     }
   },
   "history": {

@@ -1,0 +1,165 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 E-B-F# spectrum (Prime Zoo)",
+  "peak_dbfs": -1.02,
+  "bed_rms_dbfs": -32.43,
+  "hiss_floor_db": -111.7,
+  "total_frames": 9853,
+  "total_duration_sec": 328.4333,
+  "acts": [
+    {
+      "id": "act1_hook_and_orientation",
+      "mp4": "act_01_act1_hook_and_orientation.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 55.7,
+      "n_frames": 1671,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_P11_VS_P5",
+          "local_start": 0.0,
+          "local_end": 16.85,
+          "speech_start": 2.9,
+          "speech_end": 15.05
+        },
+        {
+          "action": "L0_L1_PRIME_3",
+          "local_start": 16.85,
+          "local_end": 34.74,
+          "speech_start": 16.85,
+          "speech_end": 32.54
+        },
+        {
+          "action": "L2_SIX_PRIMES",
+          "local_start": 34.74,
+          "local_end": 55.7,
+          "speech_start": 34.74,
+          "speech_end": 51.3
+        }
+      ]
+    },
+    {
+      "id": "act2_backbone_and_strata",
+      "mp4": "act_02_act2_backbone_and_strata.mp4",
+      "start_sec": 55.7,
+      "duration_sec": 43.7333,
+      "n_frames": 1312,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "Q_SQRT3_BACKBONE",
+          "local_start": 0.0,
+          "local_end": 21.04,
+          "speech_start": 0.8,
+          "speech_end": 18.44
+        },
+        {
+          "action": "P11_BEATS_P5",
+          "local_start": 21.04,
+          "local_end": 43.733,
+          "speech_start": 21.04,
+          "speech_end": 39.33
+        }
+      ]
+    },
+    {
+      "id": "act3_compass_only_and_collisions",
+      "mp4": "act_03_act3_compass_only_and_collisions.mp4",
+      "start_sec": 99.4333,
+      "duration_sec": 115.7,
+      "n_frames": 3471,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "COMPASS_ONLY_300",
+          "local_start": 0.0,
+          "local_end": 31.87,
+          "speech_start": 0.8,
+          "speech_end": 28.47
+        },
+        {
+          "action": "PURE_COMPASS_900X",
+          "local_start": 31.87,
+          "local_end": 51.0,
+          "speech_start": 31.87,
+          "speech_end": 48.2
+        },
+        {
+          "action": "Y_AXIS_TRIPLET_1260X",
+          "local_start": 51.0,
+          "local_end": 73.17,
+          "speech_start": 51.0,
+          "speech_end": 70.37
+        },
+        {
+          "action": "ORION_BELT_0957",
+          "local_start": 73.17,
+          "local_end": 92.63,
+          "speech_start": 73.17,
+          "speech_end": 90.03
+        },
+        {
+          "action": "ORION_BELT_1957",
+          "local_start": 92.63,
+          "local_end": 115.7,
+          "speech_start": 92.63,
+          "speech_end": 111.09
+        }
+      ]
+    },
+    {
+      "id": "act4_gauss_17gon",
+      "mp4": "act_04_act4_gauss_17gon.mp4",
+      "start_sec": 215.1333,
+      "duration_sec": 47.9,
+      "n_frames": 1437,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "GAUSS_45_CIRCLES",
+          "local_start": 0.0,
+          "local_end": 16.33,
+          "speech_start": 0.8,
+          "speech_end": 13.53
+        },
+        {
+          "action": "GAUSS_C5259_HALFWAY",
+          "local_start": 16.33,
+          "local_end": 47.9,
+          "speech_start": 16.33,
+          "speech_end": 42.9
+        }
+      ]
+    },
+    {
+      "id": "act5_metallic_spectrum_and_nearmisses",
+      "mp4": "act_05_act5_metallic_spectrum_and_nearmisses.mp4",
+      "start_sec": 263.0333,
+      "duration_sec": 65.4,
+      "n_frames": 1962,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "METALLIC_SPECTRUM",
+          "local_start": 0.0,
+          "local_end": 33.58,
+          "speech_start": 0.8,
+          "speech_end": 30.38
+        },
+        {
+          "action": "NEARMISS_HEPTAGON_PI",
+          "local_start": 33.58,
+          "local_end": 65.4,
+          "speech_start": 33.58,
+          "speech_end": 58.11
+        }
+      ]
+    }
+  ]
+}

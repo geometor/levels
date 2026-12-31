@@ -1,0 +1,37 @@
+{
+  "title": "GEOMETOR Levels \u2014 Ep 3: The Golden Cathedral",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "episode": 3,
+  "video_file": "ep03_the_golden_cathedral_1440p.mp4",
+  "thumbnail_file": "ep03_the_golden_cathedral_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "ep03_the_golden_cathedral_1440p.mp4",
+    "thumbnail": "ep03_the_golden_cathedral_thumb.png",
+    "thumbnail_16x9_png": "ep03_the_golden_cathedral_thumb.png"
+  },
+  "duration_sec": 329.033,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 The Golden Cathedral \u2014 Level 2 Ceiling & 18.64Q \u2192 5.65M",
+    "1:02 Warmup: orbit_0000 k=6, Klein D2 Mandala & 13.655\u00b0 Roofline",
+    "2:32 Twin k=14 Lucas-29 Wings, Obstruction QED & 3D V-Gable",
+    "3:47 The 5.65M Roofline Sky & Focal Hubs (V, W)",
+    "4:33 18,344 Aerial Crystal Nodes & The \u03c6-Stacked Triad"
+  ],
+  "tags": [
+    "GEOMETOR",
+    "Euclidean geometry",
+    "golden ratio",
+    "Lucas numbers",
+    "straightedge and compass",
+    "Level 3",
+    "symbolic geometry",
+    "Klein D2 symmetry"
+  ],
+  "description": "Filtering 18.64 quintillion chaotic zigzag chains down to strictly monotonic progressions reveals 5,647,366 unbranched golden ladders led by the twin k=14 Lucas-29 wings (orbit 3265). Unfilled semicircular arches lift above the Klein D2 Mandala floor under one universal roofline law: \u03b1 = arcsin(\u03c6\u207b\u00b3) \u2248 13.6546\u00b0, whose crossing rays crystallize in 18,344 \u03c6-stacked aerial nodes.\n\nGEOMETOR Levels \u2014 Master Series (Episode 3 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 04. Monotonic Ladders & Twin k = 14 Wings: https://geometor.github.io/levels/observations/04-monotonic-ladders-and-lucas-29-wings/\n\u2022 05. Universal 13.655\u00b0 Rooflines & Aerial Nodes: https://geometor.github.io/levels/observations/05-universal-rooflines-and-aerial-nodes/\n\nChapters:\n0:00 The Golden Cathedral \u2014 Level 2 Ceiling & 18.64Q \u2192 5.65M\n1:02 Warmup: orbit_0000 k=6, Klein D2 Mandala & 13.655\u00b0 Roofline\n2:32 Twin k=14 Lucas-29 Wings, Obstruction QED & 3D V-Gable\n3:47 The 5.65M Roofline Sky & Focal Hubs (V, W)\n4:33 18,344 Aerial Crystal Nodes & The \u03c6-Stacked Triad\n\nhttps://geometor.com",
+  "playlist_id": "PLfJeqyhODE3s",
+  "status": "master_ready"
+}

@@ -58,7 +58,7 @@ from .svg_export import (
     export_l3_spread_bundles_svg,
 )
 
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 __all__ = [
     "CertificationResult",

@@ -1,0 +1,174 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep05_the_circles/ep05_the_circles_voice.wav",
+  "total_duration_sec": 298.29,
+  "segments": [
+    {
+      "index": 0,
+      "bell": null,
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Six thousand times closer than the eye can see, two compass circles meet at a single mathematical point \u2014 amidst more than nine thousand crossings. Pull all the way back to Level one. Two unit circles form the Vesica Piscis \u2014 just two of the seven circles in the classical Seed of Life. At Level two, sixteen circles appear. Six have unit radius, filling five of seven slots around each seed \u2014 missing the corners at I, H, R, and P. Eighteen pairs touch cleanly, yet not a single triple or four-circle kiss exists.",
+      "start_sec": 0.0,
+      "end_sec": 42.99,
+      "duration_sec": 42.99,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Six thousand times closer than the eye can see, two compass circles meet at a single mathematical point \u2014 amidst more than nine thousand crossings.",
+          "start_sec": 0.0,
+          "end_sec": 11.38,
+          "duration_sec": 11.38
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Pull all the way back to Level one. Two unit circles form the Vesica Piscis \u2014 just two of the seven circles in the classical Seed of Life.",
+          "start_sec": 11.38,
+          "end_sec": 21.9,
+          "duration_sec": 10.52
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At Level two, sixteen circles appear. Six have unit radius, filling five of seven slots around each seed \u2014 missing the corners at I, H, R, and P. Eighteen pairs touch cleanly, yet not a single triple or four-circle kiss exists.",
+          "start_sec": 21.9,
+          "end_sec": 42.99,
+          "duration_sec": 21.09
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:construction",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Step to Level three, and thirty unit circles lock onto the hexagonal lattice \u2014 out of one hundred sixty-seven unit circles in all. They complete the full seven-of-seven Seed of Life around both A and B, forming a ten-circle Double Seed, and reach seventeen of nineteen circles in the Flower of Life. Why stop two short around each seed? Only two outer petals at minus two and plus two are absent from Level two \u2014 and four outer lattice corners at M eight, L seven, K six, and V four have no neighbor at distance one in Level two, leaving them without a unit circle. Rotate thirty degrees and scale by root three. Twenty lattice circles \u2014 out of one hundred fifty-seven \u2014 center on the Vesica peaks E and F, reaching sixteen of nineteen petals in a dual Flower of Life.",
+      "start_sec": 42.99,
+      "end_sec": 109.56,
+      "duration_sec": 66.57,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Step to Level three, and thirty unit circles lock onto the hexagonal lattice \u2014 out of one hundred sixty-seven unit circles in all. They complete the full seven-of-seven Seed of Life around both A and B, forming a ten-circle Double Seed, and reach seventeen of nineteen circles in the Flower of Life.",
+          "start_sec": 42.99,
+          "end_sec": 65.36,
+          "duration_sec": 22.37
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Why stop two short around each seed? Only two outer petals at minus two and plus two are absent from Level two \u2014 and four outer lattice corners at M eight, L seven, K six, and V four have no neighbor at distance one in Level two, leaving them without a unit circle.",
+          "start_sec": 65.36,
+          "end_sec": 92.51,
+          "duration_sec": 27.15
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Rotate thirty degrees and scale by root three. Twenty lattice circles \u2014 out of one hundred fifty-seven \u2014 center on the Vesica peaks E and F, reaching sixteen of nineteen petals in a dual Flower of Life.",
+          "start_sec": 92.51,
+          "end_sec": 109.56,
+          "duration_sec": 17.05
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Now magnify Vesica peak F six hundred times. Two hundred two Level-three circles converge exactly on this single point. Check every one of all two hundred three Level-two points, and the count never changes: minimum two hundred two, maximum two hundred two. Only the lines vary with collinearity \u2014 eighty-seven at the origin, up to one hundred eighty-six at L two.",
+      "start_sec": 109.56,
+      "end_sec": 140.21,
+      "duration_sec": 30.65,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now magnify Vesica peak F six hundred times. Two hundred two Level-three circles converge exactly on this single point. Check every one of all two hundred three Level-two points, and the count never changes: minimum two hundred two, maximum two hundred two. Only the lines vary with collinearity \u2014 eighty-seven at the origin, up to one hundred eighty-six at L two.",
+          "start_sec": 109.56,
+          "end_sec": 140.21,
+          "duration_sec": 30.65
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:proposition",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Filter Level three to circles centered directly on the two principal axes. Twelve hundred seventy-seven ride the horizontal axis in cyan, eleven hundred sixty-three ride the vertical in magenta \u2014 laced by sixty-six golden arches tangent to the axes themselves. Dive to the origin Q eight. Twelve horizontal-tangent circles and fourteen vertical-tangent circles form balanced butterfly wings, met head-on by matching coaxial bundles. Inside three ten-thousandths of a unit, zero stray circles enter. Push to eighteen thousand times magnification. No circles pass through the void around the origin \u2014 only straight lines carve the innermost diamond, framed by four exact rays cutting the axes near one point three five and three point five seven ten-thousandths.",
+      "start_sec": 140.21,
+      "end_sec": 201.11,
+      "duration_sec": 60.9,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Filter Level three to circles centered directly on the two principal axes. Twelve hundred seventy-seven ride the horizontal axis in cyan, eleven hundred sixty-three ride the vertical in magenta \u2014 laced by sixty-six golden arches tangent to the axes themselves.",
+          "start_sec": 140.21,
+          "end_sec": 161.98,
+          "duration_sec": 21.77
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Dive to the origin Q eight. Twelve horizontal-tangent circles and fourteen vertical-tangent circles form balanced butterfly wings, met head-on by matching coaxial bundles. Inside three ten-thousandths of a unit, zero stray circles enter.",
+          "start_sec": 161.98,
+          "end_sec": 181.33,
+          "duration_sec": 19.35
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Push to eighteen thousand times magnification. No circles pass through the void around the origin \u2014 only straight lines carve the innermost diamond, framed by four exact rays cutting the axes near one point three five and three point five seven ten-thousandths.",
+          "start_sec": 181.33,
+          "end_sec": 201.11,
+          "duration_sec": 19.78
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Across all thirty-two thousand seven hundred nineteen circles, exact tangency binds seven thousand eight hundred seventy-seven into a web of thirty-eight thousand forty-nine kisses. Top hubs C five and C six each touch one hundred sixty-four neighbors; C two and C nine reach one hundred sixty. Sixty nested pairs hold chains of beads \u2014 yet zero closed Steiner rings appear. Where mutual tangency tightens, eight external Descartes four-circle clusters lock around the Vesica \u2014 each with three root-three circles cradling a Soddy core of radius two minus root three, centered on seeds A and B and hubs I, R, H, and P \u2014 joined by thirty-six mixed enclosing quadruples. Trace Seed B's quadruple back through its exact ancestry to A and B. Three outer circles centered at C, W two, and B three kiss the inner Soddy circle C four hundred four at six exact points \u2014 satisfying Descartes's curvature law with zero residual. Pull back along the horizontal wave corridor linking that exact kiss at X four to Seed B \u2014 where we began, and where Level three hides its sharpest compass encounters.",
+      "start_sec": 201.11,
+      "end_sec": 298.29,
+      "duration_sec": 97.18,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Across all thirty-two thousand seven hundred nineteen circles, exact tangency binds seven thousand eight hundred seventy-seven into a web of thirty-eight thousand forty-nine kisses. Top hubs C five and C six each touch one hundred sixty-four neighbors; C two and C nine reach one hundred sixty. Sixty nested pairs hold chains of beads \u2014 yet zero closed Steiner rings appear.",
+          "start_sec": 201.11,
+          "end_sec": 234.03,
+          "duration_sec": 32.92
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Where mutual tangency tightens, eight external Descartes four-circle clusters lock around the Vesica \u2014 each with three root-three circles cradling a Soddy core of radius two minus root three, centered on seeds A and B and hubs I, R, H, and P \u2014 joined by thirty-six mixed enclosing quadruples.",
+          "start_sec": 234.03,
+          "end_sec": 261.52,
+          "duration_sec": 27.49
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Trace Seed B's quadruple back through its exact ancestry to A and B. Three outer circles centered at C, W two, and B three kiss the inner Soddy circle C four hundred four at six exact points \u2014 satisfying Descartes's curvature law with zero residual.",
+          "start_sec": 261.52,
+          "end_sec": 284.06,
+          "duration_sec": 22.54
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Pull back along the horizontal wave corridor linking that exact kiss at X four to Seed B \u2014 where we began, and where Level three hides its sharpest compass encounters.",
+          "start_sec": 284.06,
+          "end_sec": 298.29,
+          "duration_sec": 14.23
+        }
+      ]
+    }
+  ]
+}

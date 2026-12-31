@@ -61,11 +61,17 @@ from explorer_render import (  # noqa: E402
 from fabric_render import (  # noqa: E402
     FabricContext,
     _draw_halo_label_ss,
+    apply_c99_separated_dots,
     clip_line_to_rect,
     draw_exact_circle_arcs_ss,
     ensure_oort_cloud_cache,
+    ensure_point_cloud_cache,
     get_fabric_context,
     load_opening_discovery_bundle,
+    project_intersections_xy_ss,
+    render_c99_dual_fabric,
+    render_c99_elemental_hx18,
+    render_deep_space_and_log_universe_frame,
     render_oort_cloud_frame,
     render_open_kf01_archipelago,
     render_open_kf02_caverns,
@@ -76,6 +82,7 @@ from fabric_render import (  # noqa: E402
     render_open_kf07_pentagons,
     render_open_kf08_galaxy,
     solve_intersections_xy_in_box,
+    tone_map_white_points,
 )
 from geometor.model import intersect_2d  # noqa: E402
 from mathjax_render import render_mathjax_rgba  # noqa: E402
@@ -88,6 +95,7 @@ from render_storyboard import (  # noqa: E402
 )
 from series_common import (  # noqa: E402
     build_episode_master_contact_sheet,
+    build_episode_youtube_description,
     compute_act_beat_frames,
     save_contact_sheet_from_frames,
     worker_count,
@@ -603,6 +611,8 @@ def _init_worker(
     ]
     | None = None,
     oort_cloud: dict[str, np.ndarray] | None = None,
+    pc_cache: dict[str, np.ndarray] | None = None,
+    elem_hx18: dict[str, np.ndarray] | None = None,
 ) -> None:
     if _W:
         return
@@ -670,6 +680,8 @@ def _init_worker(
             "open_bundle": open_bundle,
             "star_clouds": star_clouds,
             "oort_cloud": oort_cloud,
+            "pc_cache": pc_cache,
+            "elem_hx18": elem_hx18,
         }
     )
 
@@ -711,10 +723,42 @@ def _act1_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
         return render_open_kf02_caverns(fc, cx, cy, hx, w, h, star_cloud=sc).tobytes()
 
     if t < c_k4[0]:
-        eu = smoothstep(_cue_u(t, (c_k3[0], c_k4[0])))
+        u = _cue_u(t, (c_k3[0], c_k4[0]))
+        eu = smoothstep(u)
         cy = _lerp(1.022, 1.064, eu)
         hx = _log_lerp(0.324, 0.365, eu)
         sc = clouds[2] if clouds is not None else None  # type: ignore[index]
+        if sc is not None:
+            curves_im = render_c99_dual_fabric(
+                fc, 0.0, cy, hx, w, h, gamma_l=1.42, gamma_c=1.38, floor_pct=14.0, weight_l=0.92
+            )
+            hy = hx * h / w
+            xmin, xmax, ymin, ymax = -hx, hx, cy - hy, cy + hy
+            stars_ss = project_intersections_xy_ss(
+                sc[0], sc[1], sc[2], xmin, xmax, ymin, ymax, w * 2, h * 2
+            )
+            dots_rgb, _ = apply_c99_separated_dots(
+                np.asarray(curves_im, dtype=np.float32),
+                stars_ss,
+                min_hits=14.0,
+                r_base=1.08,
+                r_gain=0.48,
+                w_moat=1.06,
+                nms_r=3,
+                moat_strength=0.95,
+            )
+            w_pts = min(smoothstep((u - 0.36) / 0.14), smoothstep((0.84 - u) / 0.14))
+            if w_pts > 0.01:
+                pts_1x = stars_ss.reshape(h, 2, w, 2).sum(axis=(1, 3))
+                just_pts_rgb = tone_map_white_points(
+                    pts_1x, scale_hi=160.0, gamma=1.12, min_alpha=0.10
+                )
+                out_rgb = dots_rgb * (1.0 - w_pts) + just_pts_rgb * w_pts
+            else:
+                out_rgb = dots_rgb
+            return Image.fromarray(
+                np.clip(out_rgb, 0.0, 255.0).astype(np.uint8), mode="RGB"
+            ).tobytes()
         return render_open_kf03_crown(fc, 0.0, cy, hx, w, h, star_cloud=sc).tobytes()
 
     if t < c_k5[0]:
@@ -1719,7 +1763,7 @@ def _act4_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
 
 
 def _act5_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
-    """Act 5: Pair-first L2 -> L3 (20,503 pairs -> symmetric D2 Big Bang -> C99 wave)."""
+    """Act 5: Pair-first L2 -> L3 (20,503 pairs -> symmetric D2 Big Bang -> elemental split)."""
     fi, nf, act = task
     t = fi / FPS
     w, h = int(_W["w"]), int(_W["h"])  # type: ignore[arg-type]
@@ -1729,6 +1773,7 @@ def _act5_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
 
     c_pairs = _find_cue(act, "L3_PAIRS_FIRST")
     c_bang = _find_cue(act, "L3_SYMMETRIC_BANG")
+    c_elem = _find_cue(act, "L3_ELEMENTAL_SPLIT")
 
     if t < c_bang[0]:
         u = _cue_u(t, c_pairs)
@@ -1810,8 +1855,55 @@ def _act5_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
         )
         return im.tobytes()
 
+    # L3_ELEMENTAL_SPLIT: registered 1:1 split at half_x = 18.0
+    if t >= c_elem[0]:
+        eu = _cue_u(t, (c_elem[0], nf / FPS))
+        elem: dict[str, np.ndarray] = _W["elem_hx18"]  # type: ignore[assignment]
+        r_l = elem["lines_only"]
+        r_c = elem["circles_only"]
+        r_p = elem["points_only"]
+        r_a = elem["combined"]
+        # 4 smooth steps: Lines (0.00-0.25) -> Circles (0.25-0.50) -> Points (0.50-0.78) -> Together
+        if eu < 0.25:
+            lu = clamp01(eu / 0.05)
+            rgb = r_a * (1.0 - lu) + r_l * lu if eu < 0.05 else r_l
+            title_t, kick_t = "Just Lines", "LEVEL 3  ·  HALF-WIDTH 18.0"
+            pt_lbl, l_lbl, c_lbl = "—", f"{len(fc.la):,}", "0"
+            extras = [("EXTENT", "INFINITE", EXPLORER_LINE)]
+        elif eu < 0.50:
+            tu = smoothstep(clamp01((eu - 0.25) / 0.06))
+            rgb = r_l * (1.0 - tu) + r_c * tu
+            title_t, kick_t = "Just Circles", "LEVEL 3  ·  HALF-WIDTH 18.0"
+            pt_lbl, l_lbl, c_lbl = "—", "0", f"{len(fc.ccx):,}"
+            extras = [("WALL", "r = 13.5", EXPLORER_CIRCLE)]
+        elif eu < 0.78:
+            tu = smoothstep(clamp01((eu - 0.50) / 0.06))
+            rgb = r_c * (1.0 - tu) + r_p * tu
+            title_t, kick_t = "Just Points", "LEVEL 3  ·  HALF-WIDTH 18.0"
+            pt_lbl, l_lbl, c_lbl = "~1.72B", "0", "0"
+            extras = [("BEYOND 13.5", "8,875,562", EXPLORER_WHITE)]
+        else:
+            tu = smoothstep(clamp01((eu - 0.78) / 0.06))
+            rgb = r_p * (1.0 - tu) + r_a * tu
+            title_t, kick_t = "All Layers Together", "LEVEL 3  ·  HALF-WIDTH 18.0"
+            pt_lbl, l_lbl, c_lbl = "~1.72B", f"{len(fc.la):,}", f"{len(fc.ccx):,}"
+            extras = [("BEYOND 13.5", "8,875,562", EXPLORER_GOLD)]
+        im = Image.fromarray(np.clip(rgb, 0.0, 255.0).astype(np.uint8), mode="RGB")
+        ov = ExplorerCanvas(w, h, ss=2, transparent=True)
+        if 0.25 <= eu < 0.78:
+            al_w = int(round(170 * smoothstep(clamp01((eu - 0.27) / 0.05))))
+            ov.draw_circle_static(
+                (0.0, 0.0), 13.5, 0.0, 0.0, 18.0, color=EXPLORER_GOLD, alpha=al_w, width_px=1.6
+            )
+        ov.draw_point(-0.5, 0.0, 0.0, 0.0, 18.0, radius_px=1.8, ring_px=0.8, is_seed=True)
+        ov.draw_point(0.5, 0.0, 0.0, 0.0, 18.0, radius_px=1.8, ring_px=0.8, is_seed=True)
+        im = composite_explorer_over_rgb(im, ov.finish())
+        draw_tv_overlay(im, title=title_t, kicker=kick_t, title_alpha=1.0)
+        draw_left_tally(im, points=pt_lbl, lines=l_lbl, circles=c_lbl, extras=extras)
+        return im.tobytes()
+
     # L3_SYMMETRIC_BANG: first 40% 2x Explorer D2 quartets -> remaining 60% native C99 bloom + dwell
-    u = _cue_u(t, (c_bang[0], nf / FPS))
+    u = _cue_u(t, (c_bang[0], c_elem[0]))
     if u < 0.40:
         vu = u / 0.40
         hx = _lerp(5.2, 8.2, smoothstep(vu))
@@ -1921,30 +2013,31 @@ def _act5_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
 
 
 def _act6_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
-    """Act 6: Circle Bounds (13.5) -> 6.5-decade Oort-Cloud zoom-out to 30.36M frontier."""
+    """Act 6: Bounds (13.5) -> Linear Oort pullback -> Log 30.36M Full-Universe Sky-Map."""
     fi, nf, _act = task
     u = fi / max(1, nf - 1)
     w, h = int(_W["w"]), int(_W["h"])  # type: ignore[arg-type]
     fc: FabricContext = _W["fc"]  # type: ignore[assignment]
+    pc_cache: dict[str, np.ndarray] | None = _W.get("pc_cache")  # type: ignore[assignment]
     oort: dict[str, np.ndarray] = _W["oort_cloud"]  # type: ignore[assignment]
 
-    if u < 0.43:
+    if u < 0.34:
         hx = 15.0
         im = _W["act6_base150"].copy()  # type: ignore[union-attr]
         ov = ExplorerCanvas(w, h, ss=2, transparent=True)
-        rings = ((0.5, 0.06), (1.5, 0.14), (4.5, 0.22), (13.5, 0.30))
+        rings = ((0.5, 0.04), (1.5, 0.10), (4.5, 0.16), (13.5, 0.22))
         for r_val, t0 in rings:
             if u >= t0:
-                al = int(round(210 * smoothstep((u - t0) / 0.06)))
+                al = int(round(210 * smoothstep((u - t0) / 0.05)))
                 ov.draw_circle_static(
                     (0.0, 0.0), r_val, 0.0, 0.0, hx, color=EXPLORER_GOLD, alpha=al, width_px=1.8
                 )
         for r0, r1, ang_deg, lbl, off_xy, sz, t0 in (
-            (0.5, 2.85, 138.0, "L0 · 0.5", (-44, -14), 19, 0.09),
-            (1.5, 2.95, 52.5, "L1 · 1.5", (16, -14), 19, 0.17),
+            (0.5, 2.85, 138.0, "L0 · 0.5", (-44, -14), 19, 0.06),
+            (1.5, 2.95, 52.5, "L1 · 1.5", (16, -14), 19, 0.12),
         ):
             if u >= t0:
-                al = int(round(220 * smoothstep((u - t0) / 0.06)))
+                al = int(round(220 * smoothstep((u - t0) / 0.05)))
                 ang = math.radians(ang_deg)
                 p0 = (r0 * math.cos(ang), r0 * math.sin(ang))
                 p1 = (r1 * math.cos(ang), r1 * math.sin(ang))
@@ -1961,11 +2054,11 @@ def _act6_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
                     alpha=al,
                 )
         for r_val, lbl, ang_deg, off_xy, t0 in (
-            (4.5, "L2 · 4.5", -10.0, (54, 0), 0.25),
-            (13.5, "L3 · 13.5", -8.0, (-64, 0), 0.32),
+            (4.5, "L2 · 4.5", -10.0, (54, 0), 0.19),
+            (13.5, "L3 · 13.5", -8.0, (-64, 0), 0.25),
         ):
             if u >= t0:
-                al = int(round(230 * smoothstep((u - t0) / 0.06)))
+                al = int(round(230 * smoothstep((u - t0) / 0.05)))
                 ang = math.radians(ang_deg)
                 ov.draw_label(
                     r_val * math.cos(ang),
@@ -1979,56 +2072,49 @@ def _act6_frame(task: tuple[int, int, dict[str, object]]) -> bytes:
                     color=EXPLORER_GOLD,
                     alpha=al,
                 )
-        if u >= 0.37:
-            pr = smoothstep((u - 0.37) / 0.06)
-            for lidx in (3883, 9165, 4313, 9299, 7038, 10497, 7686, 10620):
-                a, b, c = (
-                    float(fc.lsigs[lidx, 0]),
-                    float(fc.lsigs[lidx, 1]),
-                    float(fc.lsigs[lidx, 2]),
-                )
-                _draw_line_eq_ray(
-                    ov,
-                    a,
-                    b,
-                    c,
-                    hx,
-                    progress=pr,
-                    color=EXPLORER_SELECT,
-                    alpha=185,
-                    width_px=1.7,
-                    tip_glow=pr < 0.99,
-                )
         im = composite_explorer_over_rgb(im, ov.finish())
         extras: list[tuple[str, str, tuple[int, int, int]]] = []
-        if u >= 0.30:
+        if u >= 0.22:
             extras.append(("CIRCLE REACH", "13.5", EXPLORER_CIRCLE))
-        if u >= 0.37:
-            extras.append(("TOTAL REACH", "30.36M", EXPLORER_LINE))
+        title_t, kick_t = "Circle Bounds", "50,281 UNIQUE CURVES"
+    elif u < 0.66 and pc_cache is not None:
+        # Stage 1: Linear deep-space pullback (hx: 18 -> 95 -> 2,500) revealing Oort cloud
+        p_lin = smoothstep(clamp01((u - 0.34) / 0.28))
+        hx_lin = _log_lerp(18.0, 2500.0, p_lin)
+        im = render_deep_space_and_log_universe_frame(
+            fc, pc_cache, hx_lin=hx_lin, u_log_morph=0.0, w=w, h=h, show_frontier=False
+        )
+        extras = [
+            ("CIRCLE REACH", "13.5", EXPLORER_CIRCLE),
+            ("EXTERIOR LL", "8,875,562", EXPLORER_WHITE),
+            ("HALF-WIDTH", f"{int(round(hx_lin)):,}", EXPLORER_GOLD),
+        ]
+        title_t, kick_t = "Oort Cloud", "DEEP SPACE  ·  LINEAR SCALE"
+    elif pc_cache is not None:
+        # Stage 2: Smooth radial morph -> Angle-preserving Log 30.36M Full-Universe Sky-Map
+        p_m = smoothstep(clamp01((u - 0.66) / 0.16))
+        im = render_deep_space_and_log_universe_frame(
+            fc, pc_cache, hx_lin=2500.0, u_log_morph=p_m, w=w, h=h, show_frontier=True
+        )
+        extras = [
+            ("CIRCLE REACH", "13.5", EXPLORER_CIRCLE),
+            ("TOTAL REACH", "30.36M", EXPLORER_LINE),
+            ("FRONTIER STARS", "4", EXPLORER_GOLD),
+        ]
+        title_t, kick_t = "Log Universe Map", "8 ORDERS OF MAGNITUDE"
     else:
-        z_u = smoothstep(clamp01((u - 0.43) / 0.43))
+        z_u = smoothstep(clamp01((u - 0.34) / 0.52))
         hx = _log_lerp(15.0, 56_000_000.0, z_u)
         im = render_oort_cloud_frame(
-            fc,
-            oort,
-            hx,
-            w,
-            h,
-            show_stars=True,
-            show_rings=True,
-            show_frontier=True,
-            frontier_progress=1.0,
+            fc, oort, hx, w, h, show_stars=True, show_rings=True, show_frontier=True
         )
         extras = [
             ("CIRCLE REACH", "13.5", EXPLORER_CIRCLE),
             ("TOTAL REACH", "30.36M", EXPLORER_LINE),
         ]
-        if z_u > 0.82:
-            extras.append(("FRONTIER POINTS", "4", EXPLORER_GOLD))
+        title_t, kick_t = "Bounds & Total Reach", "50,281 UNIQUE CURVES"
 
-    draw_tv_overlay(
-        im, title="Bounds & Total Reach", kicker="50,281 UNIQUE CURVES", title_alpha=1.0
-    )
+    draw_tv_overlay(im, title=title_t, kicker=kick_t, title_alpha=1.0)
     draw_left_tally(
         im,
         points="~1.72B",
@@ -2365,13 +2451,17 @@ def _promote_thumbnail_and_youtube_json(
         "symbolic geometry",
         "straightedge and compass",
     ]
-    yt["description"] = (
-        "Start with two green seed points, A and B. Apply one unchanging rule — the line and "
-        "two circles on every unordered pair of points — and watch 2 points become 6, then 203, "
-        "then 50,281 curves weaving over 1.72 billion exact crossings, with all 32,719 circles "
-        "bounded inside 13.5 while nearly-parallel lines reach past 30.36 million units.\n\n"
-        "GEOMETOR Levels — Master Series (Episode 1 of 9)\n\n"
-        "Chapters:\n" + "\n".join(chapters) + "\n\nhttps://geometor.com"
+    yt["description"] = build_episode_youtube_description(
+        ep_num=1,
+        description_intro=(
+            "Start with two green seed points, A and B. Apply one unchanging rule — the line "
+            "and two circles on every unordered pair of points — and watch 2 points become 6, "
+            "then 203, then 50,281 curves weaving over 1.72 billion exact crossings, with all "
+            "32,719 circles bounded inside 13.5 while nearly-parallel lines reach past 30.36 "
+            "million units."
+        ),
+        chapters=chapters,
+        playlist_id="PLfJeqyhODE3s",
     )
     yt["playlist_id"] = "PLfJeqyhODE3s"
     yt["status"] = "master_ready"
@@ -2508,6 +2598,20 @@ def main() -> None:
 
     open_bundle = load_opening_discovery_bundle(fc_main) if need_act1 else None
     oort_cloud = ensure_oort_cloud_cache(fc_main) if need_act6 else None
+    pc_cache = None
+    elem_hx18 = None
+    if need_act5 or need_act6:
+        t_pc = time.perf_counter()
+        pc_cache = ensure_point_cloud_cache(fc_main, w, h)
+        print(
+            f"Loaded/built OpenMP point-cloud cache ({w}x{h}) "
+            f"in {time.perf_counter() - t_pc:.1f}s"
+        )
+    if need_act5 and pc_cache is not None:
+        elem_hx18 = {
+            m: render_c99_elemental_hx18(fc_main, pc_cache, m, w, h)  # type: ignore[arg-type]
+            for m in ("lines_only", "circles_only", "points_only", "combined")
+        }
     star_clouds = None
     if need_act1:
         asp = h / w
@@ -2611,6 +2715,8 @@ def main() -> None:
             open_bundle,
             star_clouds,
             oort_cloud,
+            pc_cache,
+            elem_hx18,
         ),
     ) as pool:
         for ai in target_acts:

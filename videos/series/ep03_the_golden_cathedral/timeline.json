@@ -1,0 +1,165 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 G-D-A vault (3D Cathedral)",
+  "peak_dbfs": -1.0,
+  "bed_rms_dbfs": -33.08,
+  "hiss_floor_db": -113.2,
+  "total_frames": 9871,
+  "total_duration_sec": 329.0333,
+  "acts": [
+    {
+      "id": "act1_hook_and_filter",
+      "mp4": "act_01_act1_hook_and_filter.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 61.9333,
+      "n_frames": 1858,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_GLIDE",
+          "local_start": 0.0,
+          "local_end": 16.02,
+          "speech_start": 2.9,
+          "speech_end": 14.22
+        },
+        {
+          "action": "L2_ORIENTATION",
+          "local_start": 16.02,
+          "local_end": 35.26,
+          "speech_start": 16.02,
+          "speech_end": 33.06
+        },
+        {
+          "action": "FILTER_ZIGZAG_VS_MONO",
+          "local_start": 35.26,
+          "local_end": 61.933,
+          "speech_start": 35.26,
+          "speech_end": 57.74
+        }
+      ]
+    },
+    {
+      "id": "act2_warmup_mandala",
+      "mp4": "act_02_act2_warmup_mandala.mp4",
+      "start_sec": 61.9333,
+      "duration_sec": 89.9667,
+      "n_frames": 2699,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "WARMUP_2D_BUILD",
+          "local_start": 0.0,
+          "local_end": 21.03,
+          "speech_start": 0.8,
+          "speech_end": 18.63
+        },
+        {
+          "action": "WARMUP_TRIPLE_SPOTLIGHT",
+          "local_start": 21.03,
+          "local_end": 36.3,
+          "speech_start": 21.03,
+          "speech_end": 34.1
+        },
+        {
+          "action": "WARMUP_D2_MANDALA",
+          "local_start": 36.3,
+          "local_end": 60.59,
+          "speech_start": 36.3,
+          "speech_end": 57.99
+        },
+        {
+          "action": "WARMUP_3D_UNFILLED_ROOF",
+          "local_start": 60.59,
+          "local_end": 89.967,
+          "speech_start": 60.59,
+          "speech_end": 85.36
+        }
+      ]
+    },
+    {
+      "id": "act3_twin_k14_wings",
+      "mp4": "act_03_act3_twin_k14_wings.mp4",
+      "start_sec": 151.9,
+      "duration_sec": 74.8333,
+      "n_frames": 2245,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "K14_2D_BUILD",
+          "local_start": 0.0,
+          "local_end": 25.23,
+          "speech_start": 0.8,
+          "speech_end": 22.43
+        },
+        {
+          "action": "K14_OBSTRUCTION_QED",
+          "local_start": 25.23,
+          "local_end": 48.61,
+          "speech_start": 25.23,
+          "speech_end": 45.81
+        },
+        {
+          "action": "K14_3D_VGABLE",
+          "local_start": 48.61,
+          "local_end": 74.833,
+          "speech_start": 48.61,
+          "speech_end": 70.02
+        }
+      ]
+    },
+    {
+      "id": "act4_roofline_sky",
+      "mp4": "act_04_act4_roofline_sky.mp4",
+      "start_sec": 226.7333,
+      "duration_sec": 45.9333,
+      "n_frames": 1378,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "SKY_ORTHO_ELEVATION",
+          "local_start": 0.0,
+          "local_end": 27.71,
+          "speech_start": 0.8,
+          "speech_end": 24.91
+        },
+        {
+          "action": "SKY_STARBURST_FLYIN",
+          "local_start": 27.71,
+          "local_end": 45.933,
+          "speech_start": 27.71,
+          "speech_end": 41.32
+        }
+      ]
+    },
+    {
+      "id": "act5_aerial_crystal_nodes",
+      "mp4": "act_05_act5_aerial_crystal_nodes.mp4",
+      "start_sec": 272.6667,
+      "duration_sec": 56.3667,
+      "n_frames": 1691,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "AERIAL_NODES_FIELD",
+          "local_start": 0.0,
+          "local_end": 26.36,
+          "speech_start": 0.8,
+          "speech_end": 23.36
+        },
+        {
+          "action": "AERIAL_PHI_STACK",
+          "local_start": 26.36,
+          "local_end": 56.367,
+          "speech_start": 26.36,
+          "speech_end": 49.06
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 D-A-E sphere (Circles)",
+  "peak_dbfs": -1.01,
+  "bed_rms_dbfs": -32.51,
+  "hiss_floor_db": -112.5,
+  "total_frames": 10599,
+  "total_duration_sec": 353.3,
+  "acts": [
+    {
+      "id": "act1_hook_and_orientation",
+      "mp4": "act_01_act1_hook_and_orientation.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 54.1,
+      "n_frames": 1623,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_X4_SODDY_6100X",
+          "local_start": 0.0,
+          "local_end": 16.08,
+          "speech_start": 2.9,
+          "speech_end": 14.28
+        },
+        {
+          "action": "L1_VESICA_TWO_SEVENTH",
+          "local_start": 16.08,
+          "local_end": 28.8,
+          "speech_start": 16.08,
+          "speech_end": 26.6
+        },
+        {
+          "action": "L2_SEED_FIVE_SEVENTH",
+          "local_start": 28.8,
+          "local_end": 54.1,
+          "speech_start": 28.8,
+          "speech_end": 49.89
+        }
+      ]
+    },
+    {
+      "id": "act2_flower_of_life",
+      "mp4": "act_02_act2_flower_of_life.mp4",
+      "start_sec": 54.1,
+      "duration_sec": 77.1667,
+      "n_frames": 2315,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L3_FLOWER_OF_LIFE_17_19",
+          "local_start": 0.0,
+          "local_end": 25.97,
+          "speech_start": 0.8,
+          "speech_end": 23.17
+        },
+        {
+          "action": "L3_MISSING_TWO_PETALS",
+          "local_start": 25.97,
+          "local_end": 55.92,
+          "speech_start": 25.97,
+          "speech_end": 53.12
+        },
+        {
+          "action": "L3_DUAL_FLOWER_SQRT3",
+          "local_start": 55.92,
+          "local_end": 77.167,
+          "speech_start": 55.92,
+          "speech_end": 72.97
+        }
+      ]
+    },
+    {
+      "id": "act3_rosette_law",
+      "mp4": "act_03_act3_rosette_law.mp4",
+      "start_sec": 131.2667,
+      "duration_sec": 36.0667,
+      "n_frames": 1082,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "ROSETTE_F_600X",
+          "local_start": 0.0,
+          "local_end": 36.067,
+          "speech_start": 0.8,
+          "speech_end": 31.45
+        }
+      ]
+    },
+    {
+      "id": "act4_coaxial_and_origin",
+      "mp4": "act_04_act4_coaxial_and_origin.mp4",
+      "start_sec": 167.3333,
+      "duration_sec": 71.7,
+      "n_frames": 2151,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "COAXIAL_WEAVE_66_ARCHES",
+          "local_start": 0.0,
+          "local_end": 25.37,
+          "speech_start": 0.8,
+          "speech_end": 22.57
+        },
+        {
+          "action": "Q8_HORN_ANGLES_123X",
+          "local_start": 25.37,
+          "local_end": 47.32,
+          "speech_start": 25.37,
+          "speech_end": 44.72
+        },
+        {
+          "action": "Q8_INNER_DIAMOND_18000X",
+          "local_start": 47.32,
+          "local_end": 71.7,
+          "speech_start": 47.32,
+          "speech_end": 67.1
+        }
+      ]
+    },
+    {
+      "id": "act5_tangencies_and_descartes",
+      "mp4": "act_05_act5_tangencies_and_descartes.mp4",
+      "start_sec": 239.0333,
+      "duration_sec": 114.2667,
+      "n_frames": 3428,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "TANGENCY_HUBS_NETWORK",
+          "local_start": 0.0,
+          "local_end": 36.52,
+          "speech_start": 0.8,
+          "speech_end": 33.72
+        },
+        {
+          "action": "DESCARTES_8_EXT_36_MIXED",
+          "local_start": 36.52,
+          "local_end": 67.01,
+          "speech_start": 36.52,
+          "speech_end": 64.01
+        },
+        {
+          "action": "SEED_B_QUAD_DAG",
+          "local_start": 67.01,
+          "local_end": 92.95,
+          "speech_start": 67.01,
+          "speech_end": 89.55
+        },
+        {
+          "action": "CORRIDOR_X4_TO_B_73X",
+          "local_start": 92.95,
+          "local_end": 114.267,
+          "speech_start": 92.95,
+          "speech_end": 107.18
+        }
+      ]
+    }
+  ]
+}

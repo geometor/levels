@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 Chiral A-E-B (The Dual)",
+  "peak_dbfs": -1.15,
+  "bed_rms_dbfs": -32.54,
+  "hiss_floor_db": -111.7,
+  "total_frames": 10487,
+  "total_duration_sec": 349.5667,
+  "acts": [
+    {
+      "id": "act1_hook_and_l2",
+      "mp4": "act_01_act1_hook_and_l2.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 56.9333,
+      "n_frames": 1708,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_MANDALA",
+          "local_start": 0.0,
+          "local_end": 16.59,
+          "speech_start": 2.9,
+          "speech_end": 14.79
+        },
+        {
+          "action": "L2_HEX_ANGLES",
+          "local_start": 16.59,
+          "local_end": 37.47,
+          "speech_start": 16.59,
+          "speech_end": 35.07
+        },
+        {
+          "action": "L2_POLAR_DUAL",
+          "local_start": 37.47,
+          "local_end": 56.933,
+          "speech_start": 37.47,
+          "speech_end": 52.53
+        }
+      ]
+    },
+    {
+      "id": "act2_twisted_star",
+      "mp4": "act_02_act2_twisted_star.mp4",
+      "start_sec": 56.9333,
+      "duration_sec": 58.7333,
+      "n_frames": 1762,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "TWISTED_STAR",
+          "local_start": 0.0,
+          "local_end": 35.28,
+          "speech_start": 0.8,
+          "speech_end": 32.28
+        },
+        {
+          "action": "STAR_ANCHORS",
+          "local_start": 35.28,
+          "local_end": 58.733,
+          "speech_start": 35.28,
+          "speech_end": 54.52
+        }
+      ]
+    },
+    {
+      "id": "act3_spread_stars_and_ring",
+      "mp4": "act_03_act3_spread_stars_and_ring.mp4",
+      "start_sec": 115.6667,
+      "duration_sec": 48.8333,
+      "n_frames": 1465,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "SPREAD_STARS",
+          "local_start": 0.0,
+          "local_end": 22.86,
+          "speech_start": 0.8,
+          "speech_end": 19.86
+        },
+        {
+          "action": "SUPER_PENCIL_RING",
+          "local_start": 22.86,
+          "local_end": 48.833,
+          "speech_start": 22.86,
+          "speech_end": 44.22
+        }
+      ]
+    },
+    {
+      "id": "act4_primal_dual_morph",
+      "mp4": "act_04_act4_primal_dual_morph.mp4",
+      "start_sec": 164.5,
+      "duration_sec": 74.7333,
+      "n_frames": 2242,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "MORPH_PENCILS",
+          "local_start": 0.0,
+          "local_end": 40.98,
+          "speech_start": 0.8,
+          "speech_end": 37.58
+        },
+        {
+          "action": "MORPH_ENVELOPES",
+          "local_start": 40.98,
+          "local_end": 74.733,
+          "speech_start": 40.98,
+          "speech_end": 69.72
+        }
+      ]
+    },
+    {
+      "id": "act5_mandala_and_living_forms",
+      "mp4": "act_05_act5_mandala_and_living_forms.mp4",
+      "start_sec": 239.2333,
+      "duration_sec": 110.3333,
+      "n_frames": 3310,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "FULL_ORIGIN_DUAL",
+          "local_start": 0.0,
+          "local_end": 33.15,
+          "speech_start": 0.8,
+          "speech_end": 29.95
+        },
+        {
+          "action": "DUAL_VARIANTS",
+          "local_start": 33.15,
+          "local_end": 60.88,
+          "speech_start": 33.15,
+          "speech_end": 57.68
+        },
+        {
+          "action": "LIVING_FORMS",
+          "local_start": 60.88,
+          "local_end": 110.333,
+          "speech_start": 60.88,
+          "speech_end": 102.84
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "voice_id": "voice_xdhacg1pn1cq",
   "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep01_from_two_points/ep01_from_two_points_voice.wav",
-  "total_duration_sec": 227.51,
+  "total_duration_sec": 253.85,
   "segments": [
     {
       "index": 0,
@@ -203,10 +203,10 @@
       "index": 4,
       "bell": "bell:proposition",
       "style": "natural, calm, clear, and unhurried",
-      "text": "Now step to Level three. Two hundred three points form twenty thousand five hundred three pairs to traverse. Run the rule across every pair. Lines and circles erupt with their reflections \u2014 forming fifty thousand two hundred eighty-one unique curves.",
+      "text": "Now step to Level three. Two hundred three points form twenty thousand five hundred three pairs to traverse. Run the rule across every pair. Lines and circles erupt with their reflections \u2014 forming fifty thousand two hundred eighty-one unique curves. Separate the layers at the same scale. Seventeen thousand five hundred sixty-two lines shoot off forever. Thirty-two thousand seven hundred nineteen circles stop dead at radius thirteen point five. And over one point seven billion white crossings burst right past that wall.",
       "start_sec": 173.99,
-      "end_sec": 195.22,
-      "duration_sec": 21.23,
+      "end_sec": 215.95,
+      "duration_sec": 41.96,
       "subsegments": [
         {
           "index": 0,
@@ -223,6 +223,14 @@
           "start_sec": 183.13,
           "end_sec": 195.22,
           "duration_sec": 12.09
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Separate the layers at the same scale. Seventeen thousand five hundred sixty-two lines shoot off forever. Thirty-two thousand seven hundred nineteen circles stop dead at radius thirteen point five. And over one point seven billion white crossings burst right past that wall.",
+          "start_sec": 195.22,
+          "end_sec": 215.95,
+          "duration_sec": 20.73
         }
       ]
     },
@@ -230,18 +238,18 @@
       "index": 5,
       "bell": "bell:insight",
       "style": "natural, calm, clear, and unhurried",
-      "text": "Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Yet two nearly parallel lines cross over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.",
-      "start_sec": 195.22,
-      "end_sec": 227.51,
-      "duration_sec": 32.29,
+      "text": "Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Pull back into deep space, and nearly nine million line-line crossings form a glowing Oort cloud. Compress the distance on a logarithmic map, and two nearly parallel lines meet at four frontier stars over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.",
+      "start_sec": 215.95,
+      "end_sec": 253.85,
+      "duration_sec": 37.9,
       "subsegments": [
         {
           "index": 0,
           "voice_id": "voice_xdhacg1pn1cq",
-          "text": "Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Yet two nearly parallel lines cross over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.",
-          "start_sec": 195.22,
-          "end_sec": 227.51,
-          "duration_sec": 32.29
+          "text": "Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Pull back into deep space, and nearly nine million line-line crossings form a glowing Oort cloud. Compress the distance on a logarithmic map, and two nearly parallel lines meet at four frontier stars over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.",
+          "start_sec": 215.95,
+          "end_sec": 253.85,
+          "duration_sec": 37.9
         }
       ]
     }

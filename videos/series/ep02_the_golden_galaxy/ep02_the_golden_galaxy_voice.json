@@ -1,0 +1,174 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep02_the_golden_galaxy/ep02_the_golden_galaxy_voice.wav",
+  "total_duration_sec": 264.84,
+  "segments": [
+    {
+      "index": 0,
+      "bell": null,
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Nearly three hundred thousand exact crossings crowd a tiny patch around one hub. Only a tiny fraction light up in gold. Begin one level down, in Level two. Two hundred three points, ten lines, and sixteen circles already hold fifty exact golden sections \u2014 thirty-four along the ten drawn lines, reaching chains of three. Now hide every circle and leave only the ten hexagonal lines. Not a single golden section survives. At Level two, gold cannot appear without a circle.",
+      "start_sec": 0.0,
+      "end_sec": 41.56,
+      "duration_sec": 41.56,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Nearly three hundred thousand exact crossings crowd a tiny patch around one hub. Only a tiny fraction light up in gold.",
+          "start_sec": 0.0,
+          "end_sec": 10.28,
+          "duration_sec": 10.28
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Begin one level down, in Level two. Two hundred three points, ten lines, and sixteen circles already hold fifty exact golden sections \u2014 thirty-four along the ten drawn lines, reaching chains of three.",
+          "start_sec": 10.28,
+          "end_sec": 27.27,
+          "duration_sec": 16.99
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now hide every circle and leave only the ten hexagonal lines. Not a single golden section survives. At Level two, gold cannot appear without a circle.",
+          "start_sec": 27.27,
+          "end_sec": 41.56,
+          "duration_sec": 14.29
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Return to the upper hub W in Level three, magnified three hundred eighty-five times. Out of two hundred ninety-one thousand five hundred sixty-one crossings, exactly three thousand six hundred seventy-five belong to golden sections \u2014 one point two six percent. Zoom deeper to two thousand two hundred fifty times. Two hundred twelve lines and three hundred nine circles weave twenty-nine thousand two hundred ninety-two sharp intersections, including six thousand four hundred thirty multi-curve hubs \u2014 and three hundred thirteen golden points, just over one percent.",
+      "start_sec": 41.56,
+      "end_sec": 86.33,
+      "duration_sec": 44.77,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Return to the upper hub W in Level three, magnified three hundred eighty-five times. Out of two hundred ninety-one thousand five hundred sixty-one crossings, exactly three thousand six hundred seventy-five belong to golden sections \u2014 one point two six percent.",
+          "start_sec": 41.56,
+          "end_sec": 62.02,
+          "duration_sec": 20.46
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Zoom deeper to two thousand two hundred fifty times. Two hundred twelve lines and three hundred nine circles weave twenty-nine thousand two hundred ninety-two sharp intersections, including six thousand four hundred thirty multi-curve hubs \u2014 and three hundred thirteen golden points, just over one percent.",
+          "start_sec": 62.02,
+          "end_sec": 86.33,
+          "duration_sec": 24.31
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:construction",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Pull back across the entire Level-three plane. Forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections illuminate ten million six hundred ninety-four thousand six hundred eighty-three unique points, with zero false positives. Dive one hundred twenty-two times into the field. Every glowing star resolves into exact golden intervals lined cleanly along straight carrier lines. Two thirds of those sections \u2014 over thirty million \u2014 are cut by three straight lines. The rest involve one, two, or three circles. Coloring progressive ranges by their smallest segment separates six radical scale families, led by root three.",
+      "start_sec": 86.33,
+      "end_sec": 142.32,
+      "duration_sec": 55.99,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Pull back across the entire Level-three plane. Forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections illuminate ten million six hundred ninety-four thousand six hundred eighty-three unique points, with zero false positives.",
+          "start_sec": 86.33,
+          "end_sec": 107.93,
+          "duration_sec": 21.6
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Dive one hundred twenty-two times into the field. Every glowing star resolves into exact golden intervals lined cleanly along straight carrier lines.",
+          "start_sec": 107.93,
+          "end_sec": 120.94,
+          "duration_sec": 13.01
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Two thirds of those sections \u2014 over thirty million \u2014 are cut by three straight lines. The rest involve one, two, or three circles. Coloring progressive ranges by their smallest segment separates six radical scale families, led by root three.",
+          "start_sec": 120.94,
+          "end_sec": 142.32,
+          "duration_sec": 21.38
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Why are there so many three-line sections? A single strip of three exact parallel lines stamps the same golden ratio onto every transversal that crosses it. Three hundred fifty-two strips alone account for over five and a half million sections. A concurrent three-ray pencil does the same job from a shared vertex, multiplying another four point two seven million sections. Together, parallel strips and concurrent pencils peel away nine million seven hundred eighty-nine thousand six hundred seventeen derivative copies \u2014 twenty-one percent of the galaxy.",
+      "start_sec": 142.32,
+      "end_sec": 183.82,
+      "duration_sec": 41.5,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Why are there so many three-line sections? A single strip of three exact parallel lines stamps the same golden ratio onto every transversal that crosses it. Three hundred fifty-two strips alone account for over five and a half million sections.",
+          "start_sec": 142.32,
+          "end_sec": 160.87,
+          "duration_sec": 18.55
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "A concurrent three-ray pencil does the same job from a shared vertex, multiplying another four point two seven million sections. Together, parallel strips and concurrent pencils peel away nine million seven hundred eighty-nine thousand six hundred seventeen derivative copies \u2014 twenty-one percent of the galaxy.",
+          "start_sec": 160.87,
+          "end_sec": 183.82,
+          "duration_sec": 22.95
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:proposition",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Now strip away every curve that inherits root five from Level two. Twelve thousand nine hundred seventy-four lines and twenty-four thousand thirty-three circles remain. Lines alone give zero golden sections. Every single one of the five hundred seventy-six thousand eight hundred thirty first births requires at least one circle. Here is a pure three-circle birth along the main horizontal axis. Two root-five-free circles slice the axis into an exact golden interval, stretching in alternating gold and amber. Here a single root-five-free line slices an internal chord of a Level-two circle in exact golden ratio \u2014 one of seventeen thousand six hundred seventy-four internal chord births hidden across Level three. And even three older curves \u2014 one Level-one axis and a single Level-two circle \u2014 give birth to exact golden sections on a brand-new Level-three line. Every true first birth of phi begins with a circle. Next, we lift these golden intervals into three dimensions: the Golden Cathedral.",
+      "start_sec": 183.82,
+      "end_sec": 264.84,
+      "duration_sec": 81.02,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now strip away every curve that inherits root five from Level two. Twelve thousand nine hundred seventy-four lines and twenty-four thousand thirty-three circles remain. Lines alone give zero golden sections. Every single one of the five hundred seventy-six thousand eight hundred thirty first births requires at least one circle.",
+          "start_sec": 183.82,
+          "end_sec": 208.71,
+          "duration_sec": 24.89
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Here is a pure three-circle birth along the main horizontal axis. Two root-five-free circles slice the axis into an exact golden interval, stretching in alternating gold and amber.",
+          "start_sec": 208.71,
+          "end_sec": 224.31,
+          "duration_sec": 15.6
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Here a single root-five-free line slices an internal chord of a Level-two circle in exact golden ratio \u2014 one of seventeen thousand six hundred seventy-four internal chord births hidden across Level three.",
+          "start_sec": 224.31,
+          "end_sec": 241.92,
+          "duration_sec": 17.61
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "And even three older curves \u2014 one Level-one axis and a single Level-two circle \u2014 give birth to exact golden sections on a brand-new Level-three line. Every true first birth of phi begins with a circle. Next, we lift these golden intervals into three dimensions: the Golden Cathedral.",
+          "start_sec": 241.92,
+          "end_sec": 264.84,
+          "duration_sec": 22.92
+        }
+      ]
+    }
+  ]
+}

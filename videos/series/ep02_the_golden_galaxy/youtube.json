@@ -1,0 +1,56 @@
+{
+  "title": "GEOMETOR Levels \u2014 Ep 2: The Golden Galaxy",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "episode": 2,
+  "video_file": "ep02_the_golden_galaxy_1440p.mp4",
+  "thumbnail_file": "ep02_the_golden_galaxy_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "ep02_the_golden_galaxy_1440p.mp4",
+    "thumbnail": "ep02_the_golden_galaxy_thumb.png",
+    "thumbnail_16x9_png": "ep02_the_golden_galaxy_thumb.png"
+  },
+  "duration_sec": 322.667,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 Zero-Text Hook & Level-2 Orientation",
+    "0:53 All Crossings vs. Golden (~1% Bijection at W)",
+    "1:46 The Golden Galaxy & 6 Radical Scale Families",
+    "2:54 Peeling Derivative Clones (21.04%)",
+    "3:44 LLL = 0 \u221a5-Free First-Birth Theorem"
+  ],
+  "tags": [
+    "GEOMETOR",
+    "golden ratio",
+    "golden section",
+    "Euclidean geometry",
+    "Level 3",
+    "symbolic geometry",
+    "Thales strip",
+    "straightedge and compass"
+  ],
+  "description": "Strictly in 2D: Level 3 holds 46,534,968 exact golden sections across 10,694,683 unique points (0 false positives). Watch the ~1% bijection at super-hub W, inspect the 6 radical scale families, peel away 9,789,617 derivative copies (21.04%), and prove the LLL = 0 \u221a5-free first-birth theorem: every true first birth of \u03c6 requires a circle.\n\nGEOMETOR Levels \u2014 Master Series (Episode 2 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 02. Golden Galaxy & Derivative Sieve: https://geometor.github.io/levels/observations/02-golden-galaxy-and-derivative-sieve/\n\u2022 03. \u221a5-Free First-Birth Theorem (LLL = 0): https://geometor.github.io/levels/observations/03-sqrt5-free-first-birth-theorem/\n\nChapters:\n0:00 Zero-Text Hook & Level-2 Orientation\n0:53 All Crossings vs. Golden (~1% Bijection at W)\n1:46 The Golden Galaxy & 6 Radical Scale Families\n2:54 Peeling Derivative Clones (21.04%)\n3:44 LLL = 0 \u221a5-Free First-Birth Theorem\n\nhttps://geometor.com",
+  "playlist_id": "PLfJeqyhODE3s",
+  "status": "master_ready",
+  "uploads": {
+    "wide_1080p": {
+      "version": 1,
+      "video_id": "GdfwT0Qh2Fk",
+      "url": "https://youtu.be/GdfwT0Qh2Fk",
+      "studio_url": "https://studio.youtube.com/video/GdfwT0Qh2Fk/edit",
+      "caption_id": null,
+      "playlist_id": "PLfJeqyhODE3s",
+      "playlist_item_id": "UExmSmVxeWhPREUzcy4zMDg5MkQ5MEVDMEM1NTg2",
+      "privacyStatus": "public",
+      "uploaded_at": "2026-12-31T02:30:59.731019+00:00",
+      "thumbnail_set": true,
+      "updated_at": "2026-12-31T02:47:14.967315+00:00"
+    }
+  },
+  "history": {
+    "wide_1080p": []
+  },
+  "version": 1
+}

@@ -1,0 +1,165 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 A/D sus4 space (2D Galaxy)",
+  "peak_dbfs": -1.02,
+  "bed_rms_dbfs": -32.4,
+  "hiss_floor_db": -112.5,
+  "total_frames": 9680,
+  "total_duration_sec": 322.6667,
+  "acts": [
+    {
+      "id": "act1_hook_and_l2_orientation",
+      "mp4": "act_01_act1_hook_and_l2_orientation.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 53.2667,
+      "n_frames": 1598,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "KF01_W_385X_ZERO_TEXT",
+          "local_start": 0.0,
+          "local_end": 14.98,
+          "speech_start": 2.9,
+          "speech_end": 13.18
+        },
+        {
+          "action": "KF02_L2_GOLDENS",
+          "local_start": 14.98,
+          "local_end": 34.57,
+          "speech_start": 14.98,
+          "speech_end": 31.97
+        },
+        {
+          "action": "KF03_L2_LINES_ONLY",
+          "local_start": 34.57,
+          "local_end": 53.267,
+          "speech_start": 34.57,
+          "speech_end": 48.86
+        }
+      ]
+    },
+    {
+      "id": "act2_bijection_at_w",
+      "mp4": "act_02_act2_bijection_at_w.mp4",
+      "start_sec": 53.2667,
+      "duration_sec": 52.9667,
+      "n_frames": 1589,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "KF04_W_385X_BIJECTION",
+          "local_start": 0.0,
+          "local_end": 24.06,
+          "speech_start": 0.8,
+          "speech_end": 21.26
+        },
+        {
+          "action": "KF05_W_2250X_MICROSCOPE",
+          "local_start": 24.06,
+          "local_end": 52.967,
+          "speech_start": 24.06,
+          "speech_end": 48.37
+        }
+      ]
+    },
+    {
+      "id": "act3_galaxy_and_scale_families",
+      "mp4": "act_03_act3_galaxy_and_scale_families.mp4",
+      "start_sec": 106.2333,
+      "duration_sec": 67.6,
+      "n_frames": 2028,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "KF06_GOLDEN_GALAXY_FULL",
+          "local_start": 0.0,
+          "local_end": 25.4,
+          "speech_start": 0.8,
+          "speech_end": 22.4
+        },
+        {
+          "action": "KF07_GOLDEN_GALAXY_122X",
+          "local_start": 25.4,
+          "local_end": 41.01,
+          "speech_start": 25.4,
+          "speech_end": 38.41
+        },
+        {
+          "action": "KF08_PROVENANCE_SCALES",
+          "local_start": 41.01,
+          "local_end": 67.6,
+          "speech_start": 41.01,
+          "speech_end": 62.39
+        }
+      ]
+    },
+    {
+      "id": "act4_peeling_derivative_clones",
+      "mp4": "act_04_act4_peeling_derivative_clones.mp4",
+      "start_sec": 173.8333,
+      "duration_sec": 50.1,
+      "n_frames": 1503,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "KF09_THALES_PARALLEL_STRIP",
+          "local_start": 0.0,
+          "local_end": 22.35,
+          "speech_start": 0.8,
+          "speech_end": 19.35
+        },
+        {
+          "action": "KF10_CONCURRENT_PENCIL",
+          "local_start": 22.35,
+          "local_end": 50.1,
+          "speech_start": 22.35,
+          "speech_end": 45.3
+        }
+      ]
+    },
+    {
+      "id": "act5_lll_zero_first_births",
+      "mp4": "act_05_act5_lll_zero_first_births.mp4",
+      "start_sec": 223.9333,
+      "duration_sec": 98.7333,
+      "n_frames": 2962,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "KF11_RAD5_FREE_POOL",
+          "local_start": 0.0,
+          "local_end": 29.09,
+          "speech_start": 0.8,
+          "speech_end": 25.69
+        },
+        {
+          "action": "KF12_FIRST_BIRTH_CCC",
+          "local_start": 29.09,
+          "local_end": 47.69,
+          "speech_start": 29.09,
+          "speech_end": 44.69
+        },
+        {
+          "action": "KF13_FIRST_BIRTH_CHORD",
+          "local_start": 47.69,
+          "local_end": 68.5,
+          "speech_start": 47.69,
+          "speech_end": 65.3
+        },
+        {
+          "action": "KF14_FIRST_BIRTH_L2_ONLY",
+          "local_start": 68.5,
+          "local_end": 98.733,
+          "speech_start": 68.5,
+          "speech_end": 91.42
+        }
+      ]
+    }
+  ]
+}

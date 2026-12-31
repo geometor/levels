@@ -1,0 +1,37 @@
+{
+  "title": "GEOMETOR Levels \u2014 Ep 9: The Engine",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "episode": 9,
+  "video_file": "ep09_the_engine_1440p.mp4",
+  "thumbnail_file": "ep09_the_engine_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "ep09_the_engine_1440p.mp4",
+    "thumbnail": "ep09_the_engine_thumb.png",
+    "thumbnail_16x9_png": "ep09_the_engine_thumb.png"
+  },
+  "duration_sec": 309.3,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 Zero-Text Carrier Sweep & Level-2 Orientation",
+    "1:07 Klein Symmetry Folding (17,562 \u2192 4,449 Orbits)",
+    "1:55 The 1D Carrier-Line Pivot (67,901 Crossings)",
+    "2:41 Three-Stage Exact Verification (46.53M Certified, 0 False)",
+    "3:40 148 MB Provenance, 30.36M Log Sky-Map & Level-4 Cliff"
+  ],
+  "tags": [
+    "GEOMETOR",
+    "golden ratio",
+    "golden section",
+    "Euclidean geometry",
+    "Level 3",
+    "exact arithmetic",
+    "symbolic geometry",
+    "computational geometry"
+  ],
+  "description": "How we searched 2,373,925,539 intersection slots and certified 46,534,968 exact golden sections with zero false positives in 240.7 processor hours \u2014 folding 17,562 lines down to 4,449 symmetry orbits, pivoting onto one 1D carrier line, compressing 10,694,683 golden points into a 148 MB parent recipe archive (13,500\u00d7 smaller than 2 TB), and mapping the 30.36M-unit outer cloud facing Level 4's ~10\u00b9\u2078 crossings and >91M-unit circles.\n\nGEOMETOR Levels \u2014 Master Series (Episode 9 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\nChapters:\n0:00 Zero-Text Carrier Sweep & Level-2 Orientation\n1:07 Klein Symmetry Folding (17,562 \u2192 4,449 Orbits)\n1:55 The 1D Carrier-Line Pivot (67,901 Crossings)\n2:41 Three-Stage Exact Verification (46.53M Certified, 0 False)\n3:40 148 MB Provenance, 30.36M Log Sky-Map & Level-4 Cliff\n\nhttps://geometor.com",
+  "playlist_id": "PLfJeqyhODE3s",
+  "status": "master_ready"
+}

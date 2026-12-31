@@ -13,9 +13,12 @@ Every frame is computed analytically for the requested viewport ``(cx, cy, half_
 
 from __future__ import annotations
 
+import ctypes
 import json
 import math
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 from typing import Literal
@@ -2697,3 +2700,772 @@ def render_oort_cloud_frame(
         )
 
     return composite_explorer_over_rgb(base, ov.finish())
+
+
+# ---------------------------------------------------------------------------
+# OpenMP C99 1.747B-Slot Point-Cloud Engine, Separated Dots & Log Universe Map
+# ---------------------------------------------------------------------------
+
+_PC_C_SRC = _HERE / "l3_point_cloud.c"
+_PC_C_DIR = _HERE / ".c_cache"
+_PC_C_SO = _PC_C_DIR / "l3_point_cloud.so"
+_PC_LIB_CACHE: ctypes.CDLL | None = None
+
+PC_R0_LOG = 1.2
+PC_R_TOP_LOG = 3.4e7
+PC_LOG_DENOM = math.log10(1.0 + PC_R_TOP_LOG / PC_R0_LOG)
+PC_HIST_EDGES = (0.0, 0.5, 1.5, 4.5, 13.5, 30.0, 100.0, 1e3, 1e4, 1e5, 1e6, 1e7, 4e7)
+_PC_FRONTIER_XY = (18_474_325.08, 24_090_597.35)
+_PC_FRONTIER_LIDS = (3883, 9165)
+
+
+def load_point_cloud_lib() -> ctypes.CDLL:
+    """Compile (if needed) and return the OpenMP C99 ``l3_point_cloud`` shared library."""
+    global _PC_LIB_CACHE
+    if _PC_LIB_CACHE is not None:
+        return _PC_LIB_CACHE
+    _PC_C_DIR.mkdir(parents=True, exist_ok=True)
+    if not _PC_C_SO.is_file() or _PC_C_SO.stat().st_mtime < _PC_C_SRC.stat().st_mtime:
+        subprocess.run(
+            [
+                "gcc",
+                "-O3",
+                "-march=native",
+                "-fopenmp",
+                "-shared",
+                "-fPIC",
+                str(_PC_C_SRC),
+                "-lm",
+                "-o",
+                str(_PC_C_SO),
+            ],
+            check=True,
+        )
+    lib = ctypes.CDLL(str(_PC_C_SO))
+    dp = np.ctypeslib.ndpointer(dtype=np.float64, flags="C_CONTIGUOUS")
+    fp = np.ctypeslib.ndpointer(dtype=np.float32, flags="C_CONTIGUOUS")
+    ip = np.ctypeslib.ndpointer(dtype=np.int64, flags="C_CONTIGUOUS")
+
+    lib.sweep_ll_universe.argtypes = [
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        fp,
+        fp,
+        fp,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+        ip,
+        dp,
+    ]
+    lib.sweep_lc_global_and_log.argtypes = [
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        fp,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+    ]
+    lib.sweep_lc_global_and_log.restype = ctypes.c_int64
+    lib.sweep_cc_global_and_log.argtypes = [
+        dp,
+        dp,
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        fp,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+    ]
+    lib.sweep_cc_global_and_log.restype = ctypes.c_int64
+    lib.accum_box_intersections_c99.argtypes = [
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+        ctypes.c_double,
+        ctypes.c_double,
+    ]
+    lib.accum_box_intersections_c99.restype = ctypes.c_int64
+    lib.accum_circles_log_c99.argtypes = [
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+    ]
+    lib.collect_exterior_ll_c99.argtypes = [
+        dp,
+        dp,
+        dp,
+        ctypes.c_int64,
+        ctypes.c_double,
+        fp,
+        fp,
+        ctypes.c_int64,
+    ]
+    lib.collect_exterior_ll_c99.restype = ctypes.c_int64
+    lib.project_points_sky_morph_c99.argtypes = [
+        fp,
+        fp,
+        ctypes.c_int64,
+        fp,
+        ctypes.c_int64,
+        ctypes.c_int64,
+        ctypes.c_double,
+        ctypes.c_double,
+        ctypes.c_double,
+        ctypes.c_double,
+    ]
+    _PC_LIB_CACHE = lib
+    return lib
+
+
+def _pc_unit_arrays(
+    fc: FabricContext,
+) -> tuple[
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+    np.ndarray,
+]:
+    lnorm = np.hypot(fc.la, fc.lb)
+    la = np.ascontiguousarray(fc.la / lnorm, dtype=np.float64)
+    lb = np.ascontiguousarray(fc.lb / lnorm, dtype=np.float64)
+    lc = np.ascontiguousarray(fc.lc / lnorm, dtype=np.float64)
+    order = np.argsort(fc.ccx - fc.ccr)
+    ccx = np.ascontiguousarray(fc.ccx[order], dtype=np.float64)
+    ccy = np.ascontiguousarray(fc.ccy[order], dtype=np.float64)
+    ccr = np.ascontiguousarray(fc.ccr[order], dtype=np.float64)
+    xmin_c = np.ascontiguousarray(ccx - ccr, dtype=np.float64)
+    xmax_c = np.ascontiguousarray(ccx + ccr, dtype=np.float64)
+    return la, lb, lc, ccx, ccy, ccr, xmin_c, xmax_c
+
+
+def ensure_point_cloud_cache(
+    fc: FabricContext | None = None,
+    w: int = 2560,
+    h: int = 1440,
+    *,
+    force: bool = False,
+) -> dict[str, np.ndarray]:
+    """Run the OpenMP C99 1.747B-slot sweep once (fork-safe via subprocess) and cache ``.npz``."""
+    cache_path = _HERE / f"cache_point_cloud_{w}x{h}.npz"
+    if not force and cache_path.is_file() and cache_path.stat().st_size > 10_000:
+        with np.load(cache_path) as data:
+            return {k: np.asarray(data[k]) for k in data.files}
+
+    # Isolate libgomp thread pool in a child process so parent mp.Pool forks never deadlock
+    if os.environ.get("_GEOMETOR_PC_SUBPROC") != "1":
+        env = os.environ.copy()
+        env["_GEOMETOR_PC_SUBPROC"] = "1"
+        env.pop("OMP_NUM_THREADS", None)
+        cmd = [
+            sys.executable,
+            "-c",
+            (
+                f"import sys; sys.path.insert(0, {str(_HERE)!r}); "
+                f"sys.path.insert(0, {str(_SRC_DIR)!r}); "
+                "from fabric_render import ensure_point_cloud_cache; "
+                f"ensure_point_cloud_cache(w={int(w)}, h={int(h)}, force={bool(force)!r})"
+            ),
+        ]
+        subprocess.run(cmd, env=env, check=True)
+        with np.load(cache_path) as data:
+            return {k: np.asarray(data[k]) for k in data.files}
+
+    ctx = fc if fc is not None else get_fabric_context()
+    lib = load_point_cloud_lib()
+    la, lb, lc, ccx, ccy, ccr, xmin_c, xmax_c = _pc_unit_arrays(ctx)
+
+    buf_hx18 = np.zeros((h, w), dtype=np.float32)
+    buf_hx95 = np.zeros((h, w), dtype=np.float32)
+    buf_hx2500 = np.zeros((h, w), dtype=np.float32)
+    buf_log = np.zeros((h, w), dtype=np.float32)
+    c_log = np.zeros((h, w), dtype=np.float32)
+    hist = np.zeros(12, dtype=np.int64)
+    max_stats = np.zeros(4, dtype=np.float64)
+
+    lib.sweep_ll_universe(
+        la,
+        lb,
+        lc,
+        len(la),
+        buf_hx18,
+        buf_hx95,
+        buf_hx2500,
+        buf_log,
+        h,
+        w,
+        PC_R0_LOG,
+        PC_LOG_DENOM,
+        hist,
+        max_stats,
+    )
+    lc_hits = int(
+        lib.sweep_lc_global_and_log(
+            la,
+            lb,
+            lc,
+            len(la),
+            ccx,
+            ccy,
+            ccr,
+            len(ccx),
+            buf_hx18,
+            buf_log,
+            h,
+            w,
+            PC_R0_LOG,
+            PC_LOG_DENOM,
+        )
+    )
+    cc_hits = int(
+        lib.sweep_cc_global_and_log(
+            ccx,
+            ccy,
+            ccr,
+            xmin_c,
+            xmax_c,
+            len(ccx),
+            buf_hx18,
+            buf_log,
+            h,
+            w,
+            PC_R0_LOG,
+            PC_LOG_DENOM,
+        )
+    )
+    lib.accum_circles_log_c99(ccx, ccy, ccr, len(ccx), c_log, h, w, PC_R0_LOG, PC_LOG_DENOM)
+
+    # Collect exact exterior LL points (r >= 13.5; ~8.88M points) for smooth Oort pullback & morph
+    max_ext = 9_500_000
+    ext_x_tmp = np.empty(max_ext, dtype=np.float32)
+    ext_y_tmp = np.empty(max_ext, dtype=np.float32)
+    n_ext = int(
+        lib.collect_exterior_ll_c99(la, lb, lc, len(la), 13.5, ext_x_tmp, ext_y_tmp, max_ext)
+    )
+    ext_x = np.ascontiguousarray(ext_x_tmp[:n_ext], dtype=np.float32)
+    ext_y = np.ascontiguousarray(ext_y_tmp[:n_ext], dtype=np.float32)
+    counts = np.array([int(max_stats[3]), lc_hits, cc_hits, n_ext], dtype=np.int64)
+
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(
+        cache_path,
+        buf_hx18=buf_hx18,
+        buf_hx95=buf_hx95,
+        buf_hx2500=buf_hx2500,
+        buf_log=buf_log,
+        c_log=c_log,
+        ext_x=ext_x,
+        ext_y=ext_y,
+        hist=hist,
+        max_stats=max_stats,
+        counts=counts,
+    )
+    return {
+        "buf_hx18": buf_hx18,
+        "buf_hx95": buf_hx95,
+        "buf_hx2500": buf_hx2500,
+        "buf_log": buf_log,
+        "c_log": c_log,
+        "ext_x": ext_x,
+        "ext_y": ext_y,
+        "hist": hist,
+        "max_stats": max_stats,
+        "counts": counts,
+    }
+
+
+def _pc_map_channel(buf: np.ndarray, *, gamma: float, floor_pct: float = 12.0) -> np.ndarray:
+    nz = buf[buf > 0]
+    if nz.size == 0:
+        return np.zeros_like(buf)
+    lo = float(np.percentile(nz, floor_pct))
+    hi = max(lo + 1.0, float(np.percentile(nz, 99.7)))
+    scaled = np.maximum(0.0, buf - lo) * (8.8 / (hi - lo))
+    return np.clip(np.log1p(scaled) / math.log1p(12.2), 0.0, 1.0) ** gamma
+
+
+def _pc_tone_cyan(buf: np.ndarray, *, gamma: float = 1.55, floor_pct: float = 12.0) -> np.ndarray:
+    v = _pc_map_channel(buf, gamma=gamma, floor_pct=floor_pct)
+    rgb = np.empty((buf.shape[0], buf.shape[1], 3), dtype=np.float32)
+    rgb[:, :, 0] = BG_RGB[0] + (v**1.45) * 70.0 + (v**3.2) * 145.0
+    rgb[:, :, 1] = BG_RGB[1] + (v**0.84) * 204.0 + (v**3.0) * 44.0
+    rgb[:, :, 2] = BG_RGB[2] + (v**0.72) * 246.0
+    return np.clip(rgb, 0.0, 255.0)
+
+
+def _pc_tone_magenta(
+    buf: np.ndarray, *, gamma: float = 1.55, floor_pct: float = 12.0
+) -> np.ndarray:
+    v = _pc_map_channel(buf, gamma=gamma, floor_pct=floor_pct)
+    rgb = np.empty((buf.shape[0], buf.shape[1], 3), dtype=np.float32)
+    rgb[:, :, 0] = BG_RGB[0] + (v**0.78) * 238.0 + (v**3.2) * 12.0
+    rgb[:, :, 1] = BG_RGB[1] + (v**1.42) * 96.0 + (v**3.0) * 138.0
+    rgb[:, :, 2] = BG_RGB[2] + (v**0.70) * 248.0
+    return np.clip(rgb, 0.0, 255.0)
+
+
+def _pc_tone_dual_curves(
+    buf_l: np.ndarray,
+    buf_c: np.ndarray,
+    *,
+    gamma_l: float = 1.52,
+    gamma_c: float = 1.50,
+    floor_pct: float = 12.0,
+    w_l: float = 1.0,
+    w_c: float = 1.0,
+) -> np.ndarray:
+    vl = _pc_map_channel(buf_l, gamma=gamma_l, floor_pct=floor_pct) * w_l
+    vc = _pc_map_channel(buf_c, gamma=gamma_c, floor_pct=floor_pct) * w_c
+    mx = np.maximum(vl, vc) + 1e-6
+    dl = vl * (vl / mx) ** 0.45
+    dc = vc * (vc / mx) ** 0.45
+    rgb = np.empty((buf_l.shape[0], buf_l.shape[1], 3), dtype=np.float32)
+    rgb[:, :, 0] = BG_RGB[0] + dl * 66.0 + dc * 228.0
+    rgb[:, :, 1] = BG_RGB[1] + dl * 204.0 + dc * 88.0
+    rgb[:, :, 2] = BG_RGB[2] + dl * 246.0 + dc * 248.0
+    return np.clip(rgb, 0.0, 255.0)
+
+
+def tone_map_white_points(
+    buf: np.ndarray,
+    *,
+    scale_hi: float | None = None,
+    gamma: float = 0.88,
+    min_alpha: float = 0.24,
+) -> np.ndarray:
+    """HDR pure white/ice-silver point cloud on deep obsidian ``#05070c`` (zero blur)."""
+    nz = buf[buf > 0]
+    if nz.size == 0:
+        return np.full((buf.shape[0], buf.shape[1], 3), BG_RGB, dtype=np.float32)
+    hi = float(scale_hi) if scale_hi is not None else max(10.0, float(np.percentile(nz, 99.85)))
+    s = np.log1p(buf)
+    t = np.clip(s / max(1.0, math.log1p(hi)), 0.0, 1.0) ** gamma
+    v = np.zeros_like(buf, dtype=np.float32)
+    has = buf > 0.0
+    v[has] = min_alpha + (1.0 - min_alpha) * t[has]
+    rgb = np.empty((buf.shape[0], buf.shape[1], 3), dtype=np.float32)
+    rgb[:, :, 0] = BG_RGB[0] + v * (196.0 + 52.0 * t)
+    rgb[:, :, 1] = BG_RGB[1] + v * (214.0 + 35.0 * t)
+    rgb[:, :, 2] = BG_RGB[2] + v * (238.0 + 12.0 * t)
+    return np.clip(rgb, 0.0, 255.0)
+
+
+def stamp_isolated_stars(
+    rgb: np.ndarray,
+    buf: np.ndarray,
+    *,
+    max_local_sum_ratio: float = 4.5,
+    dot_r: float = 1.15,
+    max_stars: int = 250_000,
+) -> int:
+    """Keep isolated outer frontier crossings crisp using D2-preserving full-frame striding."""
+    h, w = buf.shape
+    if not np.any(buf > 0.0):
+        return 0
+    pad = np.pad(buf > 0.0, 2, mode="constant")
+    local_occ = np.zeros((h, w), dtype=np.uint8)
+    for dy in range(-2, 3):
+        for dx in range(-2, 3):
+            local_occ += pad[2 + dy : 2 + dy + h, 2 + dx : 2 + dx + w]
+    isolated = (buf > 0.0) & (local_occ <= int(max_local_sum_ratio))
+    iys, ixs = np.nonzero(isolated)
+    if iys.size > max_stars:
+        step = max(1, iys.size // max_stars)
+        iys, ixs = iys[::step], ixs[::step]
+    yy, xx = np.mgrid[-1:2, -1:2]
+    d = np.hypot(xx.astype(np.float32), yy.astype(np.float32))
+    kern = np.clip((dot_r + 0.42 - d) / 0.84, 0.0, 1.0)
+    wt = np.array(EXPLORER_WHITE, dtype=np.float32)
+    k3 = kern[:, :, None] * wt
+    for py, px in zip(iys.tolist(), ixs.tolist(), strict=True):
+        if py <= 0 or py >= h - 1 or px <= 0 or px >= w - 1:
+            continue
+        rgb[py - 1 : py + 2, px - 1 : px + 2] = np.maximum(
+            rgb[py - 1 : py + 2, px - 1 : px + 2], k3
+        )
+    return int(iys.size)
+
+
+def accum_box_intersections_ss(
+    fc: FabricContext,
+    cx: float,
+    cy: float,
+    half_x: float,
+    w: int,
+    h: int,
+    *,
+    ss: int = 2,
+    line_mask: np.ndarray | None = None,
+    circle_mask: np.ndarray | None = None,
+) -> tuple[np.ndarray, int]:
+    """Accumulate exact ``LL+LC+CC`` crossings inside viewport into an ``ss``-x float32 buffer."""
+    lib = load_point_cloud_lib()
+    li, ci, (xmin, xmax, ymin, ymax) = fc.active_in_box(
+        cx, cy, half_x, w, h, line_mask=line_mask, circle_mask=circle_mask
+    )
+    sw, sh = w * ss, h * ss
+    star_ss = np.zeros((sh, sw), dtype=np.float32)
+    hits = int(
+        lib.accum_box_intersections_c99(
+            np.ascontiguousarray(fc.la[li], dtype=np.float64),
+            np.ascontiguousarray(fc.lb[li], dtype=np.float64),
+            np.ascontiguousarray(fc.lc[li], dtype=np.float64),
+            len(li),
+            np.ascontiguousarray(fc.ccx[ci], dtype=np.float64),
+            np.ascontiguousarray(fc.ccy[ci], dtype=np.float64),
+            np.ascontiguousarray(fc.ccr[ci], dtype=np.float64),
+            len(ci),
+            star_ss,
+            sh,
+            sw,
+            xmin,
+            xmax,
+            ymin,
+            ymax,
+        )
+    )
+    return star_ss, hits
+
+
+def apply_c99_separated_dots(
+    curve_rgb: np.ndarray,
+    star_ss: np.ndarray,
+    *,
+    min_hits: float,
+    r_base: float = 1.02,
+    r_gain: float = 0.34,
+    w_moat: float = 0.98,
+    nms_r: int = 3,
+    moat_strength: float = 0.92,
+) -> tuple[np.ndarray, int]:
+    """Carve tiny dark moats into C99 curves & place razor-sharp white intersection dots."""
+    h, w = curve_rgb.shape[:2]
+    b = star_ss.reshape(h, 2, w, 2)
+    pt_1x = b.sum(axis=(1, 3))
+
+    ox_mat = np.array([[-0.25, 0.25], [-0.25, 0.25]], dtype=np.float32)
+    oy_mat = np.array([[-0.25, -0.25], [0.25, 0.25]], dtype=np.float32)
+    safe = np.maximum(pt_1x, 1e-6)
+    sub_x = (b * ox_mat[None, :, None, :]).sum(axis=(1, 3)) / safe
+    sub_y = (b * oy_mat[None, :, None, :]).sum(axis=(1, 3)) / safe
+
+    pad = np.pad(pt_1x, nms_r, mode="constant")
+    max_nb = np.zeros_like(pt_1x)
+    for dy in range(-nms_r, nms_r + 1):
+        for dx in range(-nms_r, nms_r + 1):
+            np.maximum(
+                max_nb, pad[nms_r + dy : nms_r + dy + h, nms_r + dx : nms_r + dx + w], out=max_nb
+            )
+
+    peaks = (pt_1x >= min_hits) & (pt_1x >= max_nb) & (max_nb > 0.0)
+    pys, pxs = np.nonzero(peaks)
+    if pys.size == 0:
+        return curve_rgb, 0
+
+    vals = pt_1x[pys, pxs]
+    order = np.argsort(-vals)
+    taken = np.zeros((h, w), dtype=bool)
+    moat_mask = np.zeros((h, w), dtype=np.float32)
+    core_mask = np.zeros((h, w), dtype=np.float32)
+
+    gy, gx = np.mgrid[-3:4, -3:4].astype(np.float32)
+    kept = 0
+    for idx in order.tolist():
+        py = int(pys[idx])
+        px = int(pxs[idx])
+        if py < 4 or py >= h - 4 or px < 4 or px >= w - 4:
+            continue
+        if taken[py, px]:
+            continue
+        taken[py - nms_r : py + nms_r + 1, px - nms_r : px + nms_r + 1] = True
+        hv = float(vals[idx])
+        rc = r_base + r_gain * min(1.0, math.log1p(hv) / 7.0)
+        ro = rc + w_moat
+        dx = gx - float(sub_x[py, px])
+        dy = gy - float(sub_y[py, px])
+        d = np.hypot(dx, dy)
+        c_patch = np.clip((rc + 0.40 - d) / 0.80, 0.0, 1.0)
+        m_patch = np.clip((ro + 0.40 - d) / 0.80, 0.0, 1.0)
+        np.maximum(
+            moat_mask[py - 3 : py + 4, px - 3 : px + 4],
+            m_patch,
+            out=moat_mask[py - 3 : py + 4, px - 3 : px + 4],
+        )
+        np.maximum(
+            core_mask[py - 3 : py + 4, px - 3 : px + 4],
+            c_patch,
+            out=core_mask[py - 3 : py + 4, px - 3 : px + 4],
+        )
+        kept += 1
+
+    bg = np.array(BG_RGB, dtype=np.float32)
+    wt = np.array(EXPLORER_WHITE, dtype=np.float32)
+    rgb = bg + (curve_rgb - bg) * (1.0 - moat_strength * moat_mask[:, :, None])
+    rgb = rgb * (1.0 - core_mask[:, :, None]) + wt * core_mask[:, :, None]
+    return np.clip(rgb, 0.0, 255.0), kept
+
+
+def render_c99_elemental_hx18(
+    fc: FabricContext,
+    pc_cache: dict[str, np.ndarray],
+    mode: Literal["lines_only", "circles_only", "points_only", "combined"],
+    w: int,
+    h: int,
+    *,
+    l_buf: np.ndarray | None = None,
+    c_buf: np.ndarray | None = None,
+) -> np.ndarray:
+    """Return float32 RGB ``(h, w, 3)`` for one registered ``half_x = 18.0`` elemental mode."""
+    if mode == "points_only":
+        return tone_map_white_points(
+            pc_cache["buf_hx18"], scale_hi=85_000.0, gamma=0.95, min_alpha=0.14
+        )
+    hy18 = 18.0 * h / w
+    if mode == "lines_only":
+        lb = l_buf if l_buf is not None else np.zeros((h, w), dtype=np.float32)
+        if l_buf is None:
+            accum_lines(lb, fc.la, fc.lb, fc.lc, xmin=-18.0, xmax=18.0, ymin=-hy18, ymax=hy18)
+        return _pc_tone_cyan(lb, gamma=1.55, floor_pct=12.0)
+    if mode == "circles_only":
+        cb = c_buf if c_buf is not None else np.zeros((h, w), dtype=np.float32)
+        if c_buf is None:
+            accum_circles_fast(
+                cb, fc.ccx, fc.ccy, fc.ccr, xmin=-18.0, xmax=18.0, ymin=-hy18, ymax=hy18
+            )
+        return _pc_tone_magenta(cb, gamma=1.42, floor_pct=10.0)
+    lb = l_buf if l_buf is not None else np.zeros((h, w), dtype=np.float32)
+    cb = c_buf if c_buf is not None else np.zeros((h, w), dtype=np.float32)
+    if l_buf is None:
+        accum_lines(lb, fc.la, fc.lb, fc.lc, xmin=-18.0, xmax=18.0, ymin=-hy18, ymax=hy18)
+    if c_buf is None:
+        accum_circles_fast(cb, fc.ccx, fc.ccy, fc.ccr, xmin=-18.0, xmax=18.0, ymin=-hy18, ymax=hy18)
+    comb = _pc_tone_dual_curves(
+        lb, cb, gamma_l=1.52, gamma_c=1.44, floor_pct=12.0, w_l=0.80, w_c=0.90
+    )
+    pts = tone_map_white_points(
+        pc_cache["buf_hx18"], scale_hi=95_000.0, gamma=1.08, min_alpha=0.09
+    )
+    return np.maximum(comb, pts * 0.72)
+
+
+def _pc_log_map_xy(wx: float, wy: float) -> tuple[float, float]:
+    r = math.hypot(wx, wy)
+    if r <= 1e-15:
+        return (0.0, 0.0)
+    u = math.log10(1.0 + r / PC_R0_LOG) / PC_LOG_DENOM
+    return (0.94 * u * wx / r, 0.94 * u * wy / r)
+
+
+def _pc_sky_to_px(
+    wx: float, wy: float, w: int, h: int, hx_lin: float, u_morph: float
+) -> tuple[float, float]:
+    hx_log = w / h
+    r = math.hypot(wx, wy)
+    if r <= 1e-15:
+        lx, ly = 0.0, 0.0
+    elif u_morph <= 1e-6:
+        lx = wx / hx_lin * hx_log
+        ly = wy / hx_lin * hx_log
+    else:
+        u_log = math.log10(1.0 + r / PC_R0_LOG) / PC_LOG_DENOM
+        r_log = 0.94 * u_log
+        r_lin_ndc = r / hx_lin * hx_log
+        r_scr = (1.0 - u_morph) * r_lin_ndc + u_morph * r_log
+        sc = r_scr / r
+        lx, ly = wx * sc, wy * sc
+    px = (lx + hx_log) / (2.0 * hx_log) * (w - 1)
+    py = (1.0 - ly) / 2.0 * (h - 1)
+    return (px, py)
+
+
+def render_deep_space_and_log_universe_frame(
+    fc: FabricContext,
+    pc_cache: dict[str, np.ndarray],
+    *,
+    hx_lin: float,
+    u_log_morph: float,
+    w: int,
+    h: int,
+    show_frontier: bool = True,
+) -> Image.Image:
+    """Render Stage 1 linear Oort pullback (``u_log_morph=0``) or Stage 2 log sky-map morph."""
+    u = clamp01(u_log_morph)
+    lib = load_point_cloud_lib()
+    ext_x = pc_cache["ext_x"]
+    ext_y = pc_cache["ext_y"]
+    s = w / 1280.0
+
+    if u >= 0.995:
+        # Pure logarithmic full-universe map directly from full 1.747B-slot precomputed buffers!
+        c_mag = _pc_tone_magenta(pc_cache["c_log"], gamma=1.55, floor_pct=15.0) * 0.52
+        pts_rgb = tone_map_white_points(
+            pc_cache["buf_log"], scale_hi=90_000.0, gamma=0.84, min_alpha=0.22
+        )
+        rgb = np.maximum(c_mag, pts_rgb)
+        stamp_isolated_stars(
+            rgb, pc_cache["buf_log"], max_local_sum_ratio=5.0, dot_r=1.15, max_stars=75_000
+        )
+    else:
+        hy = hx_lin * h / w
+        # 1. Exact exterior LL stars projected live at (hx_lin, u) via C99 (< 10 ms!)
+        pbuf = np.zeros((h, w), dtype=np.float32)
+        lib.project_points_sky_morph_c99(
+            ext_x,
+            ext_y,
+            len(ext_x),
+            pbuf,
+            h,
+            w,
+            float(hx_lin),
+            float(u),
+            PC_R0_LOG,
+            1.0 / PC_LOG_DENOM,
+        )
+        # 2. Inner core curves + line starburst at linear scale (cross-fading into buf_log on morph)
+        l_lin = np.zeros((h, w), dtype=np.float32)
+        c_lin = np.zeros((h, w), dtype=np.float32)
+        accum_lines(l_lin, fc.la, fc.lb, fc.lc, xmin=-hx_lin, xmax=hx_lin, ymin=-hy, ymax=hy)
+        accum_circles_fast(
+            c_lin, fc.ccx, fc.ccy, fc.ccr, xmin=-hx_lin, xmax=hx_lin, ymin=-hy, ymax=hy
+        )
+        l_fade = max(0.08, 0.22 - 0.06 * max(0.0, math.log10(max(hx_lin, 18.0) / 18.0)))
+        bg_l = _pc_tone_cyan(l_lin, gamma=1.80, floor_pct=18.0) * l_fade * (1.0 - u)
+        bg_c = _pc_tone_magenta(c_lin, gamma=1.35, floor_pct=6.0) * (1.0 - u)
+        pts_ext = tone_map_white_points(
+            pbuf,
+            scale_hi=max(80.0, 8_000.0 * (18.0 / max(hx_lin, 18.0)) ** 0.7),
+            gamma=0.78,
+            min_alpha=0.28,
+        )
+        rgb = np.maximum(np.maximum(bg_l, bg_c), pts_ext)
+        if hx_lin >= 200.0 and u < 0.7:
+            stamp_isolated_stars(rgb, pbuf, max_local_sum_ratio=4.5, dot_r=1.10, max_stars=120_000)
+        if u > 0.02:
+            c_mag = _pc_tone_magenta(pc_cache["c_log"], gamma=1.55, floor_pct=15.0) * 0.52
+            pts_log = tone_map_white_points(
+                pc_cache["buf_log"], scale_hi=90_000.0, gamma=0.84, min_alpha=0.22
+            )
+            log_rgb = np.maximum(c_mag, pts_log)
+            um = smoothstep(u)
+            rgb = rgb * (1.0 - um) + log_rgb * um
+
+    im = Image.fromarray(np.clip(rgb, 0.0, 255.0).astype(np.uint8), mode="RGB").convert("RGBA")
+    ov = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(ov, "RGBA")
+
+    # Subtle decade rings in log space (fade in cleanly during morph)
+    if u > 0.08:
+        dec_al_scale = smoothstep((u - 0.08) / 0.55)
+        for rv in (1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 30_358_813.68):
+            px_r, _ = _pc_sky_to_px(rv, 0.0, w, h, hx_lin, u)
+            rp = abs(px_r - w * 0.5)
+            if 4.0 < rp < w * 0.85:
+                al = int(round((115 if rv > 2e7 else 48) * dec_al_scale))
+                dr.ellipse(
+                    [w * 0.5 - rp, h * 0.5 - rp, w * 0.5 + rp, h * 0.5 + rp],
+                    outline=(110, 152, 198, al),
+                    width=max(1, int(round(s))),
+                )
+
+    # Level 0..3 circle-bound rings in gold (13.5 marks exact circle cliff)
+    for rv, al_b, wd_b in ((0.5, 95, 1.0), (1.5, 110, 1.0), (4.5, 130, 1.1), (13.5, 195, 1.6)):
+        px_r, _ = _pc_sky_to_px(rv, 0.0, w, h, hx_lin, u)
+        rp = abs(px_r - w * 0.5)
+        if 3.0 < rp < w * 0.85:
+            dr.ellipse(
+                [w * 0.5 - rp, h * 0.5 - rp, w * 0.5 + rp, h * 0.5 + rp],
+                outline=(*EXPLORER_GOLD, al_b),
+                width=max(1, int(round(wd_b * s))),
+            )
+
+    # Tiny glowing central pearl when r=13.5 shrinks below ~20 px in linear pullback
+    px_135, _ = _pc_sky_to_px(13.5, 0.0, w, h, hx_lin, u)
+    r135_px = abs(px_135 - w * 0.5)
+    if r135_px < 22.0 and u < 0.35:
+        su = smoothstep((22.0 - r135_px) / 18.0) * (1.0 - smoothstep(u / 0.35))
+        rr = 3.2 * s
+        dr.ellipse(
+            [w * 0.5 - rr, h * 0.5 - rr, w * 0.5 + rr, h * 0.5 + rr],
+            fill=(*EXPLORER_GOLD, int(round(235 * su))),
+        )
+        rr2 = 1.6 * s
+        dr.ellipse(
+            [w * 0.5 - rr2, h * 0.5 - rr2, w * 0.5 + rr2, h * 0.5 + rr2],
+            fill=(*EXPLORER_WHITE, int(round(255 * su))),
+        )
+
+    if show_frontier and u > 0.15:
+        fa = smoothstep((u - 0.15) / 0.55)
+        fx, fy = _PC_FRONTIER_XY
+        # Curved log trajectories of [Z Z5] (L3883) & [J3 Y7] (L9165)
+        for lidx in _PC_FRONTIER_LIDS:
+            a, b, c = float(fc.la[lidx]), float(fc.lb[lidx]), float(fc.lc[lidx])
+            p0x, p0y = -a * c, -b * c
+            dx, dy = fx - p0x, fy - p0y
+            dist = math.hypot(dx, dy)
+            if dist > 1e-6:
+                ux, uy = dx / dist, dy / dist
+                ts_neg = -np.geomspace(1e-2, 20.0, 80)[::-1]
+                ts_pos = np.concatenate([[0.0], np.geomspace(1e-2, dist, 240)])
+                ts = np.concatenate([ts_neg, ts_pos])
+                pts = [
+                    _pc_sky_to_px(p0x + float(t) * ux, p0y + float(t) * uy, w, h, hx_lin, u)
+                    for t in ts
+                ]
+                dr.line(
+                    pts,
+                    fill=(*EXPLORER_LINE, int(round(165 * fa))),
+                    width=max(1, int(round(1.6 * s))),
+                    joint="curve",
+                )
+        for sx_i, sy_i in ((1.0, 1.0), (-1.0, 1.0), (1.0, -1.0), (-1.0, -1.0)):
+            px_f, py_f = _pc_sky_to_px(sx_i * fx, sy_i * fy, w, h, hx_lin, u)
+            rm = 4.6 * s
+            rc = 2.6 * s
+            dr.ellipse(
+                [px_f - rm, py_f - rm, px_f + rm, py_f + rm],
+                fill=(*BG_RGB, int(round(245 * fa))),
+            )
+            dr.ellipse(
+                [px_f - rc, py_f - rc, px_f + rc, py_f + rc],
+                fill=(*EXPLORER_WHITE, int(round(255 * fa))),
+            )
+
+    return Image.alpha_composite(im, ov).convert("RGB")
+

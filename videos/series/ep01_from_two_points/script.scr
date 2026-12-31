@@ -81,8 +81,11 @@ say: Now step to Level three. Two hundred three points form twenty thousand five
 [screen: L3_SYMMETRIC_BANG | dwell: 3.8s]
 say: Run the rule across every pair. Lines and circles erupt with their reflections — forming fifty thousand two hundred eighty-one unique curves.
 
+[screen: L3_ELEMENTAL_SPLIT | dwell: 2.8s]
+say: Separate the layers at the same scale. Seventeen thousand five hundred sixty-two lines shoot off forever. Thirty-two thousand seven hundred nineteen circles stop dead at radius thirteen point five. And over one point seven billion white crossings burst right past that wall.
+
 === act6_bounds_reach ===
 [bell:insight]
 
 [screen: BOUNDS_AND_REACH | dwell: 4.0s]
-say: Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Yet two nearly parallel lines cross over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.
+say: Compare the reach of each level. Seeds A and B sit at half a unit; Level one reaches one point five; Level two reaches four point five; and every Level-three circle stays inside thirteen point five. Pull back into deep space, and nearly nine million line-line crossings form a glowing Oort cloud. Compress the distance on a logarithmic map, and two nearly parallel lines meet at four frontier stars over thirty million units away. What patterns hide inside this universe? Next: the Golden Galaxy.

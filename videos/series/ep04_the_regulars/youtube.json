@@ -1,0 +1,38 @@
+{
+  "title": "GEOMETOR Levels \u2014 Ep 4: The Regulars",
+  "channel": "@geometor",
+  "categoryId": "27",
+  "privacyStatus": "public",
+  "episode": 4,
+  "video_file": "ep04_the_regulars_1440p.mp4",
+  "thumbnail_file": "ep04_the_regulars_thumb.png",
+  "files": {
+    "wide_1080p_mp4": "ep04_the_regulars_1440p.mp4",
+    "thumbnail": "ep04_the_regulars_thumb.png",
+    "thumbnail_16x9_png": "ep04_the_regulars_thumb.png"
+  },
+  "duration_sec": 308.967,
+  "resolution": "2560x1440",
+  "fps": 30,
+  "chapters": [
+    "0:00 Zero-Text Hook & Level-1 / Level-2 Orientation",
+    "1:00 Inscribed Awakening: 96 Pentagons, Decagons, 15- & 24-gons",
+    "2:43 The Circumscribed One-Level Lag Theorem",
+    "3:48 Archimedes Inner & Outer Traps (C12, C15, Vesica C0)",
+    "4:35 37-Circle Concentric Polygon Towers on Seeds A & B"
+  ],
+  "tags": [
+    "GEOMETOR",
+    "regular polygons",
+    "Euclidean geometry",
+    "Archimedes",
+    "pentagon",
+    "decagon",
+    "pentadecagon",
+    "Level 3",
+    "straightedge and compass"
+  ],
+  "description": "Level 3 breaks cleanly past the hexagonal ceiling of Levels 1 and 2 \u2014 awakening 96 exact axial pentagons, 4 giant r=3 decagons, 58 octagon hosts, Euclid's IV.16 15-gon, and concentric 24-gons \u2014 while proving the Circumscribed One-Level Lag Theorem: tangent cages always trail inscribed orders by one full construction level, locking Archimedes' exact {3,4,6,12} traps on C12/C15 (36 tangents each) and Vesica C0 (16 tangents).\n\nGEOMETOR Levels \u2014 Master Series (Episode 4 of 9)\n\u2022 Playlist: https://www.youtube.com/playlist?list=PLfJeqyhODE3s\n\u2022 Website: https://geometor.github.io/levels/\n\u2022 Observations Catalog: https://geometor.github.io/levels/observations/\n\u2022 Source & Open Research (GitHub): https://github.com/geometor/levels\n\u2022 Discuss & Contribute: https://github.com/geometor/levels/issues\n\nCompanion Data Records:\n\u2022 06. Regular Polygons & Circumscribed One-Level Lag: https://geometor.github.io/levels/observations/06-regular-polygons-and-circumscribed-lag/\n\nChapters:\n0:00 Zero-Text Hook & Level-1 / Level-2 Orientation\n1:00 Inscribed Awakening: 96 Pentagons, Decagons, 15- & 24-gons\n2:43 The Circumscribed One-Level Lag Theorem\n3:48 Archimedes Inner & Outer Traps (C12, C15, Vesica C0)\n4:35 37-Circle Concentric Polygon Towers on Seeds A & B\n\nhttps://geometor.com",
+  "playlist_id": "PLfJeqyhODE3s",
+  "status": "master_ready"
+}

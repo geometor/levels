@@ -1,0 +1,166 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep04_the_regulars/ep04_the_regulars_voice.wav",
+  "total_duration_sec": 258.14,
+  "segments": [
+    {
+      "index": 0,
+      "bell": null,
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Nested circles, tangent cages, and golden stars \u2014 all carved cleanly out of straight lines and compass arcs. Every regular polygon begins at Level one. Just two circles around A and B give four equilateral triangles \u2014 two of side one, and two of side root three. Level two climbs as high as the dodecagon: thirty-six circles host triangles, sixteen host squares, fourteen host hexagons, and two host twelve-gons. Yet there are zero pentagons, zero decagons, and zero circumscribed regular polygons of any order.",
+      "start_sec": 0.0,
+      "end_sec": 48.76,
+      "duration_sec": 48.76,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Nested circles, tangent cages, and golden stars \u2014 all carved cleanly out of straight lines and compass arcs.",
+          "start_sec": 0.0,
+          "end_sec": 9.97,
+          "duration_sec": 9.97
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Every regular polygon begins at Level one. Just two circles around A and B give four equilateral triangles \u2014 two of side one, and two of side root three.",
+          "start_sec": 9.97,
+          "end_sec": 24.62,
+          "duration_sec": 14.65
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Level two climbs as high as the dodecagon: thirty-six circles host triangles, sixteen host squares, fourteen host hexagons, and two host twelve-gons. Yet there are zero pentagons, zero decagons, and zero circumscribed regular polygons of any order.",
+          "start_sec": 24.62,
+          "end_sec": 48.76,
+          "duration_sec": 24.14
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:construction",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Level three breaks right past that hexagonal ceiling. Along horizontal and vertical axes alone, ninety-six exact pentagons and four giant radius-three decagons awaken around the Vesica. Zoom in on circle C twenty-six, centered at seed A with radius root three. Just six Level-two points and three minimal Level-three cutting lines trace back to A and B \u2014 carving a perfect pentagon and inscribed pentagram. Move down to E and circle C thirteen. Eight cutting lines and twelve Level-two defining points construct Euclid's fifteen-gon, carrying an exact triangle and pentagon on the very same rim. Return to seed A. Twelve exact diameters slice straight through both the original Vesica circle C zero and its tiny concentric Soddy core \u2014 forming two nested twenty-four-gons in lockstep. Five cutting lines give C twenty-six its full decagon and pentagon. Across the plane, fifty-eight circles now host regular octagons, like this crisp eight-gon seated on circle C one.",
+      "start_sec": 48.76,
+      "end_sec": 136.82,
+      "duration_sec": 88.06,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Level three breaks right past that hexagonal ceiling. Along horizontal and vertical axes alone, ninety-six exact pentagons and four giant radius-three decagons awaken around the Vesica.",
+          "start_sec": 48.76,
+          "end_sec": 64.81,
+          "duration_sec": 16.05
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Zoom in on circle C twenty-six, centered at seed A with radius root three. Just six Level-two points and three minimal Level-three cutting lines trace back to A and B \u2014 carving a perfect pentagon and inscribed pentagram.",
+          "start_sec": 64.81,
+          "end_sec": 83.15,
+          "duration_sec": 18.34
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Move down to E and circle C thirteen. Eight cutting lines and twelve Level-two defining points construct Euclid's fifteen-gon, carrying an exact triangle and pentagon on the very same rim.",
+          "start_sec": 83.15,
+          "end_sec": 102.75,
+          "duration_sec": 19.6
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Return to seed A. Twelve exact diameters slice straight through both the original Vesica circle C zero and its tiny concentric Soddy core \u2014 forming two nested twenty-four-gons in lockstep.",
+          "start_sec": 102.75,
+          "end_sec": 120.39,
+          "duration_sec": 17.64
+        },
+        {
+          "index": 4,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Five cutting lines give C twenty-six its full decagon and pentagon. Across the plane, fifty-eight circles now host regular octagons, like this crisp eight-gon seated on circle C one.",
+          "start_sec": 120.39,
+          "end_sec": 136.82,
+          "duration_sec": 16.43
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Now flip the question from inside to outside \u2014 and a quiet structural law appears. Inscribed vertices only need two curves crossing on a rim. Circumscribed tangents must link defining points from one level earlier. So Level three closes tangent cages strictly for triangles, squares, hexagons, and twelve-gons \u2014 while pentagons, octagons, decagons, fifteen-gons, and twenty-four-gons stay at zero. Even unconstructed envelopes centered on the origin follow the exact same ceiling: five triangles, twenty-seven squares, and five hexagons \u2014 led by eighteen tangent lines kissing radius root three over four. Circumscribed pentagons have to wait for Level four.",
+      "start_sec": 136.82,
+      "end_sec": 192.81,
+      "duration_sec": 55.99,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now flip the question from inside to outside \u2014 and a quiet structural law appears. Inscribed vertices only need two curves crossing on a rim. Circumscribed tangents must link defining points from one level earlier. So Level three closes tangent cages strictly for triangles, squares, hexagons, and twelve-gons \u2014 while pentagons, octagons, decagons, fifteen-gons, and twenty-four-gons stay at zero.",
+          "start_sec": 136.82,
+          "end_sec": 170.69,
+          "duration_sec": 33.87
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Even unconstructed envelopes centered on the origin follow the exact same ceiling: five triangles, twenty-seven squares, and five hexagons \u2014 led by eighteen tangent lines kissing radius root three over four. Circumscribed pentagons have to wait for Level four.",
+          "start_sec": 170.69,
+          "end_sec": 192.81,
+          "duration_sec": 22.12
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:proposition",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Where the old orders overlap, Archimedes' classic inner-and-outer method locks shut. Around circle C twelve \u2014 and its twin C fifteen \u2014 thirty-six exact tangent lines cage the circle inside triangles, squares, hexagons, and twelve-gons at once. Even the original Level-one Vesica circle C zero sits inside sixteen exact tangent lines \u2014 boxed cleanly by both inscribed and circumscribed triangles, squares, and hexagons.",
+      "start_sec": 192.81,
+      "end_sec": 232.1,
+      "duration_sec": 39.29,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Where the old orders overlap, Archimedes' classic inner-and-outer method locks shut. Around circle C twelve \u2014 and its twin C fifteen \u2014 thirty-six exact tangent lines cage the circle inside triangles, squares, hexagons, and twelve-gons at once.",
+          "start_sec": 192.81,
+          "end_sec": 215.76,
+          "duration_sec": 22.95
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Even the original Level-one Vesica circle C zero sits inside sixteen exact tangent lines \u2014 boxed cleanly by both inscribed and circumscribed triangles, squares, and hexagons.",
+          "start_sec": 215.76,
+          "end_sec": 232.1,
+          "duration_sec": 16.34
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Step back to seeds A and B, and the whole hierarchy stacks into twin towers. Thirty-seven concentric circles around each seed together host all eight newly awakened orders \u2014 from the triangle all the way to the twenty-four-gon. Next, we leave the polygons behind and step into the circles themselves.",
+      "start_sec": 232.1,
+      "end_sec": 258.14,
+      "duration_sec": 26.04,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Step back to seeds A and B, and the whole hierarchy stacks into twin towers. Thirty-seven concentric circles around each seed together host all eight newly awakened orders \u2014 from the triangle all the way to the twenty-four-gon. Next, we leave the polygons behind and step into the circles themselves.",
+          "start_sec": 232.1,
+          "end_sec": 258.14,
+          "duration_sec": 26.04
+        }
+      ]
+    }
+  ]
+}

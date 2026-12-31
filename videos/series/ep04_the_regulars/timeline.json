@@ -1,0 +1,158 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 Radiant C-G-D (Regulars)",
+  "peak_dbfs": -1.0,
+  "bed_rms_dbfs": -32.75,
+  "hiss_floor_db": -109.9,
+  "total_frames": 9269,
+  "total_duration_sec": 308.9667,
+  "acts": [
+    {
+      "id": "act1_hook_orientation",
+      "mp4": "act_01_act1_hook_orientation.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 60.0667,
+      "n_frames": 1802,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "HOOK_ARCHIMEDES_PENTAGRAM",
+          "local_start": 0.0,
+          "local_end": 14.67,
+          "speech_start": 2.9,
+          "speech_end": 12.87
+        },
+        {
+          "action": "L1_FOUR_EQUILATERALS",
+          "local_start": 14.67,
+          "local_end": 31.52,
+          "speech_start": 14.67,
+          "speech_end": 29.32
+        },
+        {
+          "action": "L2_HEX_CEILING",
+          "local_start": 31.52,
+          "local_end": 60.067,
+          "speech_start": 31.52,
+          "speech_end": 55.66
+        }
+      ]
+    },
+    {
+      "id": "act2_inscribed_awakening",
+      "mp4": "act_02_act2_inscribed_awakening.mp4",
+      "start_sec": 60.0667,
+      "duration_sec": 103.2667,
+      "n_frames": 3098,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "L3_PENTAGONS_DECAGONS",
+          "local_start": 0.0,
+          "local_end": 19.45,
+          "speech_start": 0.8,
+          "speech_end": 16.85
+        },
+        {
+          "action": "C26_PENTAGON_DAG",
+          "local_start": 19.45,
+          "local_end": 40.39,
+          "speech_start": 19.45,
+          "speech_end": 37.79
+        },
+        {
+          "action": "C13_PENTADECAGON",
+          "local_start": 40.39,
+          "local_end": 62.59,
+          "speech_start": 40.39,
+          "speech_end": 59.99
+        },
+        {
+          "action": "C0_C239_24GONS",
+          "local_start": 62.59,
+          "local_end": 82.83,
+          "speech_start": 62.59,
+          "speech_end": 80.23
+        },
+        {
+          "action": "L3_DECAGON_OCTAGONS",
+          "local_start": 82.83,
+          "local_end": 103.267,
+          "speech_start": 82.83,
+          "speech_end": 99.26
+        }
+      ]
+    },
+    {
+      "id": "act3_lag_theorem",
+      "mp4": "act_03_act3_lag_theorem.mp4",
+      "start_sec": 163.3333,
+      "duration_sec": 64.2,
+      "n_frames": 1926,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "LAG_THEOREM_MATRIX",
+          "local_start": 0.0,
+          "local_end": 37.87,
+          "speech_start": 0.8,
+          "speech_end": 34.67
+        },
+        {
+          "action": "ORIGIN_ENVELOPES",
+          "local_start": 37.87,
+          "local_end": 64.2,
+          "speech_start": 37.87,
+          "speech_end": 59.99
+        }
+      ]
+    },
+    {
+      "id": "act4_archimedes_traps",
+      "mp4": "act_04_act4_archimedes_traps.mp4",
+      "start_sec": 227.5333,
+      "duration_sec": 47.3,
+      "n_frames": 1419,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "ARCHIMEDES_C12_C15",
+          "local_start": 0.0,
+          "local_end": 26.75,
+          "speech_start": 0.8,
+          "speech_end": 23.75
+        },
+        {
+          "action": "ARCHIMEDES_VESICA_C0",
+          "local_start": 26.75,
+          "local_end": 47.3,
+          "speech_start": 26.75,
+          "speech_end": 43.09
+        }
+      ]
+    },
+    {
+      "id": "act5_concentric_towers",
+      "mp4": "act_05_act5_concentric_towers.mp4",
+      "start_sec": 274.8333,
+      "duration_sec": 34.1333,
+      "n_frames": 1024,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "CONCENTRIC_TOWERS_AB",
+          "local_start": 0.0,
+          "local_end": 34.133,
+          "speech_start": 0.8,
+          "speech_end": 26.84
+        }
+      ]
+    }
+  ]
+}

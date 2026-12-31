@@ -1,0 +1,174 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep06_the_prime_zoo/ep06_the_prime_zoo_voice.wav",
+  "total_duration_sec": 272.43,
+  "segments": [
+    {
+      "index": 0,
+      "bell": null,
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Two families of prime square roots \u2014 root eleven in teal, and root five in gold \u2014 weave across the same plane of lines and circles. Where do those square roots begin? At Level zero, with only points A and B, no square roots exist at all. The very first crossing of the Vesica Piscis wakes up just one prime: root three. Level two pushes to two hundred three points, and six primes appear: two, three, five, seven, eleven, and thirteen. Not a single prime seventeen or larger exists yet.",
+      "start_sec": 0.0,
+      "end_sec": 44.4,
+      "duration_sec": 44.4,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Two families of prime square roots \u2014 root eleven in teal, and root five in gold \u2014 weave across the same plane of lines and circles.",
+          "start_sec": 0.0,
+          "end_sec": 12.15,
+          "duration_sec": 12.15
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Where do those square roots begin? At Level zero, with only points A and B, no square roots exist at all. The very first crossing of the Vesica Piscis wakes up just one prime: root three.",
+          "start_sec": 12.15,
+          "end_sec": 27.84,
+          "duration_sec": 15.69
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Level two pushes to two hundred three points, and six primes appear: two, three, five, seven, eleven, and thirteen. Not a single prime seventeen or larger exists yet.",
+          "start_sec": 27.84,
+          "end_sec": 44.4,
+          "duration_sec": 16.56
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "At Level three, fifty thousand two hundred eighty-one curves fill the plane. Strip away every higher prime, and only six thousand nine \u2014 less than twelve percent \u2014 belong strictly to the hexagonal world of root three. You might expect the golden prime, root five, to dominate. Instead, root eleven outweighs it by more than four thousand curves \u2014 seventeen thousand six hundred twenty-seven to thirteen thousand two hundred seventy-four.",
+      "start_sec": 44.4,
+      "end_sec": 80.33,
+      "duration_sec": 35.93,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At Level three, fifty thousand two hundred eighty-one curves fill the plane. Strip away every higher prime, and only six thousand nine \u2014 less than twelve percent \u2014 belong strictly to the hexagonal world of root three.",
+          "start_sec": 44.4,
+          "end_sec": 62.04,
+          "duration_sec": 17.64
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "You might expect the golden prime, root five, to dominate. Instead, root eleven outweighs it by more than four thousand curves \u2014 seventeen thousand six hundred twenty-seven to thirteen thousand two hundred seventy-four.",
+          "start_sec": 62.04,
+          "end_sec": 80.33,
+          "duration_sec": 18.29
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:proposition",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Now isolate the eleven primes brand new to Level three: seventeen, nineteen, twenty-three, twenty-nine, thirty-one, thirty-seven, forty-one, forty-three, forty-seven, sixty-seven, and seventy-three. Not one straight line carries them. All three hundred new-prime structures are circles. Zoom nine hundred times into the x-axis at root six minus three halves. Thirty-six circles converge on a single pinpoint \u2014 with zero non-axis lines passing through it. Along the y-axis, three distinct primes \u2014 eleven, three, and seven \u2014 crowd inside a gap barely thirteen thousandths wide, weaving fifty-one thousand six hundred two crossings and two hundred forty-six golden sections. On the x-axis near zero point nine five seven, three hubs form Orion's Belt. Here, the left pure-compass hub of root six commands thirty-six circles and dominates the trio. Shift right by exactly one unit, to one point nine five seven, and dominance flips completely. Now the right-hand hub at two root three minus three halves takes command, with thirty-nine curves passing through it.",
+      "start_sec": 80.33,
+      "end_sec": 179.02,
+      "duration_sec": 98.69,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Now isolate the eleven primes brand new to Level three: seventeen, nineteen, twenty-three, twenty-nine, thirty-one, thirty-seven, forty-one, forty-three, forty-seven, sixty-seven, and seventy-three. Not one straight line carries them. All three hundred new-prime structures are circles.",
+          "start_sec": 80.33,
+          "end_sec": 108.0,
+          "duration_sec": 27.67
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Zoom nine hundred times into the x-axis at root six minus three halves. Thirty-six circles converge on a single pinpoint \u2014 with zero non-axis lines passing through it.",
+          "start_sec": 108.0,
+          "end_sec": 124.33,
+          "duration_sec": 16.33
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Along the y-axis, three distinct primes \u2014 eleven, three, and seven \u2014 crowd inside a gap barely thirteen thousandths wide, weaving fifty-one thousand six hundred two crossings and two hundred forty-six golden sections.",
+          "start_sec": 124.33,
+          "end_sec": 143.7,
+          "duration_sec": 19.37
+        },
+        {
+          "index": 3,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "On the x-axis near zero point nine five seven, three hubs form Orion's Belt. Here, the left pure-compass hub of root six commands thirty-six circles and dominates the trio.",
+          "start_sec": 143.7,
+          "end_sec": 160.56,
+          "duration_sec": 16.86
+        },
+        {
+          "index": 4,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Shift right by exactly one unit, to one point nine five seven, and dominance flips completely. Now the right-hand hub at two root three minus three halves takes command, with thirty-nine curves passing through it.",
+          "start_sec": 160.56,
+          "end_sec": 179.02,
+          "duration_sec": 18.46
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:construction",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Among those three hundred new-prime circles, forty-five carry the exact square root of seventeen \u2014 opening the door halfway to Gauss's regular seventeen-gon. The simplest is circle C five two five nine, centered at R three and passing through U, with exact radius root thirty-four. Across Level three, three hundred eighty-nine nested structures carry root seventeen, and fifty-two exact x-axis points hit one plus root seventeen over two \u2014 yet the full cosine of two pi over seventeen still waits for deeper nesting.",
+      "start_sec": 179.02,
+      "end_sec": 218.32,
+      "duration_sec": 39.3,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Among those three hundred new-prime circles, forty-five carry the exact square root of seventeen \u2014 opening the door halfway to Gauss's regular seventeen-gon.",
+          "start_sec": 179.02,
+          "end_sec": 191.75,
+          "duration_sec": 12.73
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "The simplest is circle C five two five nine, centered at R three and passing through U, with exact radius root thirty-four. Across Level three, three hundred eighty-nine nested structures carry root seventeen, and fifty-two exact x-axis points hit one plus root seventeen over two \u2014 yet the full cosine of two pi over seventeen still waits for deeper nesting.",
+          "start_sec": 191.75,
+          "end_sec": 218.32,
+          "duration_sec": 26.57
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Across exact ratios along the x-axis, root three leads the metallic family, and phi keeps the deepest ladders. Yet Bronze, root thirteen, beats Silver, root two, at both Level two and Level three \u2014 three thousand eight hundred sixteen to two thousand five hundred thirty-five \u2014 far above the null floor of cubic and transcendental controls. Impossible targets remain forever out of reach, yet Level three brushes extraordinarily close: line L eight eight two nine misses the regular heptagon angle by just six arcseconds, and circle C one nine four four five matches pi to within five thousandths of a percent. Next: the Triads.",
+      "start_sec": 218.32,
+      "end_sec": 272.43,
+      "duration_sec": 54.11,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Across exact ratios along the x-axis, root three leads the metallic family, and phi keeps the deepest ladders. Yet Bronze, root thirteen, beats Silver, root two, at both Level two and Level three \u2014 three thousand eight hundred sixteen to two thousand five hundred thirty-five \u2014 far above the null floor of cubic and transcendental controls.",
+          "start_sec": 218.32,
+          "end_sec": 247.9,
+          "duration_sec": 29.58
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Impossible targets remain forever out of reach, yet Level three brushes extraordinarily close: line L eight eight two nine misses the regular heptagon angle by just six arcseconds, and circle C one nine four four five matches pi to within five thousandths of a percent. Next: the Triads.",
+          "start_sec": 247.9,
+          "end_sec": 272.43,
+          "duration_sec": 24.53
+        }
+      ]
+    }
+  ]
+}

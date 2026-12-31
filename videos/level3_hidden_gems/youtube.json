@@ -44,15 +44,17 @@
       "caption_id": null,
       "playlist_id": "PLfJeqyhODE3s",
       "playlist_item_id": "UExmSmVxeWhPREUzcy4yODlGNEE0NkRGMEEzMEQy",
-      "privacyStatus": "public",
+      "privacyStatus": "unlisted",
       "uploaded_at": "2026-12-27T17:22:03.980457+00:00",
       "thumbnail_set": true,
-      "updated_at": "2026-12-27T17:34:28.543207+00:00"
+      "updated_at": "2026-12-31T02:47:14.967315+00:00",
+      "playlist_removed": true,
+      "unlisted_confirmed": true
     }
   },
   "history": {
     "wide_1080p": []
   },
   "version": 1,
-  "privacyStatus": "public"
+  "privacyStatus": "unlisted"
 }

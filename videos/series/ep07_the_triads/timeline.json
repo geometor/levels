@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "sample_rate": 48000,
+  "audio_profile": "Crystal Bowls \u00b7 C-G-A harmonic (Triads)",
+  "peak_dbfs": -1.24,
+  "bed_rms_dbfs": -32.57,
+  "hiss_floor_db": -119.6,
+  "total_frames": 10190,
+  "total_duration_sec": 339.6667,
+  "acts": [
+    {
+      "id": "act1_hook_orientation",
+      "mp4": "act_01_act1_hook_orientation.mp4",
+      "start_sec": 0.0,
+      "duration_sec": 73.1333,
+      "n_frames": 2194,
+      "lead_in_sec": 0.4,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "THALES_CONSTELLATION_HOOK",
+          "local_start": 0.0,
+          "local_end": 17.02,
+          "speech_start": 2.9,
+          "speech_end": 15.22
+        },
+        {
+          "action": "L1_FOUR_TRIADS",
+          "local_start": 17.02,
+          "local_end": 44.03,
+          "speech_start": 17.02,
+          "speech_end": 41.63
+        },
+        {
+          "action": "L2_ORIENTATION_7332",
+          "local_start": 44.03,
+          "local_end": 73.133,
+          "speech_start": 44.03,
+          "speech_end": 68.74
+        }
+      ]
+    },
+    {
+      "id": "act2_classical_families",
+      "mp4": "act_02_act2_classical_families.mp4",
+      "start_sec": 73.1333,
+      "duration_sec": 54.5,
+      "n_frames": 1635,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "CLASSICAL_30_15",
+          "local_start": 0.0,
+          "local_end": 32.02,
+          "speech_start": 0.8,
+          "speech_end": 29.42
+        },
+        {
+          "action": "ISOSCELES_45_45_90",
+          "local_start": 32.02,
+          "local_end": 54.5,
+          "speech_start": 32.02,
+          "speech_end": 50.51
+        }
+      ]
+    },
+    {
+      "id": "act3_radical_families",
+      "mp4": "act_03_act3_radical_families.mp4",
+      "start_sec": 127.6333,
+      "duration_sec": 88.8667,
+      "n_frames": 2666,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "EISENSTEIN_3_4_7",
+          "local_start": 0.0,
+          "local_end": 26.56,
+          "speech_start": 0.8,
+          "speech_end": 24.16
+        },
+        {
+          "action": "BRONZE_SQRT13_FAMILY",
+          "local_start": 26.56,
+          "local_end": 56.48,
+          "speech_start": 26.56,
+          "speech_end": 53.68
+        },
+        {
+          "action": "TWISTED_HEX_CUBE_DIAG",
+          "local_start": 56.48,
+          "local_end": 88.867,
+          "speech_start": 56.48,
+          "speech_end": 84.48
+        }
+      ]
+    },
+    {
+      "id": "act4_golden_pentagonal",
+      "mp4": "act_04_act4_golden_pentagonal.mp4",
+      "start_sec": 216.5,
+      "duration_sec": 56.4,
+      "n_frames": 1692,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 1.6,
+      "cues": [
+        {
+          "action": "GOLDEN_CONSTRUCTOR",
+          "local_start": 0.0,
+          "local_end": 29.05,
+          "speech_start": 0.8,
+          "speech_end": 26.25
+        },
+        {
+          "action": "PENTAGON_HALF",
+          "local_start": 29.05,
+          "local_end": 56.4,
+          "speech_start": 29.05,
+          "speech_end": 51.8
+        }
+      ]
+    },
+    {
+      "id": "act5_exact_zero_absences",
+      "mp4": "act_05_act5_exact_zero_absences.mp4",
+      "start_sec": 272.9,
+      "duration_sec": 66.7667,
+      "n_frames": 2003,
+      "lead_in_sec": 0.8,
+      "tail_pad_sec": 3.5,
+      "cues": [
+        {
+          "action": "PYTHAGOREAN_WALL_ZERO",
+          "local_start": 0.0,
+          "local_end": 30.67,
+          "speech_start": 0.8,
+          "speech_end": 27.47
+        },
+        {
+          "action": "KEPLER_17GON_ZERO",
+          "local_start": 30.67,
+          "local_end": 66.767,
+          "speech_start": 30.67,
+          "speech_end": 59.46
+        }
+      ]
+    }
+  ]
+}

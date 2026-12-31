@@ -1630,6 +1630,137 @@ def concat_acts_and_mux_audio(
     tmp_mp4.replace(out_mp4)
 
 
+WEBSITE_URL = "https://geometor.github.io/levels/"
+OBSERVATIONS_URL = "https://geometor.github.io/levels/observations/"
+GITHUB_URL = "https://github.com/geometor/levels"
+ISSUES_URL = "https://github.com/geometor/levels/issues"
+GEOMETOR_URL = "https://geometor.com"
+
+EPISODE_OBSERVATION_LINKS: dict[int, list[tuple[str, str]]] = {
+    1: [
+        (
+            "01. Combinatorial Explosion & Oort-Cloud Reach",
+            f"{OBSERVATIONS_URL}01-combinatorial-explosion-and-oort-reach/",
+        ),
+        (
+            "08. 202-Circle Rosette Law & Coaxial Skeleton",
+            f"{OBSERVATIONS_URL}08-rosette-law-and-coaxial-skeleton/",
+        ),
+    ],
+    2: [
+        (
+            "02. Golden Galaxy & Derivative Sieve",
+            f"{OBSERVATIONS_URL}02-golden-galaxy-and-derivative-sieve/",
+        ),
+        (
+            "03. √5-Free First-Birth Theorem (LLL = 0)",
+            f"{OBSERVATIONS_URL}03-sqrt5-free-first-birth-theorem/",
+        ),
+    ],
+    3: [
+        (
+            "04. Monotonic Ladders & Twin k = 14 Wings",
+            f"{OBSERVATIONS_URL}04-monotonic-ladders-and-lucas-29-wings/",
+        ),
+        (
+            "05. Universal 13.655° Rooflines & Aerial Nodes",
+            f"{OBSERVATIONS_URL}05-universal-rooflines-and-aerial-nodes/",
+        ),
+    ],
+    4: [
+        (
+            "06. Regular Polygons & Circumscribed One-Level Lag",
+            f"{OBSERVATIONS_URL}06-regular-polygons-and-circumscribed-lag/",
+        ),
+    ],
+    5: [
+        (
+            "07. Exact Flower of Life Reach (17/19 & 16/19)",
+            f"{OBSERVATIONS_URL}07-flower-of-life-reach/",
+        ),
+        (
+            "08. 202-Circle Rosette Law & Coaxial Skeleton",
+            f"{OBSERVATIONS_URL}08-rosette-law-and-coaxial-skeleton/",
+        ),
+        (
+            "09. Tangency Webs & Descartes K4 Quads",
+            f"{OBSERVATIONS_URL}09-tangency-webs-and-descartes-quads/",
+        ),
+    ],
+    6: [
+        (
+            "10. Algebraic Prime Zoo & Compass-Only Theorem",
+            f"{OBSERVATIONS_URL}10-algebraic-prime-zoo-and-compass-theorem/",
+        ),
+    ],
+    7: [
+        (
+            "11. Rational Spread Triads & Classic Zero Wall",
+            f"{OBSERVATIONS_URL}11-rational-spread-triads-and-zero-wall/",
+        ),
+    ],
+    8: [
+        (
+            "12. Twisted Golden Star, Polar Duality & Living Form",
+            f"{OBSERVATIONS_URL}12-twisted-golden-star-and-polar-duality/",
+        ),
+    ],
+    9: [
+        (
+            "01. Combinatorial Explosion & Oort-Cloud Reach",
+            f"{OBSERVATIONS_URL}01-combinatorial-explosion-and-oort-reach/",
+        ),
+        (
+            "02. Golden Galaxy & Derivative Sieve",
+            f"{OBSERVATIONS_URL}02-golden-galaxy-and-derivative-sieve/",
+        ),
+        (
+            "04. Monotonic Ladders & Twin k = 14 Wings",
+            f"{OBSERVATIONS_URL}04-monotonic-ladders-and-lucas-29-wings/",
+        ),
+    ],
+}
+
+
+def build_episode_youtube_description(
+    ep_num: int,
+    description_intro: str,
+    chapters: list[str],
+    playlist_id: str = "PLfJeqyhODE3s",
+) -> str:
+    """Build a canonical YouTube description with catalog and GitHub links.
+
+    Args:
+        ep_num: One-indexed series episode number (1..9).
+        description_intro: Opening summary paragraph for the episode.
+        chapters: Formatted ``MM:SS Title`` chapter lines.
+        playlist_id: Target YouTube playlist ID.
+
+    Returns:
+        Full YouTube video description string.
+    """
+    obs_lines = [
+        f"• {label}: {url}" for label, url in EPISODE_OBSERVATION_LINKS.get(ep_num, [])
+    ]
+    sections = [
+        description_intro.strip(),
+        (
+            f"GEOMETOR Levels — Master Series (Episode {ep_num} of 9)\n"
+            f"• Playlist: https://www.youtube.com/playlist?list={playlist_id}\n"
+            f"• Website: {WEBSITE_URL}\n"
+            f"• Observations Catalog: {OBSERVATIONS_URL}\n"
+            f"• Source & Open Research (GitHub): {GITHUB_URL}\n"
+            f"• Discuss & Contribute: {ISSUES_URL}"
+        ),
+    ]
+    if obs_lines:
+        sections.append("Companion Data Records:\n" + "\n".join(obs_lines))
+    if chapters:
+        sections.append("Chapters:\n" + "\n".join(chapters))
+    sections.append(GEOMETOR_URL)
+    return "\n\n".join(sections)
+
+
 def promote_series_package(
     ep_dir: Path,
     slug: str,
@@ -1642,7 +1773,7 @@ def promote_series_package(
     tl: dict[str, object],
     *,
     playlist_id: str = "PLfJeqyhODE3s",
-    privacy: str = "unlisted",
+    privacy: str | None = None,
 ) -> Path:
     """Write ``<slug>_thumb.png`` (< 2 MiB) and update ``youtube.json`` in-place."""
     tw, th = 1280, 720
@@ -1654,9 +1785,12 @@ def promote_series_package(
     if thumb_png.stat().st_size >= 2 * 1024 * 1024:
         thumb_rgb.save(thumb_png, optimize=True, compress_level=9)
     if thumb_png.stat().st_size >= 2 * 1024 * 1024:
-        thumb_rgb.quantize(colors=256).convert("RGB").save(
-            thumb_png, optimize=True, compress_level=9
-        )
+        for n_col in (256, 128, 64):
+            thumb_rgb.quantize(colors=n_col, method=Image.Quantize.MEDIANCUT).save(
+                thumb_png, optimize=True, compress_level=9
+            )
+            if thumb_png.stat().st_size < 2 * 1024 * 1024:
+                break
     if thumb_png.stat().st_size >= 2 * 1024 * 1024:
         raise RuntimeError(f"Thumbnail exceeds 2 MiB: {thumb_png.stat().st_size} bytes")
 
@@ -1671,7 +1805,7 @@ def promote_series_package(
     yt["title"] = title
     yt["channel"] = "@geometor"
     yt["categoryId"] = "27"
-    yt["privacyStatus"] = privacy
+    yt["privacyStatus"] = privacy if privacy is not None else yt.get("privacyStatus", "public")
     yt["episode"] = ep_num
     yt["video_file"] = f"{slug}_1440p.mp4"
     yt["thumbnail_file"] = thumb_png.name
@@ -1685,11 +1819,11 @@ def promote_series_package(
     yt["fps"] = 30
     yt["chapters"] = chapters
     yt["tags"] = tags
-    yt["description"] = (
-        f"{description_intro}\n\n"
-        f"GEOMETOR Levels — Master Series (Episode {ep_num} of 9)\n"
-        f"• Playlist: https://www.youtube.com/playlist?list={playlist_id}\n\n"
-        "Chapters:\n" + "\n".join(chapters) + "\n\nhttps://geometor.com"
+    yt["description"] = build_episode_youtube_description(
+        ep_num=ep_num,
+        description_intro=description_intro,
+        chapters=chapters,
+        playlist_id=playlist_id,
     )
     yt["playlist_id"] = playlist_id
     yt["status"] = "master_ready"

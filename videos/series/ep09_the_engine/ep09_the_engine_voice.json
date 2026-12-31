@@ -1,0 +1,158 @@
+{
+  "voice_id": "voice_xdhacg1pn1cq",
+  "audio_wav": "/home/phi/PROJECTS/geometor/levels/videos/series/ep09_the_engine/ep09_the_engine_voice.wav",
+  "total_duration_sec": 258.73,
+  "segments": [
+    {
+      "index": 0,
+      "bell": null,
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Every crossing along a single line can be tested in exact arithmetic \u2014 one by one, without guessing. At Level two, the entire construction still fits in one breath. Fifteen pairs of points produce ten lines and sixteen circles \u2014 twenty-six curves, two hundred three points, solved directly in under two seconds. One step further, the floor drops out. Two hundred three points form twenty thousand five hundred three pairs and fifty thousand two hundred eighty-one curves. Together they create over two point three seven billion intersection slots. Materializing every nested radical by brute force would take roughly eight thousand one hundred eighty processor hours and two terabytes of disk.",
+      "start_sec": 0.0,
+      "end_sec": 55.05,
+      "duration_sec": 55.05,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Every crossing along a single line can be tested in exact arithmetic \u2014 one by one, without guessing.",
+          "start_sec": 0.0,
+          "end_sec": 9.3,
+          "duration_sec": 9.3
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At Level two, the entire construction still fits in one breath. Fifteen pairs of points produce ten lines and sixteen circles \u2014 twenty-six curves, two hundred three points, solved directly in under two seconds.",
+          "start_sec": 9.3,
+          "end_sec": 27.05,
+          "duration_sec": 17.75
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "One step further, the floor drops out. Two hundred three points form twenty thousand five hundred three pairs and fifty thousand two hundred eighty-one curves. Together they create over two point three seven billion intersection slots. Materializing every nested radical by brute force would take roughly eight thousand one hundred eighty processor hours and two terabytes of disk.",
+          "start_sec": 27.05,
+          "end_sec": 55.05,
+          "duration_sec": 28.0
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "The first shortcut is geometry itself. Because seeds A and B sit symmetrically across the origin, every curve carries mirror twins across the horizontal and vertical axes. Here is one real Level-three line with all three of its reflections. Solving one representative automatically certifies the other three. Across the whole plane, seventeen thousand five hundred sixty-two lines fold down to just four thousand four hundred forty-nine unique orbits \u2014 nearly four times less work before a single crossing is tested.",
+      "start_sec": 55.05,
+      "end_sec": 95.39,
+      "duration_sec": 40.34,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "The first shortcut is geometry itself. Because seeds A and B sit symmetrically across the origin, every curve carries mirror twins across the horizontal and vertical axes. Here is one real Level-three line with all three of its reflections.",
+          "start_sec": 55.05,
+          "end_sec": 74.51,
+          "duration_sec": 19.46
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Solving one representative automatically certifies the other three. Across the whole plane, seventeen thousand five hundred sixty-two lines fold down to just four thousand four hundred forty-nine unique orbits \u2014 nearly four times less work before a single crossing is tested.",
+          "start_sec": 74.51,
+          "end_sec": 95.39,
+          "duration_sec": 20.88
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "bell": "bell:construction",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "The second shortcut collapses two dimensions into one. Fix a single horizontal Level-three line \u2014 here at root three over two phi \u2014 and sweep every other curve across it. Instead of building a giant tangled web of symbolic points in the plane, sixty-seven thousand nine hundred one crossings sort along one coordinate axis. On this line alone, a single sweep uncovers one hundred thirty-nine thousand eight hundred fourteen golden sections.",
+      "start_sec": 95.39,
+      "end_sec": 133.25,
+      "duration_sec": 37.86,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "The second shortcut collapses two dimensions into one. Fix a single horizontal Level-three line \u2014 here at root three over two phi \u2014 and sweep every other curve across it.",
+          "start_sec": 95.39,
+          "end_sec": 111.09,
+          "duration_sec": 15.7
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Instead of building a giant tangled web of symbolic points in the plane, sixty-seven thousand nine hundred one crossings sort along one coordinate axis. On this line alone, a single sweep uncovers one hundred thirty-nine thousand eight hundred fourteen golden sections.",
+          "start_sec": 111.09,
+          "end_sec": 133.25,
+          "duration_sec": 22.16
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "bell": "bell:proposition",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "Every candidate follows a strict three-stage ladder. Watch one real golden triple born where two circles and a line meet our carrier axis. A fast floating-point sweep flags the spacing, then a sixty-digit check narrows the ratio to ten decimal places and far beyond. Only then does an exact symbolic zero test inspect the nested radicals themselves. Here the difference cancels identically to zero. Across the entire search \u2014 forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections \u2014 zero false positives survived, in two hundred forty point seven processor hours.",
+      "start_sec": 133.25,
+      "end_sec": 183.56,
+      "duration_sec": 50.31,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Every candidate follows a strict three-stage ladder. Watch one real golden triple born where two circles and a line meet our carrier axis. A fast floating-point sweep flags the spacing, then a sixty-digit check narrows the ratio to ten decimal places and far beyond.",
+          "start_sec": 133.25,
+          "end_sec": 155.16,
+          "duration_sec": 21.91
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Only then does an exact symbolic zero test inspect the nested radicals themselves. Here the difference cancels identically to zero. Across the entire search \u2014 forty-six million five hundred thirty-four thousand nine hundred sixty-eight certified golden sections \u2014 zero false positives survived, in two hundred forty point seven processor hours.",
+          "start_sec": 155.16,
+          "end_sec": 183.56,
+          "duration_sec": 28.4
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "bell": "bell:insight",
+      "style": "natural, calm, clear, and unhurried",
+      "text": "We never needed to store those two terabytes of formulas. Each golden point reduces to a compact parent recipe: two parent curves and which branch of their crossing to take. Ten point seven million unique golden points compress into one hundred forty-eight megabytes \u2014 thirteen thousand five hundred times smaller \u2014 and rebuild back to their exact parents on demand. Pull back from the Level-three circle boundary at thirteen point five units. Far outside every compass arc, nearly parallel lines keep crossing across an immense outer cloud of over one point one eight million intersections. At the farthest corners \u2014 thirty point three six million units from the origin \u2014 four stars mark the edge of Level three. Take one more step to Level four, and the numbers leap to roughly ten to the eighteenth crossings, with circles wider than ninety-one million units. The engine opened Level three. Its geometry still holds uncharted worlds.",
+      "start_sec": 183.56,
+      "end_sec": 258.73,
+      "duration_sec": 75.17,
+      "subsegments": [
+        {
+          "index": 0,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "We never needed to store those two terabytes of formulas. Each golden point reduces to a compact parent recipe: two parent curves and which branch of their crossing to take. Ten point seven million unique golden points compress into one hundred forty-eight megabytes \u2014 thirteen thousand five hundred times smaller \u2014 and rebuild back to their exact parents on demand.",
+          "start_sec": 183.56,
+          "end_sec": 212.01,
+          "duration_sec": 28.45
+        },
+        {
+          "index": 1,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "Pull back from the Level-three circle boundary at thirteen point five units. Far outside every compass arc, nearly parallel lines keep crossing across an immense outer cloud of over one point one eight million intersections.",
+          "start_sec": 212.01,
+          "end_sec": 230.18,
+          "duration_sec": 18.17
+        },
+        {
+          "index": 2,
+          "voice_id": "voice_xdhacg1pn1cq",
+          "text": "At the farthest corners \u2014 thirty point three six million units from the origin \u2014 four stars mark the edge of Level three. Take one more step to Level four, and the numbers leap to roughly ten to the eighteenth crossings, with circles wider than ninety-one million units. The engine opened Level three. Its geometry still holds uncharted worlds.",
+          "start_sec": 230.18,
+          "end_sec": 258.73,
+          "duration_sec": 28.55
+        }
+      ]
+    }
+  ]
+}

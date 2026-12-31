@@ -435,7 +435,8 @@ if [ -d "{REMOTE_GV_ROOT}/_shared/l3_fabric_json" ]; then
   done
 fi
 for cnpz in cache_golden_points.npz cache_polar_dual.npz \\
-            cache_l3_strata_masks.npz cache_l3_oort_cloud.npz; do
+            cache_l3_strata_masks.npz cache_l3_oort_cloud.npz \\
+            cache_point_cloud_2560x1440.npz cache_point_cloud_1280x720.npz; do
   if [ -f "{REMOTE_GV_ROOT}/_shared/$cnpz" ]; then
     ln -sfn "{REMOTE_GV_ROOT}/_shared/$cnpz" \\
       "{REMOTE_WORK}/geometor/levels/videos/series/common/$cnpz"
@@ -668,6 +669,7 @@ def cmd_render(args: argparse.Namespace) -> None:
             common_remote,
             [
                 "--include=*.py",
+                "--include=*.c",
                 "--include=.mathjax_cache/",
                 "--include=.mathjax_cache/*.png",
                 "--exclude=*",
@@ -682,6 +684,7 @@ def cmd_render(args: argparse.Namespace) -> None:
                 "--exclude=*.mp4",
                 "--exclude=*.tmp.mp4",
                 "--exclude=*.png",
+                "--exclude=*.jpg",
                 "--exclude=*.wav",
                 *([] if args.sync_audio else ["--exclude=*.m4a"]),
                 "--exclude=segments/*.mp4",
@@ -1256,11 +1259,13 @@ def cmd_youtube_upload(args: argparse.Namespace) -> None:
     ep_remote = f"{REMOTE_WORK}/geometor/levels/videos/series/{ep_slug}"
     yt_json_path = ep_local / "youtube.json"
 
-    # Pull fresh youtube.json + thumbnail (<2 MB) from pod only when not overriding --pkg-dir
+    # Pull fresh youtube.json + thumbnail (<2 MB) from pod only when missing locally
     if args.pkg_dir is None:
         for fname in ("youtube.json", f"{ep_slug}_thumb.png"):
             rem_f = f"{ep_remote}/{fname}"
             loc_f = ep_local / fname
+            if loc_f.is_file():
+                continue
             exists = _ssh_exec(
                 host, port, key, f"test -f {shlex.quote(rem_f)} && echo YES || echo NO"
             ).strip()
@@ -1380,6 +1385,7 @@ def cmd_youtube_upload(args: argparse.Namespace) -> None:
         archived["superseded_at"] = now_iso
         prev_list.append(archived)
     meta["version"] = new_version
+    meta["privacyStatus"] = privacy
     uploads[key_name] = {
         "version": new_version,
         "video_id": vid,
