@@ -1,0 +1,568 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>03. The \(\sqrt{5}\)-Free First-Birth Theorem — Observations • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/levels/observations/03-sqrt5-free-first-birth-theorem/" />
+  <meta name="description" content="Exclude the 26 Level 2 points that already contain √5 and every single LLL golden section vanishes (LLL = 0) — leaving exactly 576,830 pure circle-born first births (CCC 281,424 · LCC 183,480 ·…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="03. The \(\sqrt{5}\)-Free First-Birth Theorem — Observations • GEOMETOR" />
+  <meta property="og:description" content="Exclude the 26 Level 2 points that already contain √5 and every single LLL golden section vanishes (LLL = 0) — leaving exactly 576,830 pure circle-born first births (CCC 281,424 · LCC 183,480 ·…" />
+  <meta property="og:url" content="https://geometor.github.io/levels/observations/03-sqrt5-free-first-birth-theorem/" />
+  <meta property="og:image" content="https://geometor.github.io/levels/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Levels — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="03. The \(\sqrt{5}\)-Free First-Birth Theorem — Observations • GEOMETOR" />
+  <meta name="twitter:description" content="Exclude the 26 Level 2 points that already contain √5 and every single LLL golden section vanishes (LLL = 0) — leaving exactly 576,830 pure circle-born first births (CCC 281,424 · LCC 183,480 ·…" />
+  <meta name="twitter:image" content="https://geometor.github.io/levels/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Levels — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=13d04dd5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/svg_switcher.css?v=2cceab35" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR levels"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">levels</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../levels/index.html"  >Levels</a>
+        </li>
+        <li>
+          <a href="../../round-robin/index.html"  >Round Robin</a>
+        </li>
+        <li>
+          <a href="../../approaches/index.html"  >Approaches</a>
+        </li>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Observations</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="observations/03-sqrt5-free-first-birth-theorem/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Observations</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">03. The \sqrt{5}-Free First-Birth Theorem</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../02-golden-galaxy-and-derivative-sieve/index.html" title="02. The Golden Galaxy &amp; Derivative Sieve">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../04-monotonic-ladders-and-lucas-29-wings/index.html" title="04. Monotonic Ladders &amp; Twin \(k = 14\) Wings"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="the-sqrt-5-free-first-birth-theorem">
+        <h1>03. The <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>-Free First-Birth Theorem<a class="headerlink" href="#the-sqrt-5-free-first-birth-theorem" title="Link to this heading">¶</a></h1>
+        <div class="lead docutils container">
+        <p>Remove the <strong>26</strong> Level 2 points that already carry <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>, and <strong>zero</strong> three-line golden sections remain anywhere in Level 3 (<strong>``LLL = 0``</strong>). Every brand-new birth of the golden ratio requires at least one circle.</p>
+        </div>
+        </section>
+        <section class="level-1" id="observation-level-progression">
+        <h1>Observation &amp; Level Progression<a class="headerlink" href="#observation-level-progression" title="Link to this heading">¶</a></h1>
+        <ul class="simple">
+        <li><p><strong>Level 2:</strong> Contains <strong>26</strong> points whose exact coordinates already include <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> (for example, the golden-section cuts produced when Level 1/2 circles slice the Eisenstein grid). The <strong>10</strong> Level 2 lines alone yield <strong>0</strong> <code class="docutils literal notranslate"><span class="pre">LLL</span></code> golden sections.</p></li>
+        <li><p><strong>Level 3 (Full Set):</strong> Contains <strong>30,819,408</strong> <code class="docutils literal notranslate"><span class="pre">LLL</span></code> golden sections alongside <strong>15,715,560</strong> sections involving at least one circle.</p></li>
+        <li><p><strong>Level 3 (:math:`sqrt{5}`-Free Subset):</strong> Keeping only the <strong>12,974</strong> lines and <strong>24,033</strong> circles whose defining Level 2 endpoints contain <strong>no :math:`sqrt{5}`</strong> collapses <code class="docutils literal notranslate"><span class="pre">LLL</span></code> from <strong>30.8 million</strong> straight to <strong>0</strong>, isolating <strong>576,830</strong> genuine first births across <strong>30,552</strong> unique similarity blueprints.</p></li>
+        </ul>
+        </section>
+        <section class="level-1" id="analysis-method-discovery-pipeline">
+        <h1>Analysis Method &amp; Discovery Pipeline<a class="headerlink" href="#analysis-method-discovery-pipeline" title="Link to this heading">¶</a></h1>
+        <p><code class="docutils literal notranslate"><span class="pre">demos/analyze_l3_derivative_sieve.py</span></code> executes an exact algebraic quarantine over all <strong>46,534,968</strong> cached golden sections:</p>
+        <ol class="arabic simple">
+        <li><p>Parse the exact SymPy expression of every Level 2 point (<code class="docutils literal notranslate"><span class="pre">build_level(2)</span></code>) and flag the <strong>26</strong> points whose radical expression contains <code class="docutils literal notranslate"><span class="pre">sqrt(5)</span></code>.</p></li>
+        <li><p>Mask out every Level 3 line and circle that uses <em>any</em> flagged <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> point as either defining endpoint, retaining <strong>12,974</strong> lines and <strong>24,033</strong> circles.</p></li>
+        <li><p>Re-tally all golden sections whose <strong>carrier line and all 3 cutting curves</strong> lie completely inside the <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>-free mask.</p></li>
+        <li><p>Group surviving sections by exact normalized similarity blueprint (unordered cutting-type signature and ratio geometry) and re-verify iconic representatives (<code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">0</span></code>, <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">32</span></code>, <code class="docutils literal notranslate"><span class="pre">orbit</span> <span class="pre">125</span></code>) with SymPy <code class="docutils literal notranslate"><span class="pre">zero_test</span></code>.</p></li>
+        </ol>
+        </section>
+        <section class="level-1" id="mathematical-derivation-exact-proof">
+        <h1>Mathematical Derivation &amp; Exact Proof<a class="headerlink" href="#mathematical-derivation-exact-proof" title="Link to this heading">¶</a></h1>
+        <p>The absence of <code class="docutils literal notranslate"><span class="pre">LLL</span></code> golden sections in the <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>-free universe is a direct consequence of Galois field closure:</p>
+        <ul class="simple">
+        <li><p>Every unflagged Level 2 point lies in a biquadratic / multiquadratic subfield <span class="math notranslate nohighlight">\(K \subset \mathbb{R}\)</span> generated strictly by <span class="math notranslate nohighlight">\(\{\sqrt{2}, \sqrt{3}, \sqrt{7}, \sqrt{11}, \sqrt{13}\}\)</span> — which does <strong>not</strong> contain <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>.</p></li>
+        <li><p><strong>Straightedge operations are field-closed:</strong> joining two points in <span class="math notranslate nohighlight">\(K\)</span> gives a line with coefficients in <span class="math notranslate nohighlight">\(K\)</span>, and intersecting two lines with coefficients in <span class="math notranslate nohighlight">\(K\)</span> yields a point strictly inside <span class="math notranslate nohighlight">\(K\)</span>.</p></li>
+        <li><p>Therefore, for any three collinear intersections <span class="math notranslate nohighlight">\(P, Q, R\)</span> born strictly from three <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>-free lines, the length ratio <span class="math notranslate nohighlight">\(PQ/QR\)</span> lies in <span class="math notranslate nohighlight">\(K\)</span>. Since <span class="math notranslate nohighlight">\(\phi = (1+\sqrt{5})/2 \notin K\)</span>, <strong>``PQ / QR = φ`` is algebraically impossible</strong>:</p></li>
+        </ul>
+        <div class="math notranslate nohighlight">
+        \[\text{LLL}_{\sqrt{5}\text{-free}} = 0 \qquad \text{(exact field-theoretic obstruction).}\]</div>
+        <p>Only a <strong>circle intersection</strong> introduces a new quadratic discriminant <span class="math notranslate nohighlight">\(\Delta = 5k^2\)</span> (solving a quadratic equation over <span class="math notranslate nohighlight">\(K\)</span>), allowing <span class="math notranslate nohighlight">\(\sqrt{5}\)</span> and the golden ratio <span class="math notranslate nohighlight">\(\phi\)</span> to be born <em>de novo</em>.</p>
+        </section>
+        <section class="level-1" id="verified-data-breakdown-representative-births">
+        <h1>Verified Data Breakdown &amp; Representative Births<a class="headerlink" href="#verified-data-breakdown-representative-births" title="Link to this heading">¶</a></h1>
+        <p><strong>Exact :math:`sqrt{5}`-Free First-Birth Census (``l3_derivative_sieve_summary.json``):</strong></p>
+        <div class="table-wrap docutils container">
+        <table class="docutils align-default" id="id1">
+        <caption><span class="caption-text">First Births of <span class="math notranslate nohighlight">\(\phi\)</span> Outside <span class="math notranslate nohighlight">\(\sqrt{5}\)</span>-Bearing Generators</span><a class="headerlink" href="#id1" title="Link to this table">¶</a></caption>
+        <colgroup>
+        <col style="width: 28.0%" />
+        <col style="width: 24.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 26.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Cutting Type</p></th>
+        <th class="head"><p>Expanded Sections</p></th>
+        <th class="head"><p>Unique Orbits</p></th>
+        <th class="head"><p>Minimum Circles Used</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">CCC</span></code> (3 circles)</p></td>
+        <td><p><strong>281,424</strong></p></td>
+        <td><p>74,099</p></td>
+        <td><p>3 (pure compass)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">LCC</span></code> (1 line, 2 circles)</p></td>
+        <td><p><strong>183,480</strong></p></td>
+        <td><p>49,413</p></td>
+        <td><p>2</p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">LLC</span></code> (2 lines, 1 circle)</p></td>
+        <td><p><strong>111,926</strong></p></td>
+        <td><p>31,067</p></td>
+        <td><p>1</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">LLL</span></code> (3 lines)</p></td>
+        <td><p><strong>0</strong></p></td>
+        <td><p><strong>0</strong></p></td>
+        <td><p><strong>0 (algebraically forbidden)</strong></p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Total First Births</strong></p></td>
+        <td><p><strong>576,830</strong></p></td>
+        <td><p><strong>154,579</strong></p></td>
+        <td><p><strong>30,552 similarity classes</strong></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <p><strong>Three SymPy-Verified Landmark Examples:</strong></p>
+        <ol class="arabic simple">
+        <li><p><strong>Pure Compass First Birth (``CCC``, ``orbit 0 / L0``):</strong> Cutters <code class="docutils literal notranslate"><span class="pre">C24670</span> <span class="pre">·</span> <span class="pre">C1114</span> <span class="pre">·</span> <span class="pre">C1114</span></code> along the <span class="math notranslate nohighlight">\(x\)</span>-axis at <span class="math notranslate nohighlight">\((-10.714080, -6.578116, +0.114014)\)</span> — <code class="docutils literal notranslate"><span class="pre">zero_test</span></code> exact pass.</p></li>
+        <li><p><strong>Same-Circle Internal Chord Cut (``LCC``, ``orbit 32 / L59``):</strong> Cutters <code class="docutils literal notranslate"><span class="pre">C12</span> <span class="pre">·</span> <span class="pre">L13444</span> <span class="pre">·</span> <span class="pre">C12</span></code> (one of <strong>17,674</strong> internal <code class="docutils literal notranslate"><span class="pre">0–2</span></code> chord cuts across <strong>325</strong> classes, vs. <strong>238,764</strong> external <code class="docutils literal notranslate"><span class="pre">0–1</span> <span class="pre">/</span> <span class="pre">1–2</span></code> cuts).</p></li>
+        <li><p><strong>All Three Cutters Inside L1/L2 (``LCC``, ``orbit 125 / L366``):</strong> Cutters <code class="docutils literal notranslate"><span class="pre">L0</span> <span class="pre">·</span> <span class="pre">C4</span> <span class="pre">·</span> <span class="pre">C4</span></code> (one of <strong>3,974</strong> L1/L2-only births across <strong>38</strong> similarity classes).</p></li>
+        </ol>
+        </section>
+        <section class="level-1" id="open-questions-further-research">
+        <h1>Open Questions &amp; Further Research<a class="headerlink" href="#open-questions-further-research" title="Link to this heading">¶</a></h1>
+        <ol class="arabic simple">
+        <li><p><strong>Catalog All 38 L1/L2-Only Blueprints:</strong> Publish complete minimal compass-and-straightedge diagrams for every one of the <strong>38</strong> similarity classes whose three cutters already exist at Level 2.</p></li>
+        <li><p><strong>Smallest Compass Radius Ratio for ``CCC`` Birth:</strong> Identify the simplest-integer-radius pair of circles inside the <strong>74,099</strong> <code class="docutils literal notranslate"><span class="pre">CCC</span></code> birth orbits (beyond <code class="docutils literal notranslate"><span class="pre">C24670</span> <span class="pre">·</span> <span class="pre">C1114</span> <span class="pre">·</span> <span class="pre">C1114</span></code>).</p></li>
+        <li><p><strong>Companion Episode:</strong> <a class="reference external" href="https://www.youtube.com/playlist?list=PLfJeqyhODE3s">Episode 2 — The Golden Galaxy</a> · <a class="reference internal" href="../02-golden-galaxy-and-derivative-sieve/index.html"><span class="doc">02. The Golden Galaxy &amp; Derivative Sieve</span></a>.</p></li>
+        </ol>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+
+        <div class="meta">
+          <span class="date">26.364</span>
+          <span class="author">phi ARCHITECT</span>
+          <span class="category">
+            <a href="../../categories/observation.html">observation</a>
+            <a href="../../categories/level-3.html">level-3</a>
+            <a href="../../categories/golden-ratio.html">golden-ratio</a>
+            <a href="../../categories/proof.html">proof</a>
+          </span>
+          <span class="tags">
+            <a href="../../tags/first-births.html">first-births</a>
+            <a href="../../tags/lll-zero.html">lll-zero</a>
+            <a href="../../tags/sqrt5.html">sqrt5</a>
+            <a href="../../tags/compass.html">compass</a>
+            <a href="../../tags/similarity-classes.html">similarity-classes</a>
+          </span>
+        </div>
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../02-golden-galaxy-and-derivative-sieve/index.html" title="02. The Golden Galaxy &amp; Derivative Sieve">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Observations</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../04-monotonic-ladders-and-lucas-29-wings/index.html" title="04. Monotonic Ladders &amp; Twin \(k = 14\) Wings"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Observations</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.364-020000/index.html">Level 3 Observations Catalog (12 Records), 1.747B-Slot OpenMP C99 Census & Open Research Agenda</a></li>
+        <li><a href="../../log/26.364-010000/index.html">Methodology Log — Hunting Regular Polygons (L0–L3) & Discovery of the Circumscribed One-Level Lag</a></li>
+        <li><a href="../../log/26.363-080000/index.html">Fabric Exploration VIII — Orthogonal Axis-Centered & 66 Axis-Tangent Circles</a></li>
+        <li><a href="../../log/26.363-070000/index.html">Fabric Exploration VII — Soddy Kiss X4 to Seed B & 15,000× Compass Graze</a></li>
+        <li><a href="../../log/26.363-060000/index.html">Fabric Exploration VI — Three-Prime Radical Collisions Along Both Axes</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/13-655-degrees.html">13-655-degrees</a></li>
+        <li><a href="../../tags/15-gon.html">15-gon</a></li>
+        <li><a href="../../tags/15000x.html">15000x</a></li>
+        <li><a href="../../tags/18000x.html">18000x</a></li>
+        <li><a href="../../tags/202-circles.html">202-circles</a></li>
+        <li><a href="../../tags/24-gon.html">24-gon</a></li>
+        <li><a href="../../tags/3d.html">3d</a></li>
+        <li><a href="../../tags/3d-cathedral.html">3d-cathedral</a></li>
+        <li><a href="../../tags/aerial-intersections.html">aerial-intersections</a></li>
+        <li><a href="../../tags/aerial-nodes.html">aerial-nodes</a></li>
+        <li><a href="../../tags/ancestors.html">ancestors</a></li>
+        <li><a href="../../tags/angular-sieve.html">angular-sieve</a></li>
+        <li><a href="../../tags/apollonian.html">apollonian</a></li>
+        <li><a href="../../tags/archimedes-traps.html">archimedes-traps</a></li>
+        <li><a href="../../tags/axis-centered.html">axis-centered</a></li>
+        <li><a href="../../tags/axis-hubs.html">axis-hubs</a></li>
+        <li><a href="../../tags/axis-tangent.html">axis-tangent</a></li>
+        <li><a href="../../tags/boundary-obstruction.html">boundary-obstruction</a></li>
+        <li><a href="../../tags/bounds.html">bounds</a></li>
+        <li><a href="../../tags/bronze-ratio.html">bronze-ratio</a></li>
+        <li><a href="../../tags/c99.html">c99</a></li>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/cathedral-3d.html">cathedral-3d</a></li>
+        <li><a href="../../tags/circles.html">circles</a></li>
+        <li><a href="../../tags/circles-only.html">circles-only</a></li>
+        <li><a href="../../tags/circumscribed-lag.html">circumscribed-lag</a></li>
+        <li><a href="../../tags/coaxial.html">coaxial</a></li>
+        <li><a href="../../tags/coaxial-bundles.html">coaxial-bundles</a></li>
+        <li><a href="../../tags/code.html">code</a></li>
+        <li><a href="../../tags/color-atlas.html">color-atlas</a></li>
+        <li><a href="../../tags/compass.html">compass</a></li>
+        <li><a href="../../tags/compass-graze.html">compass-graze</a></li>
+        <li><a href="../../tags/compass-only.html">compass-only</a></li>
+        <li><a href="../../tags/compass-only-theorem.html">compass-only-theorem</a></li>
+        <li><a href="../../tags/concentric-towers.html">concentric-towers</a></li>
+        <li><a href="../../tags/concurrency.html">concurrency</a></li>
+        <li><a href="../../tags/conic-envelopes.html">conic-envelopes</a></li>
+        <li><a href="../../tags/constructible-polygons.html">constructible-polygons</a></li>
+        <li><a href="../../tags/cross-ratio.html">cross-ratio</a></li>
+        <li><a href="../../tags/crystal-nodes.html">crystal-nodes</a></li>
+        <li><a href="../../tags/decagon.html">decagon</a></li>
+        <li><a href="../../tags/decagons.html">decagons</a></li>
+        <li><a href="../../tags/depth-k.html">depth-k</a></li>
+        <li><a href="../../tags/derivative-sieve.html">derivative-sieve</a></li>
+        <li><a href="../../tags/descartes.html">descartes</a></li>
+        <li><a href="../../tags/dual-flower.html">dual-flower</a></li>
+        <li><a href="../../tags/eisenstein-lattice.html">eisenstein-lattice</a></li>
+        <li><a href="../../tags/ellipses.html">ellipses</a></li>
+        <li><a href="../../tags/emergent-hubs.html">emergent-hubs</a></li>
+        <li><a href="../../tags/envelopes.html">envelopes</a></li>
+        <li><a href="../../tags/equilateral.html">equilateral</a></li>
+        <li><a href="../../tags/exact.html">exact</a></li>
+        <li><a href="../../tags/extremes.html">extremes</a></li>
+        <li><a href="../../tags/fabric.html">fabric</a></li>
+        <li><a href="../../tags/fibonacci.html">fibonacci</a></li>
+        <li><a href="../../tags/field-distribution.html">field-distribution</a></li>
+        <li><a href="../../tags/filtered-sets.html">filtered-sets</a></li>
+        <li><a href="../../tags/first-births.html">first-births</a></li>
+        <li><a href="../../tags/flower-of-life.html">flower-of-life</a></li>
+        <li><a href="../../tags/gauss-17-gon.html">gauss-17-gon</a></li>
+        <li><a href="../../tags/gauss-17gon.html">gauss-17gon</a></li>
+        <li><a href="../../tags/golden-basis.html">golden-basis</a></li>
+        <li><a href="../../tags/golden-points.html">golden-points</a></li>
+        <li><a href="../../tags/golden-sections.html">golden-sections</a></li>
+        <li><a href="../../tags/harmonic-bundles.html">harmonic-bundles</a></li>
+        <li><a href="../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../tags/hdr.html">hdr</a></li>
+        <li><a href="../../tags/heptagon.html">heptagon</a></li>
+        <li><a href="../../tags/hexagonal-lattice.html">hexagonal-lattice</a></li>
+        <li><a href="../../tags/hidden-gems.html">hidden-gems</a></li>
+        <li><a href="../../tags/horn-angles.html">horn-angles</a></li>
+        <li><a href="../../tags/iconic-circles.html">iconic-circles</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/k-14.html">k-14</a></li>
+        <li><a href="../../tags/k13-constellation.html">k13-constellation</a></li>
+        <li><a href="../../tags/k14.html">k14</a></li>
+        <li><a href="../../tags/k15-obstruction.html">k15-obstruction</a></li>
+        <li><a href="../../tags/kepler.html">kepler</a></li>
+        <li><a href="../../tags/kepler-triangle.html">kepler-triangle</a></li>
+        <li><a href="../../tags/kissing-circles.html">kissing-circles</a></li>
+        <li><a href="../../tags/level-1.html">level-1</a></li>
+        <li><a href="../../tags/level-2.html">level-2</a></li>
+        <li><a href="../../tags/level-3.html">level-3</a></li>
+        <li><a href="../../tags/lines-only.html">lines-only</a></li>
+        <li><a href="../../tags/lll-zero.html">lll-zero</a></li>
+        <li><a href="../../tags/lucas-29.html">lucas-29</a></li>
+        <li><a href="../../tags/lucas.html">lucas</a></li>
+        <li><a href="../../tags/lucas-atlas.html">lucas-atlas</a></li>
+        <li><a href="../../tags/making-of.html">making-of</a></li>
+        <li><a href="../../tags/metallic-means.html">metallic-means</a></li>
+        <li><a href="../../tags/microscope.html">microscope</a></li>
+        <li><a href="../../tags/monotonic-ladders.html">monotonic-ladders</a></li>
+        <li><a href="../../tags/musical-ratios.html">musical-ratios</a></li>
+        <li><a href="../../tags/mystery-circles.html">mystery-circles</a></li>
+        <li><a href="../../tags/observations.html">observations</a></li>
+        <li><a href="../../tags/oort-cloud.html">oort-cloud</a></li>
+        <li><a href="../../tags/openmp.html">openmp</a></li>
+        <li><a href="../../tags/orbit-3265.html">orbit-3265</a></li>
+        <li><a href="../../tags/organic-morphology.html">organic-morphology</a></li>
+        <li><a href="../../tags/origin.html">origin</a></li>
+        <li><a href="../../tags/origin-diamond.html">origin-diamond</a></li>
+        <li><a href="../../tags/orions-belt.html">orions-belt</a></li>
+        <li><a href="../../tags/orthogonal-weave.html">orthogonal-weave</a></li>
+        <li><a href="../../tags/orthographic-elevation.html">orthographic-elevation</a></li>
+        <li><a href="../../tags/pappus-chains.html">pappus-chains</a></li>
+        <li><a href="../../tags/pencils.html">pencils</a></li>
+        <li><a href="../../tags/pentadecagon.html">pentadecagon</a></li>
+        <li><a href="../../tags/pentagon.html">pentagon</a></li>
+        <li><a href="../../tags/pentagons.html">pentagons</a></li>
+        <li><a href="../../tags/phi-free.html">phi-free</a></li>
+        <li><a href="../../tags/phi-stacking.html">phi-stacking</a></li>
+        <li><a href="../../tags/point-cloud.html">point-cloud</a></li>
+        <li><a href="../../tags/polar-duality.html">polar-duality</a></li>
+        <li><a href="../../tags/polar-star.html">polar-star</a></li>
+        <li><a href="../../tags/prime-11.html">prime-11</a></li>
+        <li><a href="../../tags/prime-strata.html">prime-strata</a></li>
+        <li><a href="../../tags/prime-triplets.html">prime-triplets</a></li>
+        <li><a href="../../tags/prime-zoo.html">prime-zoo</a></li>
+        <li><a href="../../tags/progressive-ranges.html">progressive-ranges</a></li>
+        <li><a href="../../tags/proportional-spectrum.html">proportional-spectrum</a></li>
+        <li><a href="../../tags/pure-compass.html">pure-compass</a></li>
+        <li><a href="../../tags/pythagorean-triples.html">pythagorean-triples</a></li>
+        <li><a href="../../tags/Q8.html">Q8</a></li>
+        <li><a href="../../tags/qhd.html">qhd</a></li>
+        <li><a href="../../tags/qhd-film.html">qhd-film</a></li>
+        <li><a href="../../tags/qhd-vignette.html">qhd-vignette</a></li>
+        <li><a href="../../tags/radicals.html">radicals</a></li>
+        <li><a href="../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../tags/reach.html">reach</a></li>
+        <li><a href="../../tags/reflected-slopes.html">reflected-slopes</a></li>
+        <li><a href="../../tags/regular-polygons.html">regular-polygons</a></li>
+        <li><a href="../../tags/right-triangles.html">right-triangles</a></li>
+        <li><a href="../../tags/rosette-law.html">rosette-law</a></li>
+        <li><a href="../../tags/runpod.html">runpod</a></li>
+        <li><a href="../../tags/scale-families.html">scale-families</a></li>
+        <li><a href="../../tags/seed-B.html">seed-B</a></li>
+        <li><a href="../../tags/seed-b-graze.html">seed-b-graze</a></li>
+        <li><a href="../../tags/seed-of-life.html">seed-of-life</a></li>
+        <li><a href="../../tags/silver-ratio.html">silver-ratio</a></li>
+        <li><a href="../../tags/similarity-classes.html">similarity-classes</a></li>
+        <li><a href="../../tags/six-lenses.html">six-lenses</a></li>
+        <li><a href="../../tags/soddy.html">soddy</a></li>
+        <li><a href="../../tags/soddy-circles.html">soddy-circles</a></li>
+        <li><a href="../../tags/soddy-kiss.html">soddy-kiss</a></li>
+        <li><a href="../../tags/spatial-hash.html">spatial-hash</a></li>
+        <li><a href="../../tags/spread-stars.html">spread-stars</a></li>
+        <li><a href="../../tags/spreads.html">spreads</a></li>
+        <li><a href="../../tags/sqrt11.html">sqrt11</a></li>
+        <li><a href="../../tags/sqrt17.html">sqrt17</a></li>
+        <li><a href="../../tags/sqrt5.html">sqrt5</a></li>
+        <li><a href="../../tags/sqrt6.html">sqrt6</a></li>
+        <li><a href="../../tags/sqrt7.html">sqrt7</a></li>
+        <li><a href="../../tags/square-free.html">square-free</a></li>
+        <li><a href="../../tags/stained-glass.html">stained-glass</a></li>
+        <li><a href="../../tags/steiner-chains.html">steiner-chains</a></li>
+        <li><a href="../../tags/sympy.html">sympy</a></li>
+        <li><a href="../../tags/tangency-networks.html">tangency-networks</a></li>
+        <li><a href="../../tags/tangent-rooflines.html">tangent-rooflines</a></li>
+        <li><a href="../../tags/thales.html">thales</a></li>
+        <li><a href="../../tags/thales-strips.html">thales-strips</a></li>
+        <li><a href="../../tags/theta-star.html">theta-star</a></li>
+        <li><a href="../../tags/threejs.html">threejs</a></li>
+        <li><a href="../../tags/tier-b-provenance.html">tier-b-provenance</a></li>
+        <li><a href="../../tags/totality.html">totality</a></li>
+        <li><a href="../../tags/trilogy.html">trilogy</a></li>
+        <li><a href="../../tags/twisted-star.html">twisted-star</a></li>
+        <li><a href="../../tags/unit-circle.html">unit-circle</a></li>
+        <li><a href="../../tags/vanishing-apex.html">vanishing-apex</a></li>
+        <li><a href="../../tags/vector-fabric.html">vector-fabric</a></li>
+        <li><a href="../../tags/vesica-spine.html">vesica-spine</a></li>
+        <li><a href="../../tags/video.html">video</a></li>
+        <li><a href="../../tags/webgl.html">webgl</a></li>
+        <li><a href="../../tags/X4.html">X4</a></li>
+        <li><a href="../../tags/youtube.html">youtube</a></li>
+        <li><a href="../../tags/zero-absences.html">zero-absences</a></li>
+        <li><a href="../../tags/zero-blur.html">zero-blur</a></li>
+        <li><a href="../../tags/zero-test.html">zero-test</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/3d.html">3d</a></li>
+        <li><a href="../../categories/3d-geometry.html">3d-geometry</a></li>
+        <li><a href="../../categories/algebra.html">algebra</a></li>
+        <li><a href="../../categories/analysis.html">analysis</a></li>
+        <li><a href="../../categories/catalog.html">catalog</a></li>
+        <li><a href="../../categories/circles.html">circles</a></li>
+        <li><a href="../../categories/combinatorics.html">combinatorics</a></li>
+        <li><a href="../../categories/discovery.html">discovery</a></li>
+        <li><a href="../../categories/duality.html">duality</a></li>
+        <li><a href="../../categories/exploration.html">exploration</a></li>
+        <li><a href="../../categories/geometry.html">geometry</a></li>
+        <li><a href="../../categories/golden-ratio.html">golden-ratio</a></li>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../categories/ladders.html">ladders</a></li>
+        <li><a href="../../categories/lattice.html">lattice</a></li>
+        <li><a href="../../categories/level-2.html">level-2</a></li>
+        <li><a href="../../categories/level-3.html">level-3</a></li>
+        <li><a href="../../categories/lucas.html">lucas</a></li>
+        <li><a href="../../categories/methodology.html">methodology</a></li>
+        <li><a href="../../categories/milestone.html">milestone</a></li>
+        <li><a href="../../categories/number-theory.html">number-theory</a></li>
+        <li><a href="../../categories/observation.html">observation</a></li>
+        <li><a href="../../categories/polygons.html">polygons</a></li>
+        <li><a href="../../categories/primes.html">primes</a></li>
+        <li><a href="../../categories/production.html">production</a></li>
+        <li><a href="../../categories/projective-geometry.html">projective-geometry</a></li>
+        <li><a href="../../categories/proof.html">proof</a></li>
+        <li><a href="../../categories/proportions.html">proportions</a></li>
+        <li><a href="../../categories/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../categories/regular-polygons.html">regular-polygons</a></li>
+        <li><a href="../../categories/symmetry.html">symmetry</a></li>
+        <li><a href="../../categories/tangency.html">tangency</a></li>
+        <li><a href="../../categories/theorem.html">theorem</a></li>
+        <li><a href="../../categories/triangles.html">triangles</a></li>
+        <li><a href="../../categories/visualization.html">visualization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/level.html">level</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/observation.html">observation</a></li>
+        <li><a href="../../types/pair.html">pair</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../demos/index.html"  >Demos</a></li>
+        <li><a href="../../modules/index.html"  >Modules</a></li>
+        <li><a href="https://github.com/geometor/levels" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/levels/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=8fa8b3e9"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/svg_switcher.js?v=116b5b49"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

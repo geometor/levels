@@ -1214,6 +1214,64 @@
         ]
       }
     },
+    "log/26.364-010000/index": {
+      "id": "log/26.364-010000/index",
+      "docname": "log/26.364-010000/index",
+      "type": "log",
+      "title": "Methodology Log — Hunting Regular Polygons (L0–L3) & Discovery of the Circumscribed One-Level Lag",
+      "url": "https://geometor.github.io/levels/log/26.364-010000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "How do you reliably find every regular polygon hiding inside a Euclidean field of 50,281 curves — and distinguish a real geometric absence from an algorithmic blind spot? This log records the exact 3-mode detection pipeline implemented in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/regular_polygons_l0_to_l3_atlas.svg",
+      "image_alt": "Regular polygon awakening matrix L0 to L3",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364-010000",
+        "tags": [
+          "regular-polygons",
+          "spatial-hash",
+          "angular-sieve",
+          "circumscribed-lag",
+          "archimedes-traps"
+        ],
+        "categories": [
+          "methodology",
+          "level-3",
+          "regular-polygons"
+        ]
+      }
+    },
+    "log/26.364-020000/index": {
+      "id": "log/26.364-020000/index",
+      "docname": "log/26.364-020000/index",
+      "type": "log",
+      "title": "Level 3 Observations Catalog (12 Records), 1.747B-Slot OpenMP C99 Census & Open Research Agenda",
+      "url": "https://geometor.github.io/levels/log/26.364-020000/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Consolidated the core empirical findings of Level 3 into a permanent, standalone Sphinx catalog under ../../observations/index — turning scattered lab logs, JSON censuses, and video research notes into 12 self-contained, source-cited…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "Level 3 Observations Catalog (12 Records), 1.747B-Slot OpenMP C99 Census & Open Research Agenda",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364-020000",
+        "tags": [
+          "observations",
+          "catalog",
+          "openmp",
+          "c99",
+          "point-cloud",
+          "youtube"
+        ],
+        "categories": [
+          "milestone",
+          "level-3",
+          "catalog"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -1364,6 +1422,405 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
       "image_alt": "Modules"
+    },
+    "observations/01-combinatorial-explosion-and-oort-reach/index": {
+      "id": "observations/01-combinatorial-explosion-and-oort-reach/index",
+      "docname": "observations/01-combinatorial-explosion-and-oort-reach/index",
+      "type": "observation",
+      "title": "01. Combinatorial Explosion & Oort-Cloud Reach",
+      "url": "https://geometor.github.io/levels/observations/01-combinatorial-explosion-and-oort-reach/",
+      "kicker": "GEOMETOR • levels",
+      "description": "20,503 Level 2 pairs unfold into 50,281 unique curves and 1,746,987,293 raw intersection slots — with all 32,719 circles locked inside radius 13.5 while nearly-parallel line crossings escape past 30,358,813.68 units.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_totality_structures.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_thumb_d2d2844418.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_totality_structures_hero_a5b5950b5a.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
+      "image_alt": "Complete Level 3 structure field of 50,281 curves (17,562 lines and 32,719 circles)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "oort-cloud",
+          "point-cloud",
+          "bounds",
+          "reach",
+          "openmp",
+          "c99"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "combinatorics"
+        ]
+      }
+    },
+    "observations/02-golden-galaxy-and-derivative-sieve/index": {
+      "id": "observations/02-golden-galaxy-and-derivative-sieve/index",
+      "docname": "observations/02-golden-galaxy-and-derivative-sieve/index",
+      "type": "observation",
+      "title": "02. The Golden Galaxy & Derivative Sieve",
+      "url": "https://geometor.github.io/levels/observations/02-golden-galaxy-and-derivative-sieve/",
+      "kicker": "GEOMETOR • levels",
+      "description": "46,534,968 exact SymPy-certified golden sections populate 10,694,683 unique points (0.62% of L3) with zero false positives — and 21.04% peel away as derivative parallel strips and concurrent ray pencils.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_totality_golden_field.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_totality_golden_field_thumb_e92e81bd50.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 480,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_totality_golden_field_hero_17251157b1.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 960,
+      "image_alt": "Level 3 Golden Galaxy of 10,694,683 unique golden points",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "golden-sections",
+          "derivative-sieve",
+          "thales-strips",
+          "pencils",
+          "zero-test"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "golden-ratio"
+        ]
+      }
+    },
+    "observations/03-sqrt5-free-first-birth-theorem/index": {
+      "id": "observations/03-sqrt5-free-first-birth-theorem/index",
+      "docname": "observations/03-sqrt5-free-first-birth-theorem/index",
+      "type": "observation",
+      "title": "03. The \\sqrt{5}-Free First-Birth Theorem",
+      "url": "https://geometor.github.io/levels/observations/03-sqrt5-free-first-birth-theorem/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Exclude the 26 Level 2 points that already contain √5 and every single LLL golden section vanishes (LLL = 0) — leaving exactly 576,830 pure circle-born first births (CCC 281,424 · LCC 183,480 · LLC 111,926).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "03. The \\sqrt{5}-Free First-Birth Theorem",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "first-births",
+          "lll-zero",
+          "sqrt5",
+          "compass",
+          "similarity-classes"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "golden-ratio",
+          "proof"
+        ]
+      }
+    },
+    "observations/04-monotonic-ladders-and-lucas-29-wings/index": {
+      "id": "observations/04-monotonic-ladders-and-lucas-29-wings/index",
+      "docname": "observations/04-monotonic-ladders-and-lucas-29-wings/index",
+      "type": "observation",
+      "title": "04. Monotonic Ladders & Twin k = 14 Wings",
+      "url": "https://geometor.github.io/levels/observations/04-monotonic-ladders-and-lucas-29-wings/",
+      "kicker": "GEOMETOR • levels",
+      "description": "18.64 quadrillion zigzag golden chains collapse into 5,647,366 unbranched monotonic ladders (0 branch vertices), topped by twin k = 14 Lucas-29 wings on orbit 3265 — and a proven k = 15 obstruction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_lucas_fibonacci_atlas.svg",
+      "image_alt": "Lucas and Fibonacci span atlas of Level 3 monotonic golden ladders",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "monotonic-ladders",
+          "lucas-29",
+          "k14",
+          "k15-obstruction",
+          "orbit-3265"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "golden-ratio",
+          "ladders"
+        ]
+      }
+    },
+    "observations/05-universal-rooflines-and-aerial-nodes/index": {
+      "id": "observations/05-universal-rooflines-and-aerial-nodes/index",
+      "docname": "observations/05-universal-rooflines-and-aerial-nodes/index",
+      "type": "observation",
+      "title": "05. Universal 13.655^\\circ Rooflines & Aerial Nodes",
+      "url": "https://geometor.github.io/levels/observations/05-universal-rooflines-and-aerial-nodes/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Raising unfilled semicircular arches over every monotonic golden ladder aligns all 5,647,366 tangent rooflines to one universal slope sin α = φ⁻³ (13.6546°) — crossing in mid-air at 18,344 φ-stacked Aerial Crystal Nodes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_images/l3_3d_tangent_rooflines.png",
+      "image_thumb": "https://geometor.github.io/levels/_thumbs/l3_3d_tangent_rooflines_thumb_33e04b1542.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.github.io/levels/_thumbs/l3_3d_tangent_rooflines_hero_e4c57cfb9d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
+      "image_alt": "3D tangent rooflines rising at exact 13.655 degrees over Level 3 golden ladders",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "tangent-rooflines",
+          "13-655-degrees",
+          "aerial-nodes",
+          "3d-cathedral",
+          "phi-stacking"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "3d-geometry",
+          "golden-ratio"
+        ]
+      }
+    },
+    "observations/06-regular-polygons-and-circumscribed-lag/index": {
+      "id": "observations/06-regular-polygons-and-circumscribed-lag/index",
+      "docname": "observations/06-regular-polygons-and-circumscribed-lag/index",
+      "type": "observation",
+      "title": "06. Regular Polygons & The Circumscribed One-Level Lag",
+      "url": "https://geometor.github.io/levels/observations/06-regular-polygons-and-circumscribed-lag/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Inscribed polygons jump from {3,4,6,12} in L2 to {5,8,10,15,24} in L3 — while circumscribed tangent-line cages lag by exactly one level ({3..24}=0 in L2; strictly {3,4,6,12} in L3), creating Archimedes traps on C12, C15, and C0.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l2_regular_polygons_showcase.svg",
+      "image_alt": "All 4 Level 1 equilateral triangles and complete Level 2 regular polygon families",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "regular-polygons",
+          "circumscribed-lag",
+          "archimedes-traps",
+          "pentagons",
+          "decagons",
+          "15-gon",
+          "24-gon"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "regular-polygons",
+          "theorem"
+        ]
+      }
+    },
+    "observations/07-flower-of-life-reach/index": {
+      "id": "observations/07-flower-of-life-reach/index",
+      "docname": "observations/07-flower-of-life-reach/index",
+      "type": "observation",
+      "title": "07. Exact Flower of Life Reach",
+      "url": "https://geometor.github.io/levels/observations/07-flower-of-life-reach/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Level 2 reaches only 5/7 of the Seed of Life; Level 3 completes the 7/7 Double Seed of Life and reaches 17/19 of the classical 19-circle Flower of Life — missing only (-2, ±√3/2) around A and (+2, ±√3/2) around B.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "07. Exact Flower of Life Reach",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "flower-of-life",
+          "seed-of-life",
+          "eisenstein-lattice",
+          "dual-flower"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "circles",
+          "lattice"
+        ]
+      }
+    },
+    "observations/08-rosette-law-and-coaxial-skeleton/index": {
+      "id": "observations/08-rosette-law-and-coaxial-skeleton/index",
+      "docname": "observations/08-rosette-law-and-coaxial-skeleton/index",
+      "type": "observation",
+      "title": "08. The 202-Circle Rosette Law & Coaxial Skeleton",
+      "url": "https://geometor.github.io/levels/observations/08-rosette-law-and-coaxial-skeleton/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Every single one of all 203 Level 2 points carries exactly 202 Level 3 circles (min = max = 202), framed by 1,277 x-centered and 1,163 y-centered coaxial circles, 66 axis-tangent arches, a 15,000× Seed B graze, and an 18,000× Origin Q8…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image_alt": "08. The 202-Circle Rosette Law & Coaxial Skeleton",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "rosette-law",
+          "202-circles",
+          "coaxial",
+          "axis-tangent",
+          "origin-diamond",
+          "seed-b-graze"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "circles",
+          "symmetry"
+        ]
+      }
+    },
+    "observations/09-tangency-webs-and-descartes-quads/index": {
+      "id": "observations/09-tangency-webs-and-descartes-quads/index",
+      "docname": "observations/09-tangency-webs-and-descartes-quads/index",
+      "type": "observation",
+      "title": "09. Tangency Webs & Descartes K_4 Quads",
+      "url": "https://geometor.github.io/levels/observations/09-tangency-webs-and-descartes-quads/",
+      "kicker": "GEOMETOR • levels",
+      "description": "38,049 exact circle–circle kisses weave 7,877 circles into 8 external Descartes K₄ Soddy quads (r = √3 + r = 2 − √3 = tan 15°) and 36 mixed Apollonian K₄ clusters — with zero closed Steiner rings at Level 3.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_tangency_networks.svg",
+      "image_alt": "Level 3 circle tangency networks and degree hubs",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "descartes",
+          "soddy-circles",
+          "kissing-circles",
+          "apollonian",
+          "steiner-chains"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "circles",
+          "tangency"
+        ]
+      }
+    },
+    "observations/10-algebraic-prime-zoo-and-compass-theorem/index": {
+      "id": "observations/10-algebraic-prime-zoo-and-compass-theorem/index",
+      "docname": "observations/10-algebraic-prime-zoo-and-compass-theorem/index",
+      "type": "observation",
+      "title": "10. Algebraic Prime Zoo & Compass-Only New-Prime Theorem",
+      "url": "https://geometor.github.io/levels/observations/10-algebraic-prime-zoo-and-compass-theorem/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Across all 11 brand-new square-free primes awakened at Level 3 ({17,19,23,29,31,37,41,43,47,67,73}), ZERO lines carry them — all 300 new-prime structures are circles, led by prime 19 (113) and Gauss’s prime 17 (45).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_prime_zoo_17gon.svg",
+      "image_alt": "Level 3 algebraic prime zoo and Gauss sqrt(17) circle census",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "prime-zoo",
+          "compass-only-theorem",
+          "gauss-17gon",
+          "sqrt11",
+          "sqrt5",
+          "metallic-means"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "number-theory",
+          "primes"
+        ]
+      }
+    },
+    "observations/11-rational-spread-triads-and-zero-wall/index": {
+      "id": "observations/11-rational-spread-triads-and-zero-wall/index",
+      "docname": "observations/11-rational-spread-triads-and-zero-wall/index",
+      "type": "observation",
+      "title": "11. Rational Spread Triads & The Classic Zero Wall",
+      "url": "https://geometor.github.io/levels/observations/11-rational-spread-triads-and-zero-wall/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Level 2 packs 7,332 right triangles across 448 distinct rational spreads — yet classic Pythagorean triples (3,4,5), (5,12,13), (7,24,25), (8,15,17), 17-gon (1:4:√17), and Kepler’s triangle are ALL EXACTLY ZERO through Level 3 line spreads.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/right_triangles_triples_atlas.svg",
+      "image_alt": "Atlas of Level 2 right triangles, rational spreads, and zero-wall absences",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "right-triangles",
+          "spreads",
+          "pythagorean-triples",
+          "kepler-triangle",
+          "zero-absences"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "rational-trigonometry",
+          "triangles"
+        ]
+      }
+    },
+    "observations/12-twisted-golden-star-and-polar-duality/index": {
+      "id": "observations/12-twisted-golden-star-and-polar-duality/index",
+      "docname": "observations/12-twisted-golden-star-and-polar-duality/index",
+      "type": "observation",
+      "title": "12. Twisted Golden Star, Polar Duality & Living Form",
+      "url": "https://geometor.github.io/levels/observations/12-twisted-golden-star-and-polar-duality/",
+      "kicker": "GEOMETOR • levels",
+      "description": "Just 150 lines (0.85%) in the 12-Fold Twisted Golden Star (±7.761°) generate 15.913% of all golden sections — and inverting 17,474 non-origin lines via P = (-a/c, -b/c) reveals a bioluminescent radiolarian dual mandala.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/l3_polar_star_proof.svg",
+      "image_alt": "Exact proof of the 12-fold Twisted Golden Star at plus/minus 7.761 degrees",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.364",
+        "tags": [
+          "twisted-star",
+          "polar-duality",
+          "spread-stars",
+          "envelopes",
+          "cross-ratio",
+          "organic-morphology"
+        ],
+        "categories": [
+          "observation",
+          "level-3",
+          "projective-geometry",
+          "duality"
+        ]
+      }
+    },
+    "observations/index": {
+      "id": "observations/index",
+      "docname": "observations/index",
+      "type": "book",
+      "title": "Observations",
+      "url": "https://geometor.github.io/levels/observations/",
+      "kicker": "GEOMETOR • levels",
+      "hero_kicker": "Data Analysis Catalog · 2026 · 12 Verified Level 3 Studies",
+      "description": "GEOMETOR Levels Observations Catalog: 12 reproducible Level 3 empirical studies covering Oort-cloud reach, the 1.747B-slot census, golden sections, √5-free first births, Lucas-29 ladders, 3D rooflines, regular polygons and the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/levels/_static/medallion.svg",
+      "image": "https://geometor.github.io/levels/_static/l3_wonders/regular_polygons_l0_to_l3_atlas.svg",
+      "image_alt": "Observations",
+      "media_style": "vector",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "year": "2026",
+        "year_sort": 2026,
+        "year_display": "2026"
+      }
     },
     "round-robin/index": {
       "id": "round-robin/index",

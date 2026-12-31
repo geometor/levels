@@ -1,0 +1,552 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>06. Regular Polygons &amp; The Circumscribed One-Level Lag — Observations • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/levels/observations/06-regular-polygons-and-circumscribed-lag/" />
+  <meta name="description" content="Inscribed polygons jump from {3,4,6,12} in L2 to {5,8,10,15,24} in L3 — while circumscribed tangent-line cages lag by exactly one level ({3..24}=0 in L2; strictly {3,4,6,12} in L3), creating…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="06. Regular Polygons &amp; The Circumscribed One-Level Lag — Observations • GEOMETOR" />
+  <meta property="og:description" content="Inscribed polygons jump from {3,4,6,12} in L2 to {5,8,10,15,24} in L3 — while circumscribed tangent-line cages lag by exactly one level ({3..24}=0 in L2; strictly {3,4,6,12} in L3), creating…" />
+  <meta property="og:url" content="https://geometor.github.io/levels/observations/06-regular-polygons-and-circumscribed-lag/" />
+  <meta property="og:image" content="https://geometor.github.io/levels/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Levels — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="06. Regular Polygons &amp; The Circumscribed One-Level Lag — Observations • GEOMETOR" />
+  <meta name="twitter:description" content="Inscribed polygons jump from {3,4,6,12} in L2 to {5,8,10,15,24} in L3 — while circumscribed tangent-line cages lag by exactly one level ({3..24}=0 in L2; strictly {3,4,6,12} in L3), creating…" />
+  <meta name="twitter:image" content="https://geometor.github.io/levels/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Levels — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=13d04dd5" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/svg_switcher.css?v=2cceab35" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR levels"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">levels</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../levels/index.html"  >Levels</a>
+        </li>
+        <li>
+          <a href="../../round-robin/index.html"  >Round Robin</a>
+        </li>
+        <li>
+          <a href="../../approaches/index.html"  >Approaches</a>
+        </li>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Observations</a>
+        </li>
+        <li>
+          <a href="../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="observations/06-regular-polygons-and-circumscribed-lag/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Observations</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">06. Regular Polygons & The Circumscribed…</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../05-universal-rooflines-and-aerial-nodes/index.html" title="05. Universal \(13.655^\circ\) Rooflines &amp; Aerial Nodes">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../07-flower-of-life-reach/index.html" title="07. Exact Flower of Life Reach"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="regular-polygons-the-circumscribed-one-level-lag">
+        <h1>06. Regular Polygons &amp; The Circumscribed One-Level Lag<a class="headerlink" href="#regular-polygons-the-circumscribed-one-level-lag" title="Link to this heading">¶</a></h1>
+        <div class="lead docutils container">
+        <p>At Level 3, <strong>inscribed</strong> regular polygons suddenly awaken the pentagon, octagon, decagon, Euclid’s 15-gon, and 24-gon — yet <strong>circumscribed tangent-line cages</strong> stay locked one level behind, forming strictly <strong>``{3, 4, 6, 12}``</strong> and <strong>zero</strong> pentagons, octagons, decagons, 15-gons, or 24-gons.</p>
+        </div>
+        </section>
+        <section class="level-1" id="observation-level-progression">
+        <h1>Observation &amp; Level Progression<a class="headerlink" href="#observation-level-progression" title="Link to this heading">¶</a></h1>
+        <ul class="simple">
+        <li><p><strong>Level 0 (2 points):</strong> <strong>0</strong> regular polygons.</p></li>
+        <li><p><strong>Level 1 (6 points, 2 circles):</strong> <strong>4</strong> exact equilateral triangles — <strong>2</strong> free-standing unit-side (<code class="docutils literal notranslate"><span class="pre">△ABE,</span> <span class="pre">△ABF</span></code>) and <strong>2</strong> inscribed <span class="math notranslate nohighlight">\(\sqrt{3}\)</span>-side (<code class="docutils literal notranslate"><span class="pre">△CEF</span></code> on <code class="docutils literal notranslate"><span class="pre">(A</span> <span class="pre">B)</span></code>, <code class="docutils literal notranslate"><span class="pre">△DFE</span></code> on <code class="docutils literal notranslate"><span class="pre">(B</span> <span class="pre">A)</span></code>).</p></li>
+        <li><p><strong>Level 2 (203 points, 10 lines, 16 circles):</strong>
+        - <em>Inscribed host circles:</em> <strong>``{3: 36, 4: 16, 6: 14, 12: 2}``</strong> (exhaustive point-set totals: <strong>564</strong> triangles, <strong>26</strong> squares, <strong>15</strong> hexagons, <strong>2</strong> dodecagons). <strong>Zero</strong> <code class="docutils literal notranslate"><span class="pre">{5,</span> <span class="pre">7,</span> <span class="pre">8,</span> <span class="pre">9,</span> <span class="pre">10,</span> <span class="pre">15,</span> <span class="pre">16,</span> <span class="pre">17,</span> <span class="pre">20,</span> <span class="pre">24}</span></code>-gons, even free-standing.
+        - <em>Circumscribed tangent-line cages:</em> <strong>0 across every order (``{3..24}: 0``)</strong>.</p></li>
+        <li><p><strong>Level 3 (17,562 lines, 32,719 circles):</strong>
+        - <em>Inscribed:</em> Awakens <strong>``{5, 8, 10, 15, 24}``</strong> — <strong>96</strong> axial pentagons, <strong>4</strong> giant <span class="math notranslate nohighlight">\(r=3\)</span> decagons (<code class="docutils literal notranslate"><span class="pre">C619,</span> <span class="pre">C620,</span> <span class="pre">C1013,</span> <span class="pre">C1242</span></code>), <strong>58</strong> octagons, <strong>10</strong> 15-gons (including <code class="docutils literal notranslate"><span class="pre">C13</span></code>’s Euclid IV.16), and <strong>8+</strong> 24-gons (<code class="docutils literal notranslate"><span class="pre">C0</span></code> and Soddy <code class="docutils literal notranslate"><span class="pre">C239</span></code>).
+        - <em>Circumscribed tangent-line cages:</em> Closes strictly for <strong>``{3: 210, 4: 66, 6: 36, 12: 14}``</strong> — and <strong>0</strong> for <strong>``{5, 8, 10, 15, 24}``</strong>!</p></li>
+        </ul>
+        </section>
+        <section class="level-1" id="analysis-method-discovery-pipeline">
+        <h1>Analysis Method &amp; Discovery Pipeline<a class="headerlink" href="#analysis-method-discovery-pipeline" title="Link to this heading">¶</a></h1>
+        <p>Our complete 3-mode polygon hunter (detailed chronologically in <a class="reference internal" href="../../log/26.364-010000/index.html"><span class="doc">Methodology Log — Hunting Regular Polygons (L0–L3) &amp; Discovery of the Circumscribed One-Level Lag</span></a>) lives in <code class="docutils literal notranslate"><span class="pre">demos/analyze_regular_polygons_all_levels.py</span></code> and <code class="docutils literal notranslate"><span class="pre">demos/export_l3_discoveries_svgs.py</span></code>:</p>
+        <ol class="arabic simple">
+        <li><p><strong>Mode A — L0–L2 Free-Standing &amp; Inscribed Point-Set Walker (``_find_pointset_ngons``):</strong> Indexes all points in a <span class="math notranslate nohighlight">\(10^5\)</span> integer spatial grid hash (<code class="docutils literal notranslate"><span class="pre">grid[(round(x*1e5),</span> <span class="pre">round(y*1e5))]</span></code>). For every ordered directed edge <span class="math notranslate nohighlight">\((i, j)\)</span>, it rotates the edge vector CCW by <span class="math notranslate nohighlight">\(2\pi/n\)</span> for <span class="math notranslate nohighlight">\(n-2\)</span> steps (checking <code class="docutils literal notranslate"><span class="pre">tol</span> <span class="pre">=</span> <span class="pre">1e-7</span></code>), verifies the closing edge back to <span class="math notranslate nohighlight">\(i\)</span>, deduplicates by <code class="docutils literal notranslate"><span class="pre">tuple(sorted(verts))</span></code>, computes circumcenter/circumradius via the apothem, and matches against <code class="docutils literal notranslate"><span class="pre">circs_xyr</span></code> (<code class="docutils literal notranslate"><span class="pre">&lt;</span> <span class="pre">1e-6</span></code>) to separate inscribed vs. free-standing polygons.</p></li>
+        <li><p><strong>Mode B — L3 Inscribed Circle-Rim Angular Progression Sieve (``_scan_circle_ngons_l3``):</strong> On each host circle, computes analytic <code class="docutils literal notranslate"><span class="pre">LC</span></code> (<code class="docutils literal notranslate"><span class="pre">|dist|</span> <span class="pre">&lt;=</span> <span class="pre">r</span> <span class="pre">+</span> <span class="pre">1e-10</span></code>) and <code class="docutils literal notranslate"><span class="pre">CC</span></code> intersections, sorts and deduplicates polar angles <span class="math notranslate nohighlight">\(\theta \in [0, 2\pi)\)</span> (<code class="docutils literal notranslate"><span class="pre">&gt;</span> <span class="pre">1e-8</span></code> rad). When <code class="docutils literal notranslate"><span class="pre">len(seeds)</span> <span class="pre">&gt;</span> <span class="pre">800</span></code>, applies a <code class="docutils literal notranslate"><span class="pre">1e-6</span></code>-rad modular bin pre-filter (<code class="docutils literal notranslate"><span class="pre">Counter(round(a*1e6)</span> <span class="pre">%</span> <span class="pre">round(2π*1e6/n))</span></code>) before vectorized <code class="docutils literal notranslate"><span class="pre">np.searchsorted</span></code> wrap-around checks (<code class="docutils literal notranslate"><span class="pre">&lt;</span> <span class="pre">1e-7</span></code> rad). Every iconic circle (<code class="docutils literal notranslate"><span class="pre">C0,</span> <span class="pre">C13,</span> <span class="pre">C26,</span> <span class="pre">C239</span></code>) is then verified symbolically via 4-layer SymPy ancestor DAG reconstruction.</p></li>
+        <li><p><strong>Mode C — L2–L3 Circumscribed Tangent-Line Cage &amp; Envelope Sieve:</strong> Filters unit-normal lines <span class="math notranslate nohighlight">\(ax + by + c = 0\)</span> tangent to circle <span class="math notranslate nohighlight">\((c_x, c_y, r)\)</span> within <code class="docutils literal notranslate"><span class="pre">||a·cx</span> <span class="pre">+</span> <span class="pre">b·cy</span> <span class="pre">+</span> <span class="pre">c|</span> <span class="pre">-</span> <span class="pre">r|</span> <span class="pre">&lt;</span> <span class="pre">1e-8</span></code>, sorts normal angles <span class="math notranslate nohighlight">\(\operatorname{atan2}(b, a) \in [0, 2\pi)\)</span>, and runs the same <span class="math notranslate nohighlight">\(2\pi/n\)</span> cyclic progression test. The same test was also applied to all <strong>4,278</strong> emergent origin-centered envelope radii <span class="math notranslate nohighlight">\(R = |c|/\sqrt{a^2+b^2}\)</span>.</p></li>
+        </ol>
+        </section>
+        <section class="level-1" id="mathematical-derivation-exact-proof">
+        <h1>Mathematical Derivation &amp; Exact Proof<a class="headerlink" href="#mathematical-derivation-exact-proof" title="Link to this heading">¶</a></h1>
+        <p><strong>Why Circumscribed Polygons Lag by Exactly One Level:</strong></p>
+        <ul class="simple">
+        <li><p>An <strong>inscribed</strong> regular <span class="math notranslate nohighlight">\(n\)</span>-gon needs only <span class="math notranslate nohighlight">\(n\)</span> vertices lying on a circle rim — intersections created at <strong>Level :math:`k`</strong> by newly added lines or circles slicing the host rim.</p></li>
+        <li><p>A <strong>circumscribed</strong> regular <span class="math notranslate nohighlight">\(n\)</span>-gon requires <span class="math notranslate nohighlight">\(n\)</span> <em>lines</em> tangent to a circle at evenly spaced normal angles <span class="math notranslate nohighlight">\(\theta_j = \theta_0 + 2\pi j/n\)</span>. Every Level-<span class="math notranslate nohighlight">\(k\)</span> line joins two defining points that <strong>already existed at Level :math:`k-1`</strong>.</p></li>
+        </ul>
+        <p>Consequently, the angular symmetry set of Level-<span class="math notranslate nohighlight">\(k\)</span> lines inherits the rotational point symmetries of Level <span class="math notranslate nohighlight">\(k-1\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[\text{Circumscribed}(L_2) = \emptyset \quad (\text{from } L_1), \qquad \text{Circumscribed}(L_3) = \{3, 4, 6, 12\} \quad (\text{from } L_2).\]</div>
+        <p>Even across unconstructed origin-centered emergent envelopes <span class="math notranslate nohighlight">\(R = |c|\)</span>, Level 3 lines only close <strong>``{3: 5, 4: 27, 6: 5}``</strong> and <strong>0</strong> for <code class="docutils literal notranslate"><span class="pre">{5,</span> <span class="pre">8,</span> <span class="pre">10,</span> <span class="pre">12,</span> <span class="pre">15,</span> <span class="pre">18,</span> <span class="pre">24}</span></code>. Circumscribed pentagons, octagons, decagons, 15-gons, and 24-gons must wait for <strong>Level 4</strong>.</p>
+        </section>
+        <section class="level-1" id="verified-data-breakdown-visual-plates">
+        <h1>Verified Data Breakdown &amp; Visual Plates<a class="headerlink" href="#verified-data-breakdown-visual-plates" title="Link to this heading">¶</a></h1>
+        <p><strong>Archimedes Simultaneous Inner/Outer Polygon Traps:</strong></p>
+        <ul class="simple">
+        <li><p><strong>``C12`` &amp; ``C15``</strong> (<span class="math notranslate nohighlight">\((\pm 3/2, 0), r = \sqrt{3}\)</span>): <strong>36</strong> exact tangent lines each, trapping simultaneous inner <em>and</em> outer <strong>``{3, 4, 6, 12}``</strong>-gons (companion 36-tangent hosts: <code class="docutils literal notranslate"><span class="pre">C635/C969</span></code>; 32-tangent: <code class="docutils literal notranslate"><span class="pre">C764/C1001</span></code>; 30-tangent: <code class="docutils literal notranslate"><span class="pre">C1103/C1381</span></code>).</p></li>
+        <li><p><strong>Vesica ``C0``</strong> (<span class="math notranslate nohighlight">\((-1/2, 0), r = 1\)</span>): <strong>16</strong> exact tangent lines hosting <code class="docutils literal notranslate"><span class="pre">{3,</span> <span class="pre">4,</span> <span class="pre">6}</span></code> outside alongside an inscribed <strong>24-gon</strong> inside (12 L3 cutting lines).</p></li>
+        <li><p><strong>Concentric Polygon Towers (``l3_harmonics_towers_summary.json``):</strong> <strong>13</strong> tower centers led by green <strong>Seeds ``A, B``</strong> (<strong>37</strong> concentric circles each hosting all <strong>8</strong> orders <code class="docutils literal notranslate"><span class="pre">{3,</span> <span class="pre">4,</span> <span class="pre">5,</span> <span class="pre">6,</span> <span class="pre">8,</span> <span class="pre">12,</span> <span class="pre">15,</span> <span class="pre">24}</span></code>), followed by <code class="docutils literal notranslate"><span class="pre">E,</span> <span class="pre">F</span></code> (<strong>33</strong> each).</p></li>
+        </ul>
+        <figure class="align-center" id="id1">
+        <img alt="All 4 Level 1 equilateral triangles and complete Level 2 regular polygon families" src="../../_images/l2_regular_polygons_showcase.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Level 1 &amp; Level 2 Regular Polygons:</strong> All <strong>4</strong> equilateral triangles of <span class="math notranslate nohighlight">\(L_1\)</span> and the complete <code class="docutils literal notranslate"><span class="pre">{3,</span> <span class="pre">4,</span> <span class="pre">6,</span> <span class="pre">12}</span></code> families of <span class="math notranslate nohighlight">\(L_2\)</span>.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id2">
+        <img alt="Regular polygon awakening matrix from Level 0 through Level 3" src="../../_images/regular_polygons_l0_to_l3_atlas.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>L0 → L3 Awakening Matrix:</strong> Inscribed <code class="docutils literal notranslate"><span class="pre">{5,</span> <span class="pre">8,</span> <span class="pre">10,</span> <span class="pre">15,</span> <span class="pre">24}</span></code> awaken at Level 3 while circumscribed tangent cages lag behind at <code class="docutils literal notranslate"><span class="pre">{3,</span> <span class="pre">4,</span> <span class="pre">6,</span> <span class="pre">12}</span></code>.</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id3">
+        <img alt="Iconic Level 3 circles hosting Euclid 15-gon, decagon, pentagon, and 24-gons" src="../../_images/l3_iconic_circles_ngons.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Iconic Host Circles:</strong> <code class="docutils literal notranslate"><span class="pre">C13</span></code> (Euclid IV.16 <strong>15-gon</strong> + 3, 5), <code class="docutils literal notranslate"><span class="pre">C26</span></code> (<strong>10-gon</strong> + 5-gon/pentagram), and concentric <strong>24-gons</strong> on <code class="docutils literal notranslate"><span class="pre">C0</span></code> and Soddy <code class="docutils literal notranslate"><span class="pre">C239</span></code>.</span><a class="headerlink" href="#id3" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id4">
+        <img alt="Concentric polygon towers centered on seeds A and B" src="../../_images/l3_harmonics_towers.svg" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Concentric Polygon Towers:</strong> <strong>37</strong> concentric circles centered on each green seed <span class="math notranslate nohighlight">\(A\)</span> and <span class="math notranslate nohighlight">\(B\)</span>.</span><a class="headerlink" href="#id4" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-1" id="open-questions-further-research">
+        <h1>Open Questions &amp; Further Research<a class="headerlink" href="#open-questions-further-research" title="Link to this heading">¶</a></h1>
+        <ol class="arabic simple">
+        <li><p><strong>Exhaustive All-32,719 Inscribed Scan:</strong> Expand Mode B from the 240 core/axial circles to <em>all</em> <strong>32,719</strong> Level 3 circles to confirm exact totals for pentagons, octagons, decagons, 15-gons, and 24-gons — and check whether any rare <strong>16-, 17-, 20-, or 30-gon</strong> hides off-axis.</p></li>
+        <li><p><strong>Gauss 17-gon Status:</strong> Verify whether the <strong>45</strong> <span class="math notranslate nohighlight">\(\sqrt{17}\)</span> circles in <a class="reference internal" href="../10-algebraic-prime-zoo-and-compass-theorem/index.html"><span class="doc">10. Algebraic Prime Zoo &amp; Compass-Only New-Prime Theorem</span></a> host any partial 17-gon arc.</p></li>
+        <li><p><strong>Methodology Log &amp; Episode:</strong> <a class="reference internal" href="../../log/26.364-010000/index.html"><span class="doc">Methodology Log — Hunting Regular Polygons (L0–L3) &amp; Discovery of the Circumscribed One-Level Lag</span></a> · <a class="reference external" href="https://www.youtube.com/playlist?list=PLfJeqyhODE3s">Episode 4 — The Regulars</a>.</p></li>
+        </ol>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+
+        <div class="meta">
+          <span class="date">26.364</span>
+          <span class="author">phi ARCHITECT</span>
+          <span class="category">
+            <a href="../../categories/observation.html">observation</a>
+            <a href="../../categories/level-3.html">level-3</a>
+            <a href="../../categories/regular-polygons.html">regular-polygons</a>
+            <a href="../../categories/theorem.html">theorem</a>
+          </span>
+          <span class="tags">
+            <a href="../../tags/regular-polygons.html">regular-polygons</a>
+            <a href="../../tags/circumscribed-lag.html">circumscribed-lag</a>
+            <a href="../../tags/archimedes-traps.html">archimedes-traps</a>
+            <a href="../../tags/pentagons.html">pentagons</a>
+            <a href="../../tags/decagons.html">decagons</a>
+            <a href="../../tags/15-gon.html">15-gon</a>
+            <a href="../../tags/24-gon.html">24-gon</a>
+          </span>
+        </div>
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../05-universal-rooflines-and-aerial-nodes/index.html" title="05. Universal \(13.655^\circ\) Rooflines &amp; Aerial Nodes">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Observations</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../07-flower-of-life-reach/index.html" title="07. Exact Flower of Life Reach"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Observations</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.364-020000/index.html">Level 3 Observations Catalog (12 Records), 1.747B-Slot OpenMP C99 Census & Open Research Agenda</a></li>
+        <li><a href="../../log/26.364-010000/index.html">Methodology Log — Hunting Regular Polygons (L0–L3) & Discovery of the Circumscribed One-Level Lag</a></li>
+        <li><a href="../../log/26.363-080000/index.html">Fabric Exploration VIII — Orthogonal Axis-Centered & 66 Axis-Tangent Circles</a></li>
+        <li><a href="../../log/26.363-070000/index.html">Fabric Exploration VII — Soddy Kiss X4 to Seed B & 15,000× Compass Graze</a></li>
+        <li><a href="../../log/26.363-060000/index.html">Fabric Exploration VI — Three-Prime Radical Collisions Along Both Axes</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/13-655-degrees.html">13-655-degrees</a></li>
+        <li><a href="../../tags/15-gon.html">15-gon</a></li>
+        <li><a href="../../tags/15000x.html">15000x</a></li>
+        <li><a href="../../tags/18000x.html">18000x</a></li>
+        <li><a href="../../tags/202-circles.html">202-circles</a></li>
+        <li><a href="../../tags/24-gon.html">24-gon</a></li>
+        <li><a href="../../tags/3d.html">3d</a></li>
+        <li><a href="../../tags/3d-cathedral.html">3d-cathedral</a></li>
+        <li><a href="../../tags/aerial-intersections.html">aerial-intersections</a></li>
+        <li><a href="../../tags/aerial-nodes.html">aerial-nodes</a></li>
+        <li><a href="../../tags/ancestors.html">ancestors</a></li>
+        <li><a href="../../tags/angular-sieve.html">angular-sieve</a></li>
+        <li><a href="../../tags/apollonian.html">apollonian</a></li>
+        <li><a href="../../tags/archimedes-traps.html">archimedes-traps</a></li>
+        <li><a href="../../tags/axis-centered.html">axis-centered</a></li>
+        <li><a href="../../tags/axis-hubs.html">axis-hubs</a></li>
+        <li><a href="../../tags/axis-tangent.html">axis-tangent</a></li>
+        <li><a href="../../tags/boundary-obstruction.html">boundary-obstruction</a></li>
+        <li><a href="../../tags/bounds.html">bounds</a></li>
+        <li><a href="../../tags/bronze-ratio.html">bronze-ratio</a></li>
+        <li><a href="../../tags/c99.html">c99</a></li>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/cathedral-3d.html">cathedral-3d</a></li>
+        <li><a href="../../tags/circles.html">circles</a></li>
+        <li><a href="../../tags/circles-only.html">circles-only</a></li>
+        <li><a href="../../tags/circumscribed-lag.html">circumscribed-lag</a></li>
+        <li><a href="../../tags/coaxial.html">coaxial</a></li>
+        <li><a href="../../tags/coaxial-bundles.html">coaxial-bundles</a></li>
+        <li><a href="../../tags/code.html">code</a></li>
+        <li><a href="../../tags/color-atlas.html">color-atlas</a></li>
+        <li><a href="../../tags/compass.html">compass</a></li>
+        <li><a href="../../tags/compass-graze.html">compass-graze</a></li>
+        <li><a href="../../tags/compass-only.html">compass-only</a></li>
+        <li><a href="../../tags/compass-only-theorem.html">compass-only-theorem</a></li>
+        <li><a href="../../tags/concentric-towers.html">concentric-towers</a></li>
+        <li><a href="../../tags/concurrency.html">concurrency</a></li>
+        <li><a href="../../tags/conic-envelopes.html">conic-envelopes</a></li>
+        <li><a href="../../tags/constructible-polygons.html">constructible-polygons</a></li>
+        <li><a href="../../tags/cross-ratio.html">cross-ratio</a></li>
+        <li><a href="../../tags/crystal-nodes.html">crystal-nodes</a></li>
+        <li><a href="../../tags/decagon.html">decagon</a></li>
+        <li><a href="../../tags/decagons.html">decagons</a></li>
+        <li><a href="../../tags/depth-k.html">depth-k</a></li>
+        <li><a href="../../tags/derivative-sieve.html">derivative-sieve</a></li>
+        <li><a href="../../tags/descartes.html">descartes</a></li>
+        <li><a href="../../tags/dual-flower.html">dual-flower</a></li>
+        <li><a href="../../tags/eisenstein-lattice.html">eisenstein-lattice</a></li>
+        <li><a href="../../tags/ellipses.html">ellipses</a></li>
+        <li><a href="../../tags/emergent-hubs.html">emergent-hubs</a></li>
+        <li><a href="../../tags/envelopes.html">envelopes</a></li>
+        <li><a href="../../tags/equilateral.html">equilateral</a></li>
+        <li><a href="../../tags/exact.html">exact</a></li>
+        <li><a href="../../tags/extremes.html">extremes</a></li>
+        <li><a href="../../tags/fabric.html">fabric</a></li>
+        <li><a href="../../tags/fibonacci.html">fibonacci</a></li>
+        <li><a href="../../tags/field-distribution.html">field-distribution</a></li>
+        <li><a href="../../tags/filtered-sets.html">filtered-sets</a></li>
+        <li><a href="../../tags/first-births.html">first-births</a></li>
+        <li><a href="../../tags/flower-of-life.html">flower-of-life</a></li>
+        <li><a href="../../tags/gauss-17-gon.html">gauss-17-gon</a></li>
+        <li><a href="../../tags/gauss-17gon.html">gauss-17gon</a></li>
+        <li><a href="../../tags/golden-basis.html">golden-basis</a></li>
+        <li><a href="../../tags/golden-points.html">golden-points</a></li>
+        <li><a href="../../tags/golden-sections.html">golden-sections</a></li>
+        <li><a href="../../tags/harmonic-bundles.html">harmonic-bundles</a></li>
+        <li><a href="../../tags/harmonics.html">harmonics</a></li>
+        <li><a href="../../tags/hdr.html">hdr</a></li>
+        <li><a href="../../tags/heptagon.html">heptagon</a></li>
+        <li><a href="../../tags/hexagonal-lattice.html">hexagonal-lattice</a></li>
+        <li><a href="../../tags/hidden-gems.html">hidden-gems</a></li>
+        <li><a href="../../tags/horn-angles.html">horn-angles</a></li>
+        <li><a href="../../tags/iconic-circles.html">iconic-circles</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/k-14.html">k-14</a></li>
+        <li><a href="../../tags/k13-constellation.html">k13-constellation</a></li>
+        <li><a href="../../tags/k14.html">k14</a></li>
+        <li><a href="../../tags/k15-obstruction.html">k15-obstruction</a></li>
+        <li><a href="../../tags/kepler.html">kepler</a></li>
+        <li><a href="../../tags/kepler-triangle.html">kepler-triangle</a></li>
+        <li><a href="../../tags/kissing-circles.html">kissing-circles</a></li>
+        <li><a href="../../tags/level-1.html">level-1</a></li>
+        <li><a href="../../tags/level-2.html">level-2</a></li>
+        <li><a href="../../tags/level-3.html">level-3</a></li>
+        <li><a href="../../tags/lines-only.html">lines-only</a></li>
+        <li><a href="../../tags/lll-zero.html">lll-zero</a></li>
+        <li><a href="../../tags/lucas-29.html">lucas-29</a></li>
+        <li><a href="../../tags/lucas.html">lucas</a></li>
+        <li><a href="../../tags/lucas-atlas.html">lucas-atlas</a></li>
+        <li><a href="../../tags/making-of.html">making-of</a></li>
+        <li><a href="../../tags/metallic-means.html">metallic-means</a></li>
+        <li><a href="../../tags/microscope.html">microscope</a></li>
+        <li><a href="../../tags/monotonic-ladders.html">monotonic-ladders</a></li>
+        <li><a href="../../tags/musical-ratios.html">musical-ratios</a></li>
+        <li><a href="../../tags/mystery-circles.html">mystery-circles</a></li>
+        <li><a href="../../tags/observations.html">observations</a></li>
+        <li><a href="../../tags/oort-cloud.html">oort-cloud</a></li>
+        <li><a href="../../tags/openmp.html">openmp</a></li>
+        <li><a href="../../tags/orbit-3265.html">orbit-3265</a></li>
+        <li><a href="../../tags/organic-morphology.html">organic-morphology</a></li>
+        <li><a href="../../tags/origin.html">origin</a></li>
+        <li><a href="../../tags/origin-diamond.html">origin-diamond</a></li>
+        <li><a href="../../tags/orions-belt.html">orions-belt</a></li>
+        <li><a href="../../tags/orthogonal-weave.html">orthogonal-weave</a></li>
+        <li><a href="../../tags/orthographic-elevation.html">orthographic-elevation</a></li>
+        <li><a href="../../tags/pappus-chains.html">pappus-chains</a></li>
+        <li><a href="../../tags/pencils.html">pencils</a></li>
+        <li><a href="../../tags/pentadecagon.html">pentadecagon</a></li>
+        <li><a href="../../tags/pentagon.html">pentagon</a></li>
+        <li><a href="../../tags/pentagons.html">pentagons</a></li>
+        <li><a href="../../tags/phi-free.html">phi-free</a></li>
+        <li><a href="../../tags/phi-stacking.html">phi-stacking</a></li>
+        <li><a href="../../tags/point-cloud.html">point-cloud</a></li>
+        <li><a href="../../tags/polar-duality.html">polar-duality</a></li>
+        <li><a href="../../tags/polar-star.html">polar-star</a></li>
+        <li><a href="../../tags/prime-11.html">prime-11</a></li>
+        <li><a href="../../tags/prime-strata.html">prime-strata</a></li>
+        <li><a href="../../tags/prime-triplets.html">prime-triplets</a></li>
+        <li><a href="../../tags/prime-zoo.html">prime-zoo</a></li>
+        <li><a href="../../tags/progressive-ranges.html">progressive-ranges</a></li>
+        <li><a href="../../tags/proportional-spectrum.html">proportional-spectrum</a></li>
+        <li><a href="../../tags/pure-compass.html">pure-compass</a></li>
+        <li><a href="../../tags/pythagorean-triples.html">pythagorean-triples</a></li>
+        <li><a href="../../tags/Q8.html">Q8</a></li>
+        <li><a href="../../tags/qhd.html">qhd</a></li>
+        <li><a href="../../tags/qhd-film.html">qhd-film</a></li>
+        <li><a href="../../tags/qhd-vignette.html">qhd-vignette</a></li>
+        <li><a href="../../tags/radicals.html">radicals</a></li>
+        <li><a href="../../tags/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../tags/reach.html">reach</a></li>
+        <li><a href="../../tags/reflected-slopes.html">reflected-slopes</a></li>
+        <li><a href="../../tags/regular-polygons.html">regular-polygons</a></li>
+        <li><a href="../../tags/right-triangles.html">right-triangles</a></li>
+        <li><a href="../../tags/rosette-law.html">rosette-law</a></li>
+        <li><a href="../../tags/runpod.html">runpod</a></li>
+        <li><a href="../../tags/scale-families.html">scale-families</a></li>
+        <li><a href="../../tags/seed-B.html">seed-B</a></li>
+        <li><a href="../../tags/seed-b-graze.html">seed-b-graze</a></li>
+        <li><a href="../../tags/seed-of-life.html">seed-of-life</a></li>
+        <li><a href="../../tags/silver-ratio.html">silver-ratio</a></li>
+        <li><a href="../../tags/similarity-classes.html">similarity-classes</a></li>
+        <li><a href="../../tags/six-lenses.html">six-lenses</a></li>
+        <li><a href="../../tags/soddy.html">soddy</a></li>
+        <li><a href="../../tags/soddy-circles.html">soddy-circles</a></li>
+        <li><a href="../../tags/soddy-kiss.html">soddy-kiss</a></li>
+        <li><a href="../../tags/spatial-hash.html">spatial-hash</a></li>
+        <li><a href="../../tags/spread-stars.html">spread-stars</a></li>
+        <li><a href="../../tags/spreads.html">spreads</a></li>
+        <li><a href="../../tags/sqrt11.html">sqrt11</a></li>
+        <li><a href="../../tags/sqrt17.html">sqrt17</a></li>
+        <li><a href="../../tags/sqrt5.html">sqrt5</a></li>
+        <li><a href="../../tags/sqrt6.html">sqrt6</a></li>
+        <li><a href="../../tags/sqrt7.html">sqrt7</a></li>
+        <li><a href="../../tags/square-free.html">square-free</a></li>
+        <li><a href="../../tags/stained-glass.html">stained-glass</a></li>
+        <li><a href="../../tags/steiner-chains.html">steiner-chains</a></li>
+        <li><a href="../../tags/sympy.html">sympy</a></li>
+        <li><a href="../../tags/tangency-networks.html">tangency-networks</a></li>
+        <li><a href="../../tags/tangent-rooflines.html">tangent-rooflines</a></li>
+        <li><a href="../../tags/thales.html">thales</a></li>
+        <li><a href="../../tags/thales-strips.html">thales-strips</a></li>
+        <li><a href="../../tags/theta-star.html">theta-star</a></li>
+        <li><a href="../../tags/threejs.html">threejs</a></li>
+        <li><a href="../../tags/tier-b-provenance.html">tier-b-provenance</a></li>
+        <li><a href="../../tags/totality.html">totality</a></li>
+        <li><a href="../../tags/trilogy.html">trilogy</a></li>
+        <li><a href="../../tags/twisted-star.html">twisted-star</a></li>
+        <li><a href="../../tags/unit-circle.html">unit-circle</a></li>
+        <li><a href="../../tags/vanishing-apex.html">vanishing-apex</a></li>
+        <li><a href="../../tags/vector-fabric.html">vector-fabric</a></li>
+        <li><a href="../../tags/vesica-spine.html">vesica-spine</a></li>
+        <li><a href="../../tags/video.html">video</a></li>
+        <li><a href="../../tags/webgl.html">webgl</a></li>
+        <li><a href="../../tags/X4.html">X4</a></li>
+        <li><a href="../../tags/youtube.html">youtube</a></li>
+        <li><a href="../../tags/zero-absences.html">zero-absences</a></li>
+        <li><a href="../../tags/zero-blur.html">zero-blur</a></li>
+        <li><a href="../../tags/zero-test.html">zero-test</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/3d.html">3d</a></li>
+        <li><a href="../../categories/3d-geometry.html">3d-geometry</a></li>
+        <li><a href="../../categories/algebra.html">algebra</a></li>
+        <li><a href="../../categories/analysis.html">analysis</a></li>
+        <li><a href="../../categories/catalog.html">catalog</a></li>
+        <li><a href="../../categories/circles.html">circles</a></li>
+        <li><a href="../../categories/combinatorics.html">combinatorics</a></li>
+        <li><a href="../../categories/discovery.html">discovery</a></li>
+        <li><a href="../../categories/duality.html">duality</a></li>
+        <li><a href="../../categories/exploration.html">exploration</a></li>
+        <li><a href="../../categories/geometry.html">geometry</a></li>
+        <li><a href="../../categories/golden-ratio.html">golden-ratio</a></li>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../categories/ladders.html">ladders</a></li>
+        <li><a href="../../categories/lattice.html">lattice</a></li>
+        <li><a href="../../categories/level-2.html">level-2</a></li>
+        <li><a href="../../categories/level-3.html">level-3</a></li>
+        <li><a href="../../categories/lucas.html">lucas</a></li>
+        <li><a href="../../categories/methodology.html">methodology</a></li>
+        <li><a href="../../categories/milestone.html">milestone</a></li>
+        <li><a href="../../categories/number-theory.html">number-theory</a></li>
+        <li><a href="../../categories/observation.html">observation</a></li>
+        <li><a href="../../categories/polygons.html">polygons</a></li>
+        <li><a href="../../categories/primes.html">primes</a></li>
+        <li><a href="../../categories/production.html">production</a></li>
+        <li><a href="../../categories/projective-geometry.html">projective-geometry</a></li>
+        <li><a href="../../categories/proof.html">proof</a></li>
+        <li><a href="../../categories/proportions.html">proportions</a></li>
+        <li><a href="../../categories/rational-trigonometry.html">rational-trigonometry</a></li>
+        <li><a href="../../categories/regular-polygons.html">regular-polygons</a></li>
+        <li><a href="../../categories/symmetry.html">symmetry</a></li>
+        <li><a href="../../categories/tangency.html">tangency</a></li>
+        <li><a href="../../categories/theorem.html">theorem</a></li>
+        <li><a href="../../categories/triangles.html">triangles</a></li>
+        <li><a href="../../categories/visualization.html">visualization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/level.html">level</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/observation.html">observation</a></li>
+        <li><a href="../../types/pair.html">pair</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../demos/index.html"  >Demos</a></li>
+        <li><a href="../../modules/index.html"  >Modules</a></li>
+        <li><a href="https://github.com/geometor/levels" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/levels/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=8fa8b3e9"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/svg_switcher.js?v=116b5b49"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
