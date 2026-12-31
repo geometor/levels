@@ -71,6 +71,7 @@ from fabric_render import (  # noqa: E402
 )
 from mathjax_render import render_mathjax_rgba  # noqa: E402
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     compute_act_beat_frames,
     concat_acts_and_mux_audio,
@@ -2385,37 +2386,12 @@ def _build_ep06_thumbnail(fc: FabricContext) -> Image.Image:
         seed_radius_720=2.2,
     ).convert("RGBA")
 
-    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(255):
-        fy = max(0.0, 1.0 - y / 255.0) ** 1.35
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(234 * fy)))
-    for y in range(th - 110, th):
-        fy = max(0.0, (y - (th - 110)) / 110.0) ** 1.4
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(195 * fy)))
-
-    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx_ov)
-    td.rectangle([38, 42, 46, 178], fill=(*EXPLORER_GOLD, 255))
-    td.text(
-        (60, 40),
-        "GEOMETOR LEVELS  ·  EPISODE 6",
-        fill=(*EXPLORER_LINE, 250),
-        font=_load_font(22, bold=True),
-    )
-    td.text(
-        (60, 72),
+    return apply_series_thumbnail_overlay(
+        base,
+        6,
         "THE PRIME ZOO",
-        fill=(*EXPLORER_WHITE, 255),
-        font=_load_font(62, bold=True),
-    )
-    td.text(
-        (60, 146),
         "300 New-Prime Circles  ·  0 Lines  ·  √17 & Bronze > Silver",
-        fill=(*EXPLORER_GOLD, 250),
-        font=_load_font(23, bold=True),
     )
-    return Image.alpha_composite(Image.alpha_composite(base, scrim), tx_ov).convert("RGB")
 
 
 def _promote_ep06(tl: dict[str, object], fc: FabricContext) -> None:

@@ -66,6 +66,7 @@ from explorer_render import (  # noqa: E402
 )
 from mathjax_render import render_mathjax_rgba  # noqa: E402
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     compute_act_beat_frames,
     concat_acts_and_mux_audio,
@@ -2975,37 +2976,12 @@ def _build_ep07_thumbnail(
         )
     comp = Image.alpha_composite(base.convert("RGBA"), cv.finish())
 
-    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(256):
-        fy = max(0.0, 1.0 - y / 256.0) ** 1.35
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(232 * fy)))
-    for y in range(th - 110, th):
-        fy = max(0.0, (y - (th - 110)) / 110.0) ** 1.4
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(205 * fy)))
-
-    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx_ov)
-    td.rectangle([38, 42, 46, 178], fill=(*EXPLORER_GOLD, 255))
-    td.text(
-        (60, 40),
-        "GEOMETOR LEVELS  ·  EPISODE 7",
-        fill=(*EXPLORER_LINE, 250),
-        font=_load_font(22, bold=True),
-    )
-    td.text(
-        (60, 72),
+    return apply_series_thumbnail_overlay(
+        comp,
+        7,
         "THE TRIADS",
-        fill=(*EXPLORER_WHITE, 255),
-        font=_load_font(62, bold=True),
-    )
-    td.text(
-        (60, 146),
         "7,332 Right Triangles  ·  448 Spreads  ·  Exact Zeros",
-        fill=(*EXPLORER_GOLD, 250),
-        font=_load_font(24, bold=True),
     )
-    return Image.alpha_composite(Image.alpha_composite(comp, scrim), tx_ov).convert("RGB")
 
 
 def _promote_ep07(

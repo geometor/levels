@@ -80,6 +80,7 @@ from render_storyboard import (  # noqa: E402
     _line_endpoints_from_abc,
 )
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     compute_act_beat_frames,
     concat_acts_and_mux_audio,
@@ -2587,37 +2588,12 @@ def _build_ep02_thumbnail(gx: np.ndarray, gy: np.ndarray, gw: np.ndarray) -> Ima
     base = render_golden_field_native(gx, gy, gw, -1.6, 0.0, 7.6, tw, th, palette="gold").convert(
         "RGBA"
     )
-    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(260):
-        fy = max(0.0, 1.0 - y / 260.0) ** 1.35
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(232 * fy)))
-    for y in range(th - 120, th):
-        fy = max(0.0, (y - (th - 120)) / 120.0) ** 1.4
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(205 * fy)))
-
-    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx_ov)
-    td.rectangle([38, 42, 46, 178], fill=(*EXPLORER_GOLD, 255))
-    td.text(
-        (60, 40),
-        "GEOMETOR LEVELS  ·  EPISODE 2",
-        fill=(*EXPLORER_LINE, 250),
-        font=_load_font(22, bold=True),
-    )
-    td.text(
-        (60, 72),
+    return apply_series_thumbnail_overlay(
+        base,
+        2,
         "THE GOLDEN GALAXY",
-        fill=(*EXPLORER_WHITE, 255),
-        font=_load_font(60, bold=True),
-    )
-    td.text(
-        (60, 146),
         "46.53M Golden Sections  ·  LLL = 0 First Births",
-        fill=(*EXPLORER_GOLD, 250),
-        font=_load_font(24, bold=True),
     )
-    return Image.alpha_composite(Image.alpha_composite(base, scrim), tx_ov).convert("RGB")
 
 
 def _promote_ep02(tl: dict[str, object], gx: np.ndarray, gy: np.ndarray, gw: np.ndarray) -> None:

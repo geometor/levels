@@ -94,6 +94,7 @@ from render_storyboard import (  # noqa: E402
     _group_d2_line_orbits,
 )
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     build_episode_youtube_description,
     compute_act_beat_frames,
@@ -102,7 +103,7 @@ from series_common import (  # noqa: E402
 )
 
 from geometor.levels import build_level  # noqa: E402
-from geometor.levels.field_render import _load_font, accum_segments  # noqa: E402
+from geometor.levels.field_render import accum_segments  # noqa: E402
 
 FPS = 30
 SLUG = "ep01_from_two_points"
@@ -2371,23 +2372,14 @@ def _promote_thumbnail_and_youtube_json(
     comp_hi = composite_explorer_over_rgb(base_hi, ov_hi.finish())
     base = comp_hi.resize((tw, th), Image.Resampling.LANCZOS).convert("RGBA")
 
-    # Subtle top-left obsidian scrim fading cleanly so center seeds & bottom stay unobstructed
-    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(235):
-        fy = (1.0 - y / 235.0) ** 1.45
-        al = int(round(205 * fy))
-        sd.line([(0, y), (tw, y)], fill=(*BG_RGB, al))
-    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx_ov)
-    f_kick = _load_font(22, bold=True)
-    f_title = _load_font(58, bold=True)
-    f_sub = _load_font(24, bold=True)
-    td.text((56, 38), "GEOMETOR LEVELS  ·  EPISODE 1", fill=(*EXPLORER_LINE, 250), font=f_kick)
-    td.text((56, 70), "FROM TWO POINTS", fill=(*EXPLORER_WHITE, 255), font=f_title)
-    td.text((56, 142), "2 → 6 → 203 → 1.72B Crossings", fill=(*EXPLORER_GOLD, 250), font=f_sub)
-
-    thumb_img = Image.alpha_composite(Image.alpha_composite(base, scrim), tx_ov).convert("RGB")
+    thumb_img = apply_series_thumbnail_overlay(
+        base,
+        1,
+        "FROM TWO POINTS",
+        "2 → 6 → 203 → 1.72B Crossings",
+        top_scrim_h=235,
+        top_scrim_alpha=205,
+    )
     thumb_png = _EP_DIR / f"{SLUG}_thumb.png"
     thumb_img.save(thumb_png, optimize=True)
     if thumb_png.stat().st_size >= 2 * 1024 * 1024:
@@ -2429,7 +2421,7 @@ def _promote_thumbnail_and_youtube_json(
     yt["title"] = "GEOMETOR Levels — Ep 1: From Two Points to Level 3"
     yt["channel"] = "@geometor"
     yt["categoryId"] = "27"
-    yt["privacyStatus"] = "unlisted"
+    yt["privacyStatus"] = yt.get("privacyStatus", "public")
     yt["episode"] = 1
     yt["video_file"] = f"{SLUG}_1440p.mp4"
     yt["thumbnail_file"] = thumb_png.name

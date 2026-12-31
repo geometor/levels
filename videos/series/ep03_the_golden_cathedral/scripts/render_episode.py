@@ -98,6 +98,7 @@ from render_storyboard import (  # noqa: E402
     _tonemap_hdr,
 )
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     compute_act_beat_frames,
     concat_acts_and_mux_audio,
@@ -2329,34 +2330,19 @@ def _fmt_mmss(sec: float) -> str:
 
 def _build_ep03_thumbnail() -> Image.Image:
     """Render a crisp 1280x720 Episode 3 thumbnail from the zero-text 3D hook glide."""
+    if "b0" not in _W:
+        _W["b0"] = load_orbit_range_bundle(orbit_id=0, min_segments=6, target_k=6)
+        _W["b3265"] = load_orbit_range_bundle(orbit_id=3265, min_segments=14, target_k=14)
+        with np.load(WAVE_DIR / "all_tangent_rays.npz") as d:
+            rays = {k: d[k].copy() for k in ("ax", "ay", "tx", "ty", "tz", "k", "mult", "orbit_id")}
+        _W["ray_b"] = _precompute_ray_bundle(rays)
     hero = _render_hook_glide(0.62, 1280, 720).convert("RGBA")
-    scrim = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(210):
-        fy = (1.0 - y / 210.0) ** 1.45
-        sd.line([(0, y), (1280, y)], fill=(5, 7, 12, int(225 * fy)))
-    tx = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx)
-    td.rectangle([42, 34, 48, 174], fill=(*EXPLORER_GOLD, 255))
-    td.text(
-        (64, 34),
-        "GEOMETOR LEVELS  ·  EPISODE 3",
-        fill=(*EXPLORER_LINE, 250),
-        font=_load_font(20, bold=True),
-    )
-    td.text(
-        (64, 64),
+    return apply_series_thumbnail_overlay(
+        hero,
+        3,
         "THE GOLDEN CATHEDRAL",
-        fill=(*EXPLORER_WHITE, 255),
-        font=_load_font(56, bold=True),
-    )
-    td.text(
-        (64, 136),
         "5.65M Ladders  ·  13.655° Universal Roofline",
-        fill=(*EXPLORER_GOLD, 250),
-        font=_load_font(24, bold=True),
     )
-    return Image.alpha_composite(Image.alpha_composite(hero, scrim), tx).convert("RGB")
 
 
 def _promote_ep03(tl: dict[str, object]) -> None:

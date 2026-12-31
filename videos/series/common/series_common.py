@@ -1761,6 +1761,48 @@ def build_episode_youtube_description(
     return "\n\n".join(sections)
 
 
+def apply_series_thumbnail_overlay(
+    base: Image.Image,
+    ep_num: int,
+    title_upper: str,
+    subtitle: str,
+    *,
+    top_scrim_h: int = 240,
+    top_scrim_alpha: int = 220,
+) -> Image.Image:
+    """Composite unified flush-left bar-free series title block over a 1280x720 thumbnail."""
+    tw, th = 1280, 720
+    rgba = (
+        base.resize((tw, th), Image.Resampling.LANCZOS) if base.size != (tw, th) else base
+    ).convert("RGBA")
+    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(scrim)
+    for y in range(top_scrim_h):
+        fy = max(0.0, 1.0 - y / float(top_scrim_h)) ** 1.40
+        sd.line([(0, y), (tw, y)], fill=(*BG_RGB, int(round(top_scrim_alpha * fy))))
+    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    td = ImageDraw.Draw(tx_ov)
+    td.text(
+        (56, 38),
+        f"GEOMETOR LEVELS  ·  EPISODE {ep_num}",
+        fill=(*CYAN, 250),
+        font=_load_font(22, bold=True),
+    )
+    td.text(
+        (56, 70),
+        title_upper,
+        fill=(*WHITE, 255),
+        font=_load_font(58, bold=True),
+    )
+    td.text(
+        (56, 142),
+        subtitle,
+        fill=(*GOLD, 250),
+        font=_load_font(24, bold=True),
+    )
+    return Image.alpha_composite(Image.alpha_composite(rgba, scrim), tx_ov).convert("RGB")
+
+
 def promote_series_package(
     ep_dir: Path,
     slug: str,

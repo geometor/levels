@@ -103,6 +103,7 @@ from render_storyboard import (  # noqa: E402
     _trace_l2_ancestors,
 )
 from series_common import (  # noqa: E402
+    apply_series_thumbnail_overlay,
     build_episode_master_contact_sheet,
     compute_act_beat_frames,
     concat_acts_and_mux_audio,
@@ -2546,37 +2547,12 @@ def _build_ep05_thumbnail(fc: FabricContext) -> Image.Image:
         )
     base_rgba = composite_explorer_over_rgb(base, cv.finish()).convert("RGBA")
 
-    scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(scrim)
-    for y in range(270):
-        fy = max(0.0, 1.0 - y / 270.0) ** 1.35
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(232 * fy)))
-    for y in range(th - 110, th):
-        fy = max(0.0, (y - (th - 110)) / 110.0) ** 1.4
-        sd.line([(0, y), (tw, y)], fill=(5, 7, 12, int(205 * fy)))
-
-    tx_ov = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    td = ImageDraw.Draw(tx_ov)
-    td.rectangle([38, 42, 46, 178], fill=(*EXPLORER_GOLD, 255))
-    td.text(
-        (60, 40),
-        "GEOMETOR LEVELS  ·  EPISODE 5",
-        fill=(*EXPLORER_LINE, 250),
-        font=_load_font(22, bold=True),
-    )
-    td.text(
-        (60, 72),
+    return apply_series_thumbnail_overlay(
+        base_rgba,
+        5,
         "THE CIRCLES",
-        fill=(*EXPLORER_WHITE, 255),
-        font=_load_font(62, bold=True),
-    )
-    td.text(
-        (60, 146),
         "17/19 Flower of Life  ·  202 Rosette  ·  Descartes K4",
-        fill=(*EXPLORER_GOLD, 250),
-        font=_load_font(24, bold=True),
     )
-    return Image.alpha_composite(Image.alpha_composite(base_rgba, scrim), tx_ov).convert("RGB")
 
 
 def _promote_ep05(tl: dict[str, object], fc: FabricContext) -> None:
